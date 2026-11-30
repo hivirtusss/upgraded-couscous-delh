@@ -1,7 +1,7 @@
-Scan: 4176 panels | online SMS devices: 14098 | time 134s
+Scan: 4176 panels | online SMS devices: 15265 | time 121s
 Filter Canara peak Rs 50,000 – 1,00,00,000
-Canara matches: 61
-RBL credit card matches: 120
+Canara bank matches: 62
+RBL credit card AVAIL LIMIT 30,000–1,00,00,000: 5
 
 ========== CANARA BANK (bada→chota) ==========
 #1 | Peak Rs 17,32,235.72 | https://rani-4e630-default-rtdb.firebaseio.com
@@ -16,17 +16,17 @@ RBL credit card matches: 120
    Sender: VA-CANBNK-S
    SMS: 308612 is OTP to approve RTGS fund trf of INR 1514798.71 to HPCL from A/C ending 3529 through IB at 10.11.2026 12:33:40. Do not Disclose OTP. If not opted report to 1800 1030. -Canara Bank
 
-#3 | Peak Rs 10,00,000 | https://vivek-sign-admin-default-rtdb.firebaseio.com
-   Device: 726f4c291a1088a8 | Phone: 919844827615 | UPI PIN: NO
-   SMS Date (IST): 31/10/2026, 19:13:16
-   Sender: JM-CANBNK-S
-   SMS: An amount of INR 10,00,000.00 has been DEBITED to your account XXX712 on 31/10/2026 towards Fund Transfer. Total Avail.bal INR 1,32,193.87. - Canara Bank
-
-#4 | Peak Rs 6,00,802.31 | https://vishal-mc-1deb9-default-rtdb.firebaseio.com
+#3 | Peak Rs 6,00,802.31 | https://vishal-mc-1deb9-default-rtdb.firebaseio.com
    Device: 13836b5258aa34d5 | Phone: — | UPI PIN: 2580
    SMS Date (IST): 12/11/2026, 15:30:59
    Sender: AD-CANBNK-S
    SMS: Dear Customer, Acct XXX301 credited with INR 15,000.00 on 12/11/26 from KANCHI  SUJA; UPI:631694746683; Bal INR 6,00,802.31-CanaraBank
+
+#4 | Peak Rs 5,98,494.16 | https://ankit-c38e5-default-rtdb.firebaseio.com
+   Device: dea559e7a81878ae | Phone: — | UPI PIN: NO
+   SMS Date (IST): 29/11/2026, 13:10:54
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXX0144 credited with INR 5,000.00 on 29/11/26 from PRASHANT SRI; UPI:633313794133; Bal INR 5,98,494.16-CanaraBank
 
 #5 | Peak Rs 5,00,062.79 | https://sarwan-67f5c-default-rtdb.europe-west1.firebasedatabase.app
    Device: 96fa76edb37d4ae3 | Phone: — | UPI PIN: NO
@@ -58,35 +58,35 @@ RBL credit card matches: 120
    Sender: VA-CANBNK-S
    SMS: A/c XXXXX00948 linked to card  debited Rs.INR 400.00 on 13/11/26 ATM txn Seq 2757. Avl Bal Rs.INR 4,00,576.42. Use Canara Bank ATM to avoid charges. Report fraud SMS SUSPECT to 56161. Dial 1930 to report cyber fraud. -Canara Bank
 
-#10 | Peak Rs 3,82,947.86 | https://bhojpuri-f7a7b-default-rtdb.firebaseio.com
-   Device: 7e0ce33a189ae0a4 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 21/11/2026, 18:00:04
+#10 | Peak Rs 3,68,000 | https://ghjllhj-default-rtdb.firebaseio.com
+   Device: 9fe8d26249be34e8 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 24/11/2026, 05:30:00
    Sender: AX-CANBNK-S
-   SMS: Advance payment of Rs.INR 7,300.00 credited to Loan A/c XXXXXXX0022 on 21-NOV-26. Total outstanding Rs.INR 3,82,947.86. -Canara Bank
+   SMS: Gold Loan 180446869147 for Rs.368000 is overdue tomorrow. Pay now to avoid penal charges and auto debit to your SB/CA/OD a/c. Ignore if paid. Canara Bank
 
-#11 | Peak Rs 3,67,456.46 | https://spy2-fb996-default-rtdb.firebaseio.com
-   Device: 853978f7d6d3d668 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 25/11/2026, 12:17:16
-   Sender: JD-CANBNK-S
-   SMS: Rs.INR 3,67,456.46 credited to Loan A/c XXXXXX668. Loan A/c successfully closed on 25-NOV-26. -Canara Bank
-
-#12 | Peak Rs 3,66,958.89 | https://manshadevi-default-rtdb.firebaseio.com
+#11 | Peak Rs 3,66,958.89 | https://manshadevi-default-rtdb.firebaseio.com
    Device: 7f0292cb26ca6020 | Phone: 919110971178 | UPI PIN: NO
    SMS Date (IST): 01/11/2026, 05:30:00
    Sender: AX-CANBNK-S
    SMS: Dear Customer, Acct XXXX1684 Dr. INR 45.00 on 01/11/26 to Pawan Kumar; UPI: 667199464302; Bal INR 3,66,958.89.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
 
-#13 | Peak Rs 3,59,683.16 | https://rahul-new-97-default-rtdb.firebaseio.com
+#12 | Peak Rs 3,59,683.16 | https://rahul-new-97-default-rtdb.firebaseio.com
    Device: eedd9609caa68930 | Phone: +919926845464 | UPI PIN: NO
    SMS Date (IST): 17/11/2026, 16:27:14
    Sender: VK-CANBNK-S
    SMS: An amount of INR 3,51,000.00 has been CREDITED to your account XXX404 on 17/11/2026.Total Avail.bal INR 3,59,683.16.- Canara Bank
 
-#14 | Peak Rs 3,40,000 | https://abhishek-panel-ff83e-default-rtdb.firebaseio.com
+#13 | Peak Rs 3,40,000 | https://abhishek-panel-ff83e-default-rtdb.firebaseio.com
    Device: 3e9f1f98d3ae4d9d | Phone: — | UPI PIN: NO
    SMS Date (IST): 11/11/2026, 13:14:29
    Sender: JK-CANBNK-S
    SMS: INR 3,40,000.00 DEBITED to A/c XXX050 on 11/11/2026 towards Cheque Withdrawal. Total Avail.bal INR 3,915.24. - Canara Bank
+
+#14 | Peak Rs 3,00,001.43 | https://maaa-bae42-default-rtdb.firebaseio.com
+   Device: e99f968a54e66e7d | Phone: — | UPI PIN: NO
+   SMS Date (IST): 19/11/2026, 10:32:03
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXX800 Dr. INR 1.00 on 19/11/26 to Bank Account; UPI: 000436237602; Bal INR 3,00,001.43.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
 
 #15 | Peak Rs 2,95,158.34 | https://arvindv2-99be3-default-rtdb.firebaseio.com
    Device: e9e47f77bb21aca2 | Phone: — | UPI PIN: NO
@@ -106,167 +106,167 @@ RBL credit card matches: 120
    Sender: JK-CANBNK-S
    SMS: An amount of INR 2,45,000.00 has been CREDITED to your account XXX271 on 18/11/2026.Total Avail.bal INR 2,43,543.00.- Canara Bank
 
-#18 | Peak Rs 2,38,663.24 | https://ieisi-e726b-default-rtdb.asia-southeast1.firebasedatabase.app
+#18 | Peak Rs 2,39,980.01 | https://rahhah-ad63d-default-rtdb.firebaseio.com
+   Device: 1a2e52672c1e784c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 04/11/2026, 13:49:38
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXX401 credited with INR 2,800.00 on 04/11/26 from BIVASH  KUMA; UPI:248448060043; Bal INR 2,39,980.01-CanaraBank
+
+#19 | Peak Rs 2,38,663.24 | https://ieisi-e726b-default-rtdb.asia-southeast1.firebasedatabase.app
    Device: 503616f072970259 | Phone: — | UPI PIN: NO
    SMS Date (IST): 24/11/2026, 06:45:00
    Sender: JX-CANBNK-S
    SMS: Dear Customer, Acct XXXX3571 credited with INR 1,00,000.00 on 24/11/26 from POONAM   KUM; UPI:958149336523; Bal INR 2,38,663.24-CanaraBank
 
-#19 | Peak Rs 2,18,648.79 | https://momo333333333333333-default-rtdb.firebaseio.com
+#20 | Peak Rs 2,18,648.79 | https://momo333333333333333-default-rtdb.firebaseio.com
    Device: 737ffb46c8201c88 | Phone: — | UPI PIN: 614056|18/06/1995|00|00|000|Vijay
    SMS Date (IST): 24/11/2026, 15:08:08
    Sender: AX-CANBNK-S
    SMS: A/c XX262 Cr INR 2,18,574.00 on 24/11/26 from KRAZYBEE SER; IMPS: 632846971268; Bal INR 2,18,648.79-CanaraBank
 
-#20 | Peak Rs 2,13,163.14 | https://randikabur-43e1b-default-rtdb.firebaseio.com
-   Device: 865aa57260d5f4c0 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 04/11/2026, 07:41:38
-   Sender: AX-CANBNK-S
-   SMS: Dear Customer, Acct XXX191 credited with INR 2,600.00 on 04/11/26 from Ms Girija De; UPI:630895493515; Bal INR 2,13,163.14-CanaraBank
-
-#21 | Peak Rs 2,00,065.74 | https://ghjllhj-default-rtdb.firebaseio.com
-   Device: ff4283faa9f22cca | Phone: 919353710517 | UPI PIN: NO
-   SMS Date (IST): 06/11/2026, 05:30:00
-   Sender: JK-CANBNK-S
-   SMS: INR 2,00,000.00 credited to A/c XXXX0236 on 06/11/2026 towards Fund transfer from . Total Avail. Bal. INR 2,00,065.74. -Canara Bank
-
-#22 | Peak Rs 1,85,352.57 | https://rahul-c0867-default-rtdb.firebaseio.com
-   Device: e2ccabae45f8c6a5 | Phone: 7317849612 | UPI PIN: NO
-   SMS Date (IST): 28/11/2026, 08:44:31
-   Sender: JD-CANBNK-S
-   SMS: Dear Customer, Acct XXX208 Dr. INR 248.00 on 28/11/26 to Sushma; UPI: 196245141554; Bal INR 1,85,352.57.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
-
-#23 | Peak Rs 1,62,895.62 | https://vikash-9d3e6-default-rtdb.firebaseio.com
+#21 | Peak Rs 1,62,895.62 | https://vikash-9d3e6-default-rtdb.firebaseio.com
    Device: 7525c6c376e92d1b | Phone: — | UPI PIN: NO
    SMS Date (IST): 21/11/2026, 10:02:00
    Sender: JK-CANBNK-S
    SMS: An amount of INR 236.00 has been DEBITED to your account XXXX0998 on 21/11/2026 towards DEBIT CARD annual service charges. Total Avail. bal INR 1,62,895.62. - Canara Bank
 
-#24 | Peak Rs 1,39,407.34 | https://ganesh-b8bbb-default-rtdb.firebaseio.com
+#22 | Peak Rs 1,39,407.34 | https://ganesh-b8bbb-default-rtdb.firebaseio.com
    Device: 09577e5e17dde175 | Phone: — | UPI PIN: NO
    SMS Date (IST): 10/11/2026, 05:30:00
    Sender: AD-CANBNK-S
    SMS: Dear Customer, Acct XXX252 credited with INR 50,000.00 on 10/11/26 from SHUBHAM KUMA; UPI:759373428118; Bal INR 1,39,407.34-CanaraBank
 
-#25 | Peak Rs 1,29,006.18 | https://spy2-fb996-default-rtdb.firebaseio.com
-   Device: 31c3e43b3ab034a4 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 15/11/2026, 23:16:45
-   Sender: AD-CANBNK-S
-   SMS: Dear Customer, Acct XXXX0018 credited with INR 10,000.00 on 15/11/26 from SYED MUDASIR; UPI:668511005644; Bal INR 1,29,006.18-CanaraBank
-
-#26 | Peak Rs 1,09,135 | https://samullli-default-rtdb.firebaseio.com
+#23 | Peak Rs 1,09,135 | https://samullli-default-rtdb.firebaseio.com
    Device: 92c7cb5d4d98dc40 | Phone: 918726273934 | UPI PIN: NO
    SMS Date (IST): 26/11/2026, 05:44:49
    Sender: JX-CANBNK-S
    SMS: Dear Customer, Your term Deposit XXX180/1 of INR 1,09,135.00 in Branch CIVIL LINES FAIZABAD is maturing on 10-DEC-26. We are offering best deposit rates. Kindly visit your branch to renew your deposit. Assuring you best of our services. -Canara Bank
 
-#27 | Peak Rs 1,07,286 | https://cust41-default-rtdb.firebaseio.com
+#24 | Peak Rs 1,07,286 | https://cust41-default-rtdb.firebaseio.com
    Device: 822672115433b7e2 | Phone: — | UPI PIN: NO
    SMS Date (IST): 30/11/2026, 09:32:39
    Sender: AX-CANBNK-S
    SMS: An amount of INR 1,07,286.00 has been credited to XXX408 on 30/11/2026 towards NEFT by Sender RETRO RAINBOW, IFSC SIBL0000119, Sender A/c XXXX1655, SOUTH INDIAN BANK, THIRUVANANT, UTR SIBLN26334265131, Total Avail. Bal INR -2265515.42- Canara Bank
 
-#28 | Peak Rs 1,04,380 | https://rto05-f8e82-default-rtdb.firebaseio.com
+#25 | Peak Rs 1,04,380 | https://rto05-f8e82-default-rtdb.firebaseio.com
    Device: 01b67f376a55ee67 | Phone: — | UPI PIN: NO
    SMS Date (IST): 05/11/2026, 11:41:52
    Sender: JX-CANBNK-S
    SMS: Dear Customer, Acct XXX580 credited with INR 1,450.00 on 05/11/26 from MUHAFIZUL IS; UPI:491098977915; Bal INR 1,04,380.00-CanaraBank
 
-#29 | Peak Rs 1,01,500 | https://amit-fd796-default-rtdb.firebaseio.com
+#26 | Peak Rs 1,01,500 | https://amit-fd796-default-rtdb.firebaseio.com
    Device: 65f7ca5aca5b4d8a | Phone: — | UPI PIN: NO
    SMS Date (IST): 19/11/2026, 13:43:27
    Sender: JD-CANBNK-S
    SMS: INR 1,00,000.00 credited to A/c XXX926 on 19/11/2026 towards Fund transfer from AAVARAMPOOSHG. Total Avail. Bal. INR 1,01,500.00. -Canara Bank
 
-#30 | Peak Rs 1,00,208 | https://vippanel-52ae5-default-rtdb.firebaseio.com
+#27 | Peak Rs 1,00,208 | https://vippanel-52ae5-default-rtdb.firebaseio.com
    Device: 85983eac91b49c55 | Phone: — | UPI PIN: NO
    SMS Date (IST): 30/11/2026, 12:00:04
    Sender: AX-CANBNK-S
    SMS: Dear Customer, Acct XXX371 credited with INR 50,000.00 on 30/11/26 from AFRUJA KHATU; UPI:464735323350; Bal INR 1,00,208.00-CanaraBank
 
-#31 | Peak Rs 1,00,000 | https://kolkata-rto-2-default-rtdb.asia-southeast1.firebasedatabase.app
+#28 | Peak Rs 1,00,065.91 | https://sasji-bc63b-default-rtdb.firebaseio.com
+   Device: 9c6cdcf18b229cf2 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 16/11/2026, 18:47:34
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer, Acct XXXX9046 credited with INR 1,00,000.00 on 16/11/26 from ASHOK KUMAR; UPI:668672488706; Bal INR 1,00,065.91-CanaraBank
+
+#29 | Peak Rs 1,00,000 | https://kolkata-rto-2-default-rtdb.asia-southeast1.firebasedatabase.app
    Device: 1c35ac867d538ac4 | Phone: +919945407989 | UPI PIN: NO
    SMS Date (IST): 06/11/2026, 20:44:34
    Sender: AX-CANBNK-S
    SMS: Dear Customer, your ECS Debit for Rs.100000 fvg HDFCLifeInsuranceCom rejected on account of Insufficient Balance. Rtn charges of Rs. 500 and applicable GST will be debited from a/c-Canara Bank.
 
-#32 | Peak Rs 99,670.33 | https://abhishek-panel-ff83e-default-rtdb.firebaseio.com
+#30 | Peak Rs 99,670.33 | https://abhishek-panel-ff83e-default-rtdb.firebaseio.com
    Device: c2a465c9298389cb | Phone: — | UPI PIN: NO
    SMS Date (IST): 06/11/2026, 12:33:05
    Sender: AD-CANBNK-S
    SMS: Dear Customer, Acct XXXX3341 Dr. INR 500.00 on 06/11/26 to REHAN ANSARI; UPI: 207297428495; Bal INR 99,670.33.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
 
-#33 | Peak Rs 99,478.96 | https://surajkumarcourierservice-default-rtdb.firebaseio.com
+#31 | Peak Rs 99,478.96 | https://surajkumarcourierservice-default-rtdb.firebaseio.com
    Device: d89319a4c891a780 | Phone: — | UPI PIN: NO
    SMS Date (IST): 29/11/2026, 10:00:37
    Sender: JX-CANBNK-S
    SMS: Dear Customer, Acct XXXX0500 credited with INR 360.00 on 29/11/26 from BABURAO KHAN; UPI:366625550367; Bal INR 99,478.96-CanaraBank
 
-#34 | Peak Rs 97,911.56 | https://bittuadmin-1cded-default-rtdb.firebaseio.com
+#32 | Peak Rs 98,612.66 | https://bihari2-default-rtdb.firebaseio.com
+   Device: e4a60c7bc099a1e2 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 19/11/2026, 08:19:56
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXX4780 Dr. INR 1,500.00 on 19/11/26 to Gcgyff; UPI: 195568493236; Bal INR 98,612.66.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#33 | Peak Rs 97,911.56 | https://bittuadmin-1cded-default-rtdb.firebaseio.com
    Device: 06cb0829d3b45521 | Phone: — | UPI PIN: NO
    SMS Date (IST): 06/11/2026, 20:31:58
    Sender: AD-CANBNK-S
    SMS: An amount of INR 12,980.00 has been credited to XXXX5459 on 06/11/2026 towards NEFT by Sender HANSA VAHAN INDIA PRIVATE LIMI, IFSC KKBK0000958, Sender A/c XXXX1631, KOTAK MAHINDRA BANK, MUMBAINPT, UTR CMS3102649423989, Total Avail. Bal INR 97911.56- Canara Bank
 
-#35 | Peak Rs 94,070.38 | https://amukaku-f0d4f-default-rtdb.asia-southeast1.firebasedatabase.app
+#34 | Peak Rs 94,070.38 | https://amukaku-f0d4f-default-rtdb.asia-southeast1.firebasedatabase.app
    Device: 14844e97d4c3c684 | Phone: — | UPI PIN: NO
    SMS Date (IST): 02/11/2026, 17:26:17
    Sender: AD-CANBNK-S
    SMS: INR 94,000.00 credited to A/c XXXX0123 on 02/11/2026 towards Fund transfer from . Total Avail. Bal. INR 94,070.38. -Canara Bank
 
-#36 | Peak Rs 91,739.77 | https://kajaldidi-6abd0-default-rtdb.firebaseio.com
+#35 | Peak Rs 91,739.77 | https://kajaldidi-6abd0-default-rtdb.firebaseio.com
    Device: dac8919389e384d9 | Phone: — | UPI PIN: NO
    SMS Date (IST): 09/11/2026, 16:49:16
    Sender: AD-CANBNK-S
    SMS: Dear Customer, Acct XXXXX11344 credited with INR 2,000.00 on 09/11/26 from RAMACHANDRAP; UPI:794366978222; Bal INR 91,739.77-CanaraBank
 
-#37 | Peak Rs 80,735 | https://uuuu-3efec-default-rtdb.firebaseio.com
-   Device: 41be9dc0cc3f4c1c | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 10:55:05
-   Sender: JK-CANBNK-S
-   SMS: Dear Customer, Acct XXX234 Dr. INR 2,400.00 on 30/11/26 to MD  ZAKIR; UPI: 030457060255; Bal INR 80,735.00.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+#36 | Peak Rs 89,989.44 | https://suman-4809f-default-rtdb.firebaseio.com
+   Device: af2a6337659d56d7 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 05/11/2026, 13:56:46
+   Sender: JX-CANBNK-S
+   SMS: Your a/c XXXX0677 CREDITED with INR 1,000.00 on 05/11/2026. Avail.bal INR 89,989.44. - Canara Bank
 
-#38 | Peak Rs 76,780.96 | https://black-d26ab-default-rtdb.firebaseio.com
+#37 | Peak Rs 76,780.96 | https://black-d26ab-default-rtdb.firebaseio.com
    Device: 83ecd72eeef10df5 | Phone: — | UPI PIN: NO
    SMS Date (IST): 01/11/2026, 08:04:16
    Sender: AX-CANBNK-S
    SMS: Dear Customer, Acct XXXX0321 Dr. INR 700.00 on 01/11/26 to Mr Ramachant; UPI: 667196314677; Bal INR 76,780.96.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
 
-#39 | Peak Rs 76,107 | https://kumar-b9b80-default-rtdb.firebaseio.com
+#38 | Peak Rs 76,107 | https://kumar-b9b80-default-rtdb.firebaseio.com
    Device: f571bf8e4399a424 | Phone: — | UPI PIN: NO
    SMS Date (IST): 01/11/2026, 02:31:47
    Sender: AX-CANBNK-S
    SMS: An amount of INR 8,300.00 has been DEBITED to your account XXX355 on 01/11/2026 towards interest. Total Avail.bal INR 76,107.00. - Canara Bank
 
-#40 | Peak Rs 74,583.85 | https://rahuketu-df5ef-default-rtdb.asia-southeast1.firebasedatabase.app
+#39 | Peak Rs 74,583.85 | https://rahuketu-df5ef-default-rtdb.asia-southeast1.firebasedatabase.app
    Device: 947cdd3bb7c1a6cb | Phone: — | UPI PIN: NO
    SMS Date (IST): 02/11/2026, 13:33:58
    Sender: AD-CANBNK-S
    SMS: Your a/c XXXXX01320 CREDITED with INR 41.79 on 02/11/2026. Avail.bal INR 74,583.85. - Canara Bank
 
-#41 | Peak Rs 73,623.41 | https://ashapura-f1b21-default-rtdb.asia-southeast1.firebasedatabase.app
+#40 | Peak Rs 73,623.41 | https://ashapura-f1b21-default-rtdb.asia-southeast1.firebasedatabase.app
    Device: 78549d068e7b565c | Phone: — | UPI PIN: NO
    SMS Date (IST): 29/11/2026, 12:46:03
    Sender: JD-CANBNK-S
    SMS: Dear Customer, Acct XXXXX47128 credited with INR 100.00 on 29/11/26 from ROOPA VIJAYA; UPI:902645493993; Bal INR 73,623.41-CanaraBank
 
-#42 | Peak Rs 73,139.71 | https://hggdhhdhd-default-rtdb.firebaseio.com
+#41 | Peak Rs 73,139.71 | https://hggdhhdhd-default-rtdb.firebaseio.com
    Device: 861bd74ad1309155 | Phone: +918126182647 | UPI PIN: NO
    SMS Date (IST): 14/11/2026, 10:49:06
    Sender: AD-CANBNK-T
    SMS: INR 20,000.00 debited from A/c XXXX0567 on 14/11/26. Avl Bal INR 73,139.71.To stop further debit SMS SUSPECT to 56161, Dial 1930 for cyber fraud.-Canara Bank
 
-#43 | Peak Rs 71,042 | https://masuri-661a2-default-rtdb.asia-southeast1.firebasedatabase.app
+#42 | Peak Rs 71,042 | https://masuri-661a2-default-rtdb.asia-southeast1.firebasedatabase.app
    Device: 5336c6dac2d6ff50 | Phone: — | UPI PIN: NO
    SMS Date (IST): 11/11/2026, 11:17:09
    Sender: AD-CANBNK-S
    SMS: Dear Customer, Acct XXXXX29625 Dr. INR 70.00 on 11/11/26 to NANJUNDI MAN; UPI: 766405037138; Bal INR 71,042.00.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
 
-#44 | Peak Rs 70,001.45 | https://auhdb-8ee06-default-rtdb.firebaseio.com
+#43 | Peak Rs 70,001.45 | https://auhdb-8ee06-default-rtdb.firebaseio.com
    Device: 91ff495135371088 | Phone: — | UPI PIN: NO
    SMS Date (IST): 11/11/2026, 18:39:13
    Sender: JD-CANBNK-S
    SMS: Dear Customer, Acct XXXX2127 credited with INR 70,000.00 on 11/11/26 from BASAVARAJ DH; UPI:416626506249; Bal INR 70,001.45-CanaraBank
+
+#44 | Peak Rs 69,534.03 | https://mahesh-a7b48-default-rtdb.firebaseio.com
+   Device: c584121a4e50013c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 31/10/2026, 21:29:39
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXX0122 Dr. INR 8,168.00 on 31/10/26 to SANJAY KUMAR; UPI: 667002239771; Bal INR 69,534.03.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
 
 #45 | Peak Rs 68,013 | https://rahul-92444-default-rtdb.asia-southeast1.firebasedatabase.app
    Device: f075630faa54cc35 | Phone: 918630639228 | UPI PIN: NO
@@ -274,826 +274,135 @@ RBL credit card matches: 120
    Sender: JX-CANBNK-S
    SMS: Dear Customer, Acct XXX261 credited with INR 50,000.00 on 07/11/26 from JAITHU SINGH; UPI:719709725739; Bal INR 68,013.00-CanaraBank
 
-#46 | Peak Rs 67,653.16 | https://randihetu-5ce6a-default-rtdb.firebaseio.com
-   Device: 86a8df1281361ef9 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 01/11/2026, 18:18:51
-   Sender: JX-CANBNK-S
-   SMS: Dear Customer, Acct XXXXX16148 Dr. INR 5,000.00 on 01/11/26 to Sai Mobile S; UPI: 998907752526; Bal INR 67,653.16.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
-
-#47 | Peak Rs 67,467.61 | https://black-d26ab-default-rtdb.firebaseio.com
+#46 | Peak Rs 67,467.61 | https://black-d26ab-default-rtdb.firebaseio.com
    Device: 190ef989bb0e0238 | Phone: — | UPI PIN: NO
    SMS Date (IST): 31/10/2026, 16:21:13
    Sender: AX-CANBNK-S
    SMS: Dear Customer, Acct XXXX7323 Dr. INR 2,500.00 on 31/10/26 to JAGADISHA; UPI: 286730850532; Bal INR 67,467.61.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
 
-#48 | Peak Rs 67,087.43 | https://muke-b8c1e-default-rtdb.firebaseio.com
+#47 | Peak Rs 67,087.43 | https://muke-b8c1e-default-rtdb.firebaseio.com
    Device: 734af301e40974f4 | Phone: — | UPI PIN: NO
    SMS Date (IST): 07/11/2026, 14:40:40
    Sender: JD-CANBNK-S
    SMS: Dear Customer, Acct XXXX0853 credited with INR 2,000.00 on 07/11/26 from Mr LAL PREM; UPI:586057099704; Bal INR 67,087.43-CanaraBank
 
-#49 | Peak Rs 66,612.45 | https://comeback-e940e-default-rtdb.firebaseio.com
+#48 | Peak Rs 66,612.45 | https://comeback-e940e-default-rtdb.firebaseio.com
    Device: 531044425910bcc4 | Phone: +917878731935 | UPI PIN: NO
    SMS Date (IST): 23/11/2026, 17:46:35
    Sender: VM-CANBNK-S
    SMS: Bill payment of INR 66612.45 for ICICI Credit card via Canara Bank BBPS is successful. The BBPS reference no. is CA1163271746313CxdEz.
 
-#50 | Peak Rs 64,879.8 | https://pkmehara22536-738f0-default-rtdb.firebaseio.com
+#49 | Peak Rs 64,879.8 | https://pkmehara22536-738f0-default-rtdb.firebaseio.com
    Device: 53756d809a4a1623 | Phone: — | UPI PIN: NO
    SMS Date (IST): 29/11/2026, 17:42:00
    Sender: AX-CANBNK-S
    SMS: Dear Customer, Acct XXX452 credited with INR 251.00 on 29/11/26 from Mr MOHD ABDU; UPI:320270177774; Bal INR 64,879.80-CanaraBank
 
-#51 | Peak Rs 64,128 | https://musadilal-default-rtdb.asia-southeast1.firebasedatabase.app
+#50 | Peak Rs 64,128 | https://musadilal-default-rtdb.asia-southeast1.firebasedatabase.app
    Device: aed8ce0d45e4e8fc | Phone: — | UPI PIN: NO
    SMS Date (IST): 20/11/2026, 14:05:35
    Sender: JM-CANBNK-S
    SMS: INR 63,000.00 credited to A/c XXXX6128 on 20/11/2026 towards Fund transfer from . Total Avail. Bal. INR 64,128.00. -Canara Bank
 
-#52 | Peak Rs 63,609.43 | https://sjsksjs-319ea-default-rtdb.firebaseio.com
+#51 | Peak Rs 63,609.43 | https://sjsksjs-319ea-default-rtdb.firebaseio.com
    Device: 057d8f992df4fbf9 | Phone: — | UPI PIN: NO
    SMS Date (IST): 02/11/2026, 22:02:13
    Sender: AD-CANBNK-S
    SMS: Dear Customer, Acct XXXX2513 credited with INR 25,500.00 on 02/11/26 from LINGESH R; UPI:350140260248; Bal INR 63,609.43-CanaraBank
 
-#53 | Peak Rs 60,016 | https://admin-no-083-default-rtdb.firebaseio.com
+#52 | Peak Rs 60,016 | https://admin-no-083-default-rtdb.firebaseio.com
    Device: f65ccdfd86a9c858 | Phone: — | UPI PIN: NO
    SMS Date (IST): 27/11/2026, 21:04:52
    Sender: AX-CANBNK-S
    SMS: An amount of INR 60,000.00 has been credited to XXXX3410 on 27/11/2026 towards NEFT by Sender JALPAIGURI I TREASURY ePRADAN, IFSC RBIS0GOWBEP, Sender A/c XXXX1181, RESERVE BANK OF INDIA, RBI KOL, UTR RBISH01041613350, Total Avail. Bal INR 60016- Canara Bank
 
-#54 | Peak Rs 59,716.91 | https://updy-2b5ab-default-rtdb.firebaseio.com
+#53 | Peak Rs 59,716.91 | https://updy-2b5ab-default-rtdb.firebaseio.com
    Device: d0299a6b451c33e8 | Phone: — | UPI PIN: NO
    SMS Date (IST): 11/11/2026, 00:46:44
    Sender: AX-CANBNK-S
    SMS: Dear Customer, Acct XXXX1336 credited with INR 5,000.00 on 11/11/26 from SHIVDEVI INT; UPI:288238844072; Bal INR 59,716.91-CanaraBank
 
-#55 | Peak Rs 58,914.59 | https://roy21-9ce80-default-rtdb.firebaseio.com
+#54 | Peak Rs 58,914.59 | https://roy21-9ce80-default-rtdb.firebaseio.com
    Device: 6319f1c5fbb2d232 | Phone: — | UPI PIN: NO
    SMS Date (IST): 27/11/2026, 07:49:58
    Sender: AX-CANBNK-T
    SMS: INR 20,000.00 debited from A/c XXXXX15303 on 27/11/26. Avl Bal INR 58,914.59.To stop further debit SMS SUSPECT to 56161, Dial 1930 for cyber fraud.-Canara Bank
 
-#56 | Peak Rs 56,107.88 | https://rani-4e630-default-rtdb.firebaseio.com
+#55 | Peak Rs 56,107.88 | https://rani-4e630-default-rtdb.firebaseio.com
    Device: 8f770df10b5cfe8b | Phone: — | UPI PIN: NO
    SMS Date (IST): 04/11/2026, 18:47:03
    Sender: AD-CANBNK-S
    SMS: An amount of INR 35,780.00 has been credited to XXXX6560 on 04/11/2026 towards NEFT by Sender Gnalam, IFSC IDIB000B027, Sender A/c XXXX1956, INDIAN BANK, MUMBAI FORT, UTR IDIBH30865636849, Total Avail. Bal INR 56107.88- Canara Bank
 
-#57 | Peak Rs 55,631.53 | https://rahul-dd40a-default-rtdb.firebaseio.com
+#56 | Peak Rs 55,631.53 | https://rahul-dd40a-default-rtdb.firebaseio.com
    Device: 1095404164226019 | Phone: — | UPI PIN: NO
    SMS Date (IST): 11/11/2026, 12:29:10
    Sender: JX-CANBNK-S
    SMS: Dear Customer, Acct XXXX2534 Dr. INR 90.00 on 11/11/26 to SHANKARAPPA; UPI: 668155197219; Bal INR 55,631.53.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
 
-#58 | Peak Rs 53,737 | https://kkbar-d577e-default-rtdb.firebaseio.com
+#57 | Peak Rs 53,737 | https://kkbar-d577e-default-rtdb.firebaseio.com
    Device: a2f9c0f42a39659b | Phone: — | UPI PIN: NO
    SMS Date (IST): 26/11/2026, 14:05:40
    Sender: VA-CANBNK-S
    SMS: An amount of INR 50,830.00 has been credited to XXX861 on 26/11/2026 towards NEFT by Sender GOUPSPARSH Rastriya Krishi Vik, IFSC RBIS0GOUPEP, Sender A/c XXXX1132, RBI PAD, AHMEDABAD, RBI,KANPUR, UTR RBISH01038978766, Total Avail. Bal INR 53737- Canara Bank
 
-#59 | Peak Rs 52,665.35 | https://ytjryur-default-rtdb.asia-southeast1.firebasedatabase.app
+#58 | Peak Rs 53,380.45 | https://peri-31e34-default-rtdb.firebaseio.com
+   Device: 104f55592b35f07e | Phone: — | UPI PIN: NO
+   SMS Date (IST): 03/11/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXXXX22150 Dr. INR 50,000.00 on 03/11/26 to K BASAVARAJA; UPI: 107305123184; Bal INR 53,380.45.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#59 | Peak Rs 53,082.56 | https://karuuuu890-e3374-default-rtdb.firebaseio.com
+   Device: 1be6734c1ca30f06 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 04/11/2026, 12:00:53
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXX1201 credited with INR 20,000.00 on 04/11/26 from THASLEENA JE; UPI:630800662527; Bal INR 53,082.56-CanaraBank
+
+#60 | Peak Rs 52,665.35 | https://ytjryur-default-rtdb.asia-southeast1.firebasedatabase.app
    Device: e9c1edc9bf80db46 | Phone: 7014540733 | UPI PIN: NO
    SMS Date (IST): 08/11/2026, 14:09:40
    Sender: JD-CANBNK-S
    SMS: Dear Customer, Acct XXX422 credited with INR 4,000.00 on 08/11/26 from MANGI LAL KU; UPI:917203987399; Bal INR 52,665.35-CanaraBank
 
-#60 | Peak Rs 51,877.11 | https://giluu-ab3cf-default-rtdb.firebaseio.com
+#61 | Peak Rs 51,877.11 | https://giluu-ab3cf-default-rtdb.firebaseio.com
    Device: 430e2545597f8c16 | Phone: — | UPI PIN: NO
    SMS Date (IST): 21/11/2026, 00:14:40
    Sender: BP-CANBNK-S
    SMS: Bill payment of INR 51877.11 for SBI Card via Canara Bank BBPS is successful. The BBPS reference no. is CA1163250014376DVLr6.
 
-#61 | Peak Rs 50,631.75 | https://nandan-e5192-default-rtdb.firebaseio.com
+#62 | Peak Rs 50,631.75 | https://nandan-e5192-default-rtdb.firebaseio.com
    Device: a80f5b676109033a | Phone: 9561324318 | UPI PIN: NO
    SMS Date (IST): 17/11/2026, 19:34:04
    Sender: JD-CANBNK-S
    SMS: Dear Customer, Acct XXX039 credited with INR 50,000.00 on 17/11/26 from ANGAD SO PAR; UPI:668703204325; Bal INR 50,631.75-CanaraBank
 
-========== RBL CREDIT CARD (bada→chota) ==========
-#1 | Peak Rs 1,40,441.96 | https://congresssikar-ddb79-default-rtdb.europe-west1.firebasedatabase.app
-   Device: 1318024b545ad32f | Phone: — | UPI PIN: NO
-   SMS Date (IST): 03/11/2026, 15:58:36
-   Sender: JD-IDFCFB-T
-   SMS: Your A/c XX3936 debited by Rs. 299.00 on 03/11/26; Rblbank credited. RRN 630782715170. Available balance Rs. 1,40,441.96. Team IDFC FIRST Bank
-
-#2 | Peak Rs 75,243 | https://rexxx-89abb-default-rtdb.asia-southeast1.firebasedatabase.app
-   Device: 73c162633a440515 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 14:26:08
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX0750 has an overdue amt of Rs. 75243 for the past 1236 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#3 | Peak Rs 74,717.66 | https://puja-669fd-default-rtdb.firebaseio.com
-   Device: 8abce72a749782e0 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 05:57:17
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX6658 has an overdue amt of Rs. 74717.66 for the past 1891 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#4 | Peak Rs 71,783.93 | https://raja-c-2-default-rtdb.firebaseio.com
-   Device: a9b3bf0eff8b901b | Phone: — | UPI PIN: NO
-   SMS Date (IST): 12/11/2026, 03:12:36
-   Sender: JD-BOBSMS-S
-   SMS: Rs.899.00 Dr. from A/C XXXXXX3908 and Cr. to frontivatrading373991.apy@rbl. Ref:132736853604. AvlBal:Rs71783.93(2026:11:12 03:12:30). Not you? Call 18005700/5000-BOB
-
-#5 | Peak Rs 65,164.73 | https://subhash-panel-8137c-default-rtdb.firebaseio.com
-   Device: 71c35362d060ab5f | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 13:55:31
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX5119 has an overdue amt of Rs. 65164.73 for the past 1078 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#6 | Peak Rs 62,449 | https://roy21-9ce80-default-rtdb.firebaseio.com
-   Device: 5124ef8922c82fbd | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 21:31:21
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX5134 has an overdue amt of Rs. 62449 for the past 779 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#7 | Peak Rs 61,682 | https://rina-king-default-rtdb.firebaseio.com
-   Device: 670ade83fd4b0728 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 21:54:52
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX2984 has an overdue amt of Rs. 61682 for the past 749 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#8 | Peak Rs 59,249.39 | https://raja-4610f-default-rtdb.firebaseio.com
-   Device: b77f707dc53ae9d0 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 16:41:29
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX0041 has an overdue amt of Rs. 59249.39 for the past 891 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#9 | Peak Rs 54,285.95 | https://gudu-86153-default-rtdb.firebaseio.com
+========== RBL CREDIT CARD — AVAIL LIMIT 30K–1Cr (bada→chota) ==========
+#1 | Avail Limit Rs 54,285.95 | https://gudu-86153-default-rtdb.firebaseio.com
    Device: 7233e4b30bbe8fff | Phone: — | UPI PIN: NO
    SMS Date (IST): 26/11/2026, 20:50:42
    Sender: VM-RBLCRD-S
    SMS: INR141.30 spent at BOOK MY SHOW SMART G on RBL Bank credit card (4241) on 26-11-2026.AVL limit- INR54,285.95. Not you? Call 02262327777
 
-#10 | Peak Rs 51,397 | https://cust39-default-rtdb.firebaseio.com
-   Device: 3e1990324eb2bdbc | Phone: +919786524429 | UPI PIN: NO
-   SMS Date (IST): 17/11/2026, 00:32:00
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX8384 has an overdue amt of Rs. 51397 for the past 621 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#11 | Peak Rs 49,699 | https://mmnm-354b8-default-rtdb.firebaseio.com
-   Device: 794989572c0a8f49 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 19:40:13
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX1190 has an overdue amt of Rs. 49699 for the past 838 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#12 | Peak Rs 48,160 | https://priya-926c0-default-rtdb.firebaseio.com
-   Device: e1f7033ed11f34f6 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 16/11/2026, 17:06:02
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX8247 has an overdue amt of Rs. 48160 for the past 956 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#13 | Peak Rs 47,110 | https://daku-53314-default-rtdb.firebaseio.com
-   Device: 867b84e4a378bcdf | Phone: — | UPI PIN: NO
-   SMS Date (IST): 16/11/2026, 15:30:38
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX4600 has an overdue amt of Rs. 47110 for the past 1141 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#14 | Peak Rs 46,563 | https://sadhuk-f9f29-default-rtdb.firebaseio.com
-   Device: ac3aa2b72d3ca14c | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 15:57:11
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX1116 has an overdue amt of Rs. 46563 for the past 1048 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#15 | Peak Rs 44,660 | https://rorexo-6d0f8-default-rtdb.firebaseio.com
-   Device: 782a0a97b7702d26 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 22:55:41
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX1801 has an overdue amt of Rs. 44660 for the past 403 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#16 | Peak Rs 43,586.37 | https://priya-78a92-default-rtdb.firebaseio.com
+#2 | Avail Limit Rs 43,586.37 | https://priya-78a92-default-rtdb.firebaseio.com
    Device: 8fb6c6912de561c5 | Phone: +919956780536 | UPI PIN: NO
    SMS Date (IST): 24/11/2026, 14:52:59
    Sender: AX-RBLCRD-S
    SMS: INR6,000.00 spent at KSK TARUN BAZAR on RBL Bank credit card (1034) on 24-11-2026.AVL limit- INR43,586.37. Not you? Call 02262327777
 
-#17 | Peak Rs 43,480 | https://rakkkk-default-rtdb.firebaseio.com
-   Device: fe8f458f902d308d | Phone: 918150059731 | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 22:32:09
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX9491 has an overdue amt of Rs. 43480 for the past 441 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#18 | Peak Rs 42,956.23 | https://gggdhd-2fc19-default-rtdb.firebaseio.com
-   Device: 8f87ee7f3ac0d8df | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 09:10:52
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX2897 has an overdue amt of Rs. 42956.23 for the past 1836 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#19 | Peak Rs 38,337 | https://newpanwl-default-rtdb.firebaseio.com
-   Device: c1b8ad9957f908e5 | Phone: 918144576800 | UPI PIN: 1234
-   SMS Date (IST): 23/11/2026, 18:05:52
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX8975 has an overdue amt of Rs. 38337 for the past 743 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#20 | Peak Rs 38,139.21 | https://yogeshchor-46474-default-rtdb.firebaseio.com
+#3 | Avail Limit Rs 38,139.21 | https://yogeshchor-46474-default-rtdb.firebaseio.com
    Device: 624b3c8d7b82ba1e | Phone: 919495048425 | UPI PIN: NO
    SMS Date (IST): 03/11/2026, 05:30:00
    Sender: AD-RBLCRD-S
    SMS: INR310.00 spent at KURISUMMOOTTIL FUELS on RBL Bank credit card (8580) on 03-11-2026.AVL limit- INR38,139.21. Not you? Call 02262327777
 
-#21 | Peak Rs 36,476.7 | https://pintu-b4523-default-rtdb.firebaseio.com
-   Device: 348387b46a7f4cec | Phone: — | UPI PIN: NO
-   SMS Date (IST): 09/11/2026, 07:09:50
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX4471 has an overdue amt of Rs. 36476.7 for the past 1823 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
+#4 | Avail Limit Rs 35,000 | https://johnsean-b9267-default-rtdb.firebaseio.com
+   Device: 172ef03ccf09ad90 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 18/11/2026, 15:44:06
+   Sender: VM-RBLCRD-P
+   SMS: Hi! Give a missed call on 9870101658 to Increase Credit Limit from Rs.10000 to Rs.35000 across all your RBL Bank Credit Cards at no extra cost.
 
-#22 | Peak Rs 34,027.53 | https://kalicharan-5a546-default-rtdb.firebaseio.com
-   Device: 1de2394a05e5f255 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 10:11:52
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX0383 has an overdue amt of Rs. 34027.53 for the past 1514 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#23 | Peak Rs 33,731.64 | https://murga8-68e7a-default-rtdb.firebaseio.com
-   Device: bd823729d6b333d7 | Phone: — | UPI PIN: 635835
-   SMS Date (IST): 30/11/2026, 11:28:53
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX7870 has an overdue amt of Rs. 33731.64 for the past 1760 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#24 | Peak Rs 32,800 | https://diwakarreal-efbe8-default-rtdb.firebaseio.com
-   Device: ca621db9ff78d767 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 27/11/2026, 12:20:22
-   Sender: VM-RBLBNK-T
-   SMS: 912765 is OTP for txn of INR 32800.00 at PAYTM GOLD on RBL Bank Credit Card 1943. Valid for one time use. DO NOT SHARE IT WITH ANYONE.
-
-#25 | Peak Rs 32,434.29 | https://admin-panel-da088-default-rtdb.firebaseio.com
-   Device: 47a95d27be8a32da | Phone: — | UPI PIN: NO
-   SMS Date (IST): 16/11/2026, 22:35:10
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX9191 has an overdue amt of Rs. 32434.29 for the past 503 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#26 | Peak Rs 30,464.51 | https://andhra-a14d5-default-rtdb.firebaseio.com
+#5 | Avail Limit Rs 30,464.51 | https://andhra-a14d5-default-rtdb.firebaseio.com
    Device: e3c152f929eca4a3 | Phone: — | UPI PIN: NO
    SMS Date (IST): 01/11/2026, 17:00:23
    Sender: JM-RBLCRD-S
    SMS: INR1,640.00 spent at SURBHI INTIMATE.. on RBL Bank credit card (3459) on 01-11-2026.AVL limit- INR30,464.51. Not you? Call 02262327777
-
-#27 | Peak Rs 30,003 | https://hdhdjdjdksk-e0de0-default-rtdb.firebaseio.com
-   Device: 4d2abee0848a7b7f | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 15:06:17
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX6233 has an overdue amt of Rs. 30003 for the past 949 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#28 | Peak Rs 29,132.99 | https://ururur-f6b34-default-rtdb.firebaseio.com
-   Device: 7e70de6588dc17fd | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 04:17:22
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX9611 has an overdue amt of Rs. 29132.99 for the past 3338 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#29 | Peak Rs 28,190.28 | https://aaaa-a2ce4-default-rtdb.firebaseio.com
-   Device: 4927ff693708493e | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 05:21:14
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX0119 has an overdue amt of Rs. 28190.28 for the past 1933 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#30 | Peak Rs 27,885.15 | https://rahul-new-97-default-rtdb.firebaseio.com
-   Device: d34d9814ac2d29fd | Phone: — | UPI PIN: NO
-   SMS Date (IST): 04/11/2026, 19:56:14
-   Sender: AD-INDUSB-S
-   SMS: A/C *XX3541 debited by Rs 2040.00 towards midland.mml@rbl. RRN:667402960094. Avl Bal:27885.15. Not you? Call 18602677777 - IndusInd bank
-
-#31 | Peak Rs 26,510 | https://lokjik-10bc7-default-rtdb.firebaseio.com
-   Device: 22dbe6b662e48ee3 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 23:00:17
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX1694 has an overdue amt of Rs. 26510 for the past 323 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#32 | Peak Rs 25,000 | https://andhra-a14d5-default-rtdb.firebaseio.com
-   Device: 669d9cbda5fcccac | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 12:32:13
-   Sender: VM-RBLBNK-S
-   SMS: Your a/c XX2056 is debited for Rs.25000.00 on 30-11-26 and credited to a/c XX6490 (UPI Ref 633413468136). Not you? pls forward this SMS to 8505807500 -RBL Bank
-
-#33 | Peak Rs 21,690 | https://riya-77ef3-default-rtdb.firebaseio.com
-   Device: d2585058ba1064b7 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 23:25:31
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX0108 has an overdue amt of Rs. 21690 for the past 258 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#34 | Peak Rs 21,612.2 | https://suraj-18f60-default-rtdb.firebaseio.com
-   Device: f958cccc9d3c3238 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 09:23:07
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX7138 has an overdue amt of Rs. 21612.2 for the past 1412 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#35 | Peak Rs 21,480 | https://bunny-1979f-default-rtdb.asia-southeast1.firebasedatabase.app
-   Device: c568c43694163dc5 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 16/11/2026, 20:43:05
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX2001 has an overdue amt of Rs. 21480 for the past 585 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#36 | Peak Rs 20,849.38 | https://kumar-fd9d0-default-rtdb.firebaseio.com
-   Device: 2947413fa54727c0 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 04/11/2026, 06:48:12
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank A/c XX3817 is credited with Rs.1,000.00 on 04/11/2026  for ASSISTDESTITUTEOLDC . The Avl bal is Rs. 20,849.38.
-
-#37 | Peak Rs 20,830 | https://rohit-baedf-default-rtdb.firebaseio.com
-   Device: 2607a8faf597cea9 | Phone: +918874674772 | UPI PIN: NO
-   SMS Date (IST): 16/11/2026, 21:53:50
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX1137 has an overdue amt of Rs. 20830 for the past 518 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#38 | Peak Rs 20,598 | https://mutthebhai-28724-default-rtdb.firebaseio.com
-   Device: kuw9-bar9-1ims-jo8k | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 15:45:54
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX6365 has an overdue amt of Rs. 20598 for the past 718 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#39 | Peak Rs 20,572 | https://amsi-8308b-default-rtdb.firebaseio.com
-   Device: 640c06818a2165fa | Phone: — | UPI PIN: NO
-   SMS Date (IST): 09/11/2026, 14:23:53
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX8267 has an overdue amt of Rs. 20572 for the past 797 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#40 | Peak Rs 20,510 | https://bihariapp-4a859-default-rtdb.firebaseio.com
-   Device: ed8a4e97112e3850 | Phone: +917888864907 | UPI PIN: NO
-   SMS Date (IST): 03/11/2026, 10:36:58
-   Sender: AD-RBLBNK-S
-   SMS: Cash payment of Rs.20510 received on 03-11-2026 for Loan/Card (XX5813) Ref: DB20261103103656561261, will reflect in your account in 2 working days-RBL Bank
-
-#41 | Peak Rs 20,000 | https://yellow-a9b25-default-rtdb.firebaseio.com
-   Device: 04e1127c0ff2834d | Phone: — | UPI PIN: NO
-   SMS Date (IST): 29/11/2026, 09:44:49
-   Sender: BP-RBLCRD-S
-   SMS: INR20,000.00 spent at SRI VENKATESWARA OIL D on RBL Bank credit card (8904) on 29-11-2026.AVL limit- INR4,957.36. Not you? Call 02262327777
-
-#42 | Peak Rs 17,350 | https://sudduadmin-default-rtdb.firebaseio.com
-   Device: ef83e6c3dce4cf52 | Phone: +919928808901 | UPI PIN: NO
-   SMS Date (IST): 24/11/2026, 00:32:56
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX1892 has an overdue amt of Rs. 17350 for the past 142 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#43 | Peak Rs 16,889.41 | https://abbook-f6776-default-rtdb.firebaseio.com
-   Device: 080b61077039b851 | Phone: 919766801503 | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 05:49:46
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX8955 has an overdue amt of Rs. 16889.41 for the past 1638 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#44 | Peak Rs 16,241 | https://panditji-a9f4d-default-rtdb.firebaseio.com
-   Device: e72e62ada83c594b | Phone: +917479802698 | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 20:08:12
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX4133 has an overdue amt of Rs. 16241 for the past 448 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#45 | Peak Rs 15,811.6 | https://rdsuihh-default-rtdb.firebaseio.com
-   Device: aff69670dde0e1c3 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 07:15:31
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX1563 has an overdue amt of Rs. 15811.6 for the past 1657 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#46 | Peak Rs 15,000.81 | https://kumar-b9b80-default-rtdb.firebaseio.com
-   Device: 4e4613ab1059395f | Phone: — | UPI PIN: NO
-   SMS Date (IST): 16/11/2026, 19:09:27
-   Sender: VM-CANBNK-S
-   SMS: An amount of INR 15,000.00 has been credited to XXXX1658 on 16/11/2026 towards NEFT by Sender LEAFRESH SUPER MART, IFSC RATN0000999, Sender A/c XXXX0508, RBL BANK LIMITED, HEAD OFFICE, UTR 000557880101, Total Avail. Bal INR 15000.81- Canara Bank
-
-#47 | Peak Rs 14,850 | https://chandan-da30-default-rtdb.firebaseio.com
-   Device: 4e3525aef340d007 | Phone: 919528624926 | UPI PIN: NO
-   SMS Date (IST): 07/11/2026, 15:09:49
-   Sender: VM-RBLBNK-S
-   SMS: INR 1614.00 credited to RBL Bank a/c xx4850 on . (Ref -NEFT/HDFCH01395065876/RICHACO EXPORTS PRIVATE LIMI). avl.bal. INR 14850.00
-
-#48 | Peak Rs 13,499.11 | https://rahhah-ad63d-default-rtdb.firebaseio.com
-   Device: 020e8e478680ce7e | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 08:21:21
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX5291 has an overdue amt of Rs. 13499.11 for the past 1806 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#49 | Peak Rs 12,813.53 | https://tesla-c72aa-default-rtdb.firebaseio.com
-   Device: 2dc8011f1c7dc7d4 | Phone: 9709248921 | UPI PIN: NO
-   SMS Date (IST): 04/11/2026, 07:34:18
-   Sender: JD-BOBSMS-S
-   SMS: Rs.2090.00 Dr. from A/C XXXXXX6963 and Cr. to payin.nabfinslimited@rbl. Ref:667473868026. AvlBal:Rs12813.53(2026:11:04 07:34:10). Not you? Call 18005700/5000-BOB
-
-#50 | Peak Rs 12,526.06 | https://asif-71c22-default-rtdb.firebaseio.com
-   Device: 0e0a9236460b2d4a | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 08:18:52
-   Sender: CP-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX7239 has an overdue amt of Rs. 12526.06 for the past 1741 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#51 | Peak Rs 10,220 | https://pm17-b35f0-default-rtdb.asia-southeast1.firebasedatabase.app
-   Device: 1f09e453b6a2b6d3 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 28/11/2026, 01:22:50
-   Sender: VK-RBLBNK-T
-   SMS: 867306 is OTP for txn of INR 10220.00 at DIGI GOLD  on RBL Bank Credit Card 5669. Valid for one time use. DO NOT SHARE IT WITH ANYONE.
-
-#52 | Peak Rs 10,200 | https://arun-99ad8-default-rtdb.firebaseio.com
-   Device: 87dcc1b397a74c6f | Phone: — | UPI PIN: NO
-   SMS Date (IST): 07/11/2026, 11:30:24
-   Sender: JX-HDFCBK-T
-   SMS: Sent Rs.10200.00
-From HDFC Bank A/C *3418
-To RBL Bank Credit Card
-On 07/11/26
-Ref 658594923111
-Not You?
-Call 18002586161/SMS BLOCK UPI to 7308080808
-
-#53 | Peak Rs 9,845.23 | https://fir-928c1-default-rtdb.firebaseio.com
-   Device: 40463fd9c6d4b664 | Phone: 919730421811 | UPI PIN: NO
-   SMS Date (IST): 13/11/2026, 10:08:20
-   Sender: JD-RBLCRD-S
-   SMS: INR9,845.23 spent at RSP*TATA AIG GENERAL I on RBL Bank credit card (4756) on 13-11-2026.AVL limit- INR9,497.53. Not you? Call 02262327777
-
-#54 | Peak Rs 8,804.56 | https://chantu-ab63a-default-rtdb.firebaseio.com
-   Device: a8b4cea840c3ebb7 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 11/11/2026, 12:42:09
-   Sender: AD-INDUSB-S
-   SMS: A/C *XX0249 debited by Rs 2300.00 towards namraibl.twinline@rbl. RRN:668144441871. Avl Bal:8804.56. Not you? Call 18602677777 - IndusInd bank
-
-#55 | Peak Rs 8,119.68 | https://pmkisan-4f856-default-rtdb.firebaseio.com
-   Device: 87275999ae4eb43d | Phone: 9936373644 | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 03:09:14
-   Sender: JM-RBLBNK-S
-   SMS: INR 1280.00 credited to RBL Bank a/c xx0940 on 30-11-2026. (Ref -NEFT/YESAQ6334041DC11/PAYTM PAYMENTS SERVICES LIMI). avl.bal. INR 8119.68
-
-#56 | Peak Rs 7,518.12 | https://gadiwala-7f08f-default-rtdb.asia-southeast1.firebasedatabase.app
-   Device: f770b62ec11090d6 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 10:40:19
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX6035 has an overdue amt of Rs. 7518.12 for the past 1043 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#57 | Peak Rs 6,228.45 | https://amit-f84e6-default-rtdb.firebaseio.com
-   Device: 39b4ee9cabcac386 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 10:03:11
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX0474 has an overdue amt of Rs. 6228.45 for the past 1147 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#58 | Peak Rs 6,073.96 | https://sandeep-sut-aadmi-default-rtdb.firebaseio.com
-   Device: 5d05068287af93be | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 12:32:19
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX9397 has an overdue amt of Rs. 6073.96 for the past 1638 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#59 | Peak Rs 5,986.89 | https://pawan-82f4b-default-rtdb.firebaseio.com
-   Device: 950696e9f53859fb | Phone: 917399154200 | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 04:46:45
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX9742 has an overdue amt of Rs. 5986.89 for the past 1905 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#60 | Peak Rs 5,915 | https://surja-577f6-default-rtdb.firebaseio.com
-   Device: a03be0e71f8b52c2 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 05/11/2026, 16:13:33
-   Sender: VA-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XXXXXXXXXX3806 has an overdue amt of Rs. 5915 for the past 999 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#61 | Peak Rs 5,819 | https://deposit-56c5f-default-rtdb.firebaseio.com
-   Device: 1ba5b525310b3409 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 05/11/2026, 12:21:47
-   Sender: JM-RBLBNK-S
-   SMS: Fund Transfer of INR 5819.00 debited from RBL Bank A/c xx8580 on 05-11-2026 vide Ref No.ACH DR-TP ACH POONA-HSBC00399000012046-AD16230992. Avl bal INR 2368.45. If not you, pls forward this SMS to 918505807500.
-
-#62 | Peak Rs 5,280 | https://amar-c91e8-default-rtdb.firebaseio.com
-   Device: 04ca1b0436a34630 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 20/11/2026, 07:16:04
-   Sender: BP-RBLBNK-S
-   SMS: Greetings from RBL Bank! NACH debit of Rs. 5280.00 with ref. No. T05998210325034947 has been returned from your a/c XXXXXXXX4805 with reason - BALANCE INSUFFICIENT. Please call +91 22 61156300 for any assistance.
-
-#63 | Peak Rs 5,050.16 | https://vnsatechh20-default-rtdb.firebaseio.com
-   Device: 908b171a55f64a0d | Phone: — | UPI PIN: NO
-   SMS Date (IST): 12/11/2026, 14:05:12
-   Sender: VA-RBLBNK-T
-   SMS: 809867 is OTP for txn of INR 5050.16 at HP Pay on RBL Bank Credit Card 1874. Valid for one time use. DO NOT SHARE IT WITH ANYONE.
-
-#64 | Peak Rs 5,000 | https://ajay-bab2c-default-rtdb.firebaseio.com
-   Device: e3c305bbdbd8fa01 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 15/11/2026, 12:35:23
-   Sender: JX-RBLBNK-S
-   SMS: Your a/c XX6476 is debited for Rs.5000.00 on 15-11-26 and credited to a/c XX2216 (UPI Ref 591721070780). Not you? pls forward this SMS to 8505807500 -RBL Bank
-
-#65 | Peak Rs 4,779.87 | https://kundan-de831-default-rtdb.firebaseio.com
-   Device: 542ba6f5a7786198 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 06:11:07
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX2437 has an overdue amt of Rs. 4779.87 for the past 2183 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#66 | Peak Rs 4,703 | https://lucky-4cd61-default-rtdb.firebaseio.com
-   Device: c5c28f9129282639 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 12/11/2026, 17:38:41
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.4703 received on 12-11-2026 for Loan/Card (XX2713) Ref: DB20261112173835216175, will reflect in your account in 2 working days-RBL Bank
-
-#67 | Peak Rs 4,520 | https://judebellingham-default-rtdb.firebaseio.com
-   Device: a6babe45d47c4a80 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 16/11/2026, 16:52:49
-   Sender: AD-RBLBNK-S
-   SMS: Cash payment of Rs.4520 received on 16-11-2026 for Loan/Card (XX6283) Ref: DB20261116165247950830, will reflect in your account in 2 working days-RBL Bank
-
-#68 | Peak Rs 4,520 | https://khusi-bee0c-default-rtdb.firebaseio.com
-   Device: b40feb79970e7e91 | Phone: 918427155071 | UPI PIN: 720326
-   SMS Date (IST): 10/11/2026, 17:29:28
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.4520 received on 10-11-2026 for Loan/Card (XX6736) Ref: DB20261110172911367683, will reflect in your account in 2 working days-RBL Bank
-
-#69 | Peak Rs 4,520 | https://lord-madara-d721c-default-rtdb.firebaseio.com
-   Device: 2816fbef791d0d9a | Phone: — | UPI PIN: NO
-   SMS Date (IST): 11/11/2026, 18:57:06
-   Sender: AD-RBLBNK-S
-   SMS: Cash payment of Rs.4520 received on 11-11-2026 for Loan/Card (XX2517) Ref: DB20261111185703825553, will reflect in your account in 2 working days-RBL Bank
-
-#70 | Peak Rs 4,520 | https://senti-a5acf-default-rtdb.firebaseio.com
-   Device: be15995ee800f157 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 13/11/2026, 18:48:36
-   Sender: AD-RBLBNK-S
-   SMS: Cash payment of Rs.4520 received on 13-11-2026 for Loan/Card (XX7903) Ref: DB20261113184834299476, will reflect in your account in 2 working days-RBL Bank
-
-#71 | Peak Rs 4,500 | https://lelopelo-2ce29-default-rtdb.firebaseio.com
-   Device: f5ad2a68c66c5e27 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 15/11/2026, 17:49:57
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.4500 received on 15-11-2026 for Loan/Card (XX5607) Ref: DB20261115174953929986, will reflect in your account in 2 working days-RBL Bank
-
-#72 | Peak Rs 4,480 | https://admin-7deff-default-rtdb.firebaseio.com
-   Device: 75e8755fc1d57c82 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 10/11/2026, 05:30:00
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.4480 received on 10-11-2026 for Loan/Card (XX9430) Ref: DB20261110194710297410, will reflect in your account in 2 working days-RBL Bank
-
-#73 | Peak Rs 4,348 | https://rto05-f8e82-default-rtdb.firebaseio.com
-   Device: f6e88e65eecd4653 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 01/11/2026, 11:41:24
-   Sender: VA-RBLBNK-S
-   SMS: Your a/c XX8833 is debited for Rs.4348.00 on 01-11-26 and credited to a/c XX1247 (UPI Ref 010147509495). Not you? pls forward this SMS to 8505807500 -RBL Bank
-
-#74 | Peak Rs 4,240.44 | https://system-91c56-default-rtdb.firebaseio.com
-   Device: 8c7e187ca294a190 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 30/11/2026, 04:30:02
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX6830 has an overdue amt of Rs. 4240.44 for the past 1944 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#75 | Peak Rs 4,000 | https://ooooopoooo-default-rtdb.firebaseio.com
-   Device: 5a3b0e1b51908c53 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 10/11/2026, 21:40:12
-   Sender: JD-BOBSMS-S
-   SMS: Rs.4000.00 Dr. from A/C XXXXXX8069 and Cr. to namraibl.twinline@rbl. Ref:668069007741. AvlBal:Rs2.64(2026:11:10 09:40:03). Not you? Call 18005700/5000-BOB
-
-#76 | Peak Rs 4,000 | https://sandeep-539b2-default-rtdb.firebaseio.com
-   Device: 9ec0dd496a6ba735 | Phone: 6002531673 | UPI PIN: NO
-   SMS Date (IST): 17/11/2026, 14:48:57
-   Sender: JM-RBLBNK-S
-   SMS: RBL Bank Debit card 5478 is Debited for ATM of Rs 4000 on 17/11/26 14:48 at OPP TARAPUR RAILWAY. Avl bal Rs 3.19. Not you, fwd this SMS to 918505807500
-
-#77 | Peak Rs 3,751.85 | https://okkkk-ed484-default-rtdb.asia-southeast1.firebasedatabase.app
-   Device: 56c19f1154112df3 | Phone: 918349463159 | UPI PIN: NO
-   SMS Date (IST): 04/11/2026, 12:22:12
-   Sender: AX-INDUSB-S
-   SMS: A/C *XX7490 debited by Rs 2350.00 towards fusion.twinline@rbl. RRN:040933835143. Avl Bal:3751.85. Not you? Call 18602677777 - IndusInd bank
-
-#78 | Peak Rs 3,710 | https://gggg-3542b-default-rtdb.firebaseio.com
-   Device: 1f5dcfffe060d634 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 27/11/2026, 17:10:15
-   Sender: AD-RBLBNK-S
-   SMS: Cash payment of Rs.3710 received on 27-11-2026 for Loan/Card (XX5218) Ref: DB20261127171006105744, will reflect in your account in 2 working days-RBL Bank
-
-#79 | Peak Rs 3,678 | https://rto05-f8e82-default-rtdb.firebaseio.com
-   Device: 71fffad045f06b7f | Phone: — | UPI PIN: NO
-   SMS Date (IST): 28/11/2026, 15:45:41
-   Sender: VD-RBLBNK-S
-   SMS: Greetings from RBL Bank! NACH debit of Rs. 3678.00 with ref. No. Cholamandalaminvestm has been returned from your a/c XXXXXXXX5157 with reason - BALANCE INSUFFICIENT. Please call +91 22 61156300 for any assistance.
-
-#80 | Peak Rs 3,670 | https://kumar-b9b80-default-rtdb.firebaseio.com
-   Device: 0a3e1bfafe575f9c | Phone: — | UPI PIN: NO
-   SMS Date (IST): 14/11/2026, 15:36:36
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.3670 received on 14-11-2026 for Loan/Card (XX5141) Ref: DB20261114153628187366, will reflect in your account in 2 working days-RBL Bank
-
-#81 | Peak Rs 3,440 | https://noonda-756b8-default-rtdb.firebaseio.com
-   Device: 802065f2dd85a230 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 11/11/2026, 14:38:54
-   Sender: JD-NSDLPB-S
-   SMS: A/c XX4950 debited Rs 3440.00 on 11-Nov-26 for linked midland.mml@rbl. UPI Ref 829531806029 - NSDLPB
-
-#82 | Peak Rs 3,210 | https://someseext-default-rtdb.firebaseio.com
-   Device: 6efb35b8bcf10e42 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 10/11/2026, 18:00:01
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.3210 received on 10-11-2026 for Loan/Card (XX6849) Ref: DB20261110175957132246, will reflect in your account in 2 working days-RBL Bank
-
-#83 | Peak Rs 3,210 | https://tdtdg-3697e-default-rtdb.firebaseio.com
-   Device: 5d897606c65ab248 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 17/11/2026, 18:28:40
-   Sender: AD-RBLBNK-S
-   SMS: Cash payment of Rs.3210 received on 17-11-2026 for Loan/Card (XX2242) Ref: DB20261117182834272069, will reflect in your account in 2 working days-RBL Bank
-
-#84 | Peak Rs 3,190 | https://hulu-89a60-default-rtdb.firebaseio.com
-   Device: 3ebfa0ca8c70043e | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 19:10:15
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.3190 received on 23-11-2026 for Loan/Card (XX0896) Ref: DB20261123191007199816, will reflect in your account in 2 working days-RBL Bank
-
-#85 | Peak Rs 3,150 | https://fir-2df8c-default-rtdb.firebaseio.com
-   Device: 402edb81af81e87e | Phone: 918319927962 | UPI PIN: 8319|N/A|00|00|000|Unknown
-   SMS Date (IST): 07/11/2026, 20:39:13
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.3150 received on 07-11-2026 for Loan/Card (XX8334) Ref: DB20261107203907143774, will reflect in your account in 2 working days-RBL Bank
-
-#86 | Peak Rs 3,090 | https://rahul-new-97-default-rtdb.firebaseio.com
-   Device: eedd9609caa68930 | Phone: +919926845464 | UPI PIN: NO
-   SMS Date (IST): 13/11/2026, 15:09:40
-   Sender: JM-RBLCRD-S
-   SMS: INR3,090.00 spent at PHONEPEWALLETTOPUP.. on RBL Bank credit card (3439) on 13-11-2026.AVL limit- INR795.98. Not you? Call 02262327777
-
-#87 | Peak Rs 3,005 | https://blackdoglover-ca879-default-rtdb.firebaseio.com
-   Device: 8b3f45067a3a4e8c | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 15:58:31
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX5391 has an overdue amt of Rs. 3005 for the past 535 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#88 | Peak Rs 2,940 | https://comeback-e940e-default-rtdb.firebaseio.com
-   Device: 0c6f717fbd382288 | Phone: +917970375973 | UPI PIN: NO
-   SMS Date (IST): 14/11/2026, 10:44:25
-   Sender: AD-RBLBNK-S
-   SMS: Payment of INR 2,940.00 received towards your RBL Bank JLG Loan a/c XX9844 with ref no BBPSPP016318BB6OE0TSL241 has been credited. For assistance, call 02261846300.
-
-#89 | Peak Rs 2,940 | https://tiwaribaba420-1e1f3-default-rtdb.firebaseio.com
-   Device: 6a5b724e4a8e510d | Phone: — | UPI PIN: NO
-   SMS Date (IST): 25/11/2026, 23:41:06
-   Sender: CP-RBLBNK-S
-   SMS: Payment of INR 2,940.00 received towards your RBL Bank JLG Loan a/c XX4612 with ref no BBPSYB416329IPXYDB5UWVAG has been credited. For assistance, call 02261846300.
-
-#90 | Peak Rs 2,730 | https://amar-69ccc-default-rtdb.firebaseio.com
-   Device: 19cc8f8fd7106ef5 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 06/11/2026, 19:01:02
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.2730 received on 06-11-2026 for Loan/Card (XX9888) Ref: DB20261106190100010018, will reflect in your account in 2 working days-RBL Bank
-
-#91 | Peak Rs 2,730 | https://college-37fc8-default-rtdb.firebaseio.com
-   Device: f5db162dfc605655 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 05/11/2026, 18:02:25
-   Sender: AD-RBLBNK-S
-   SMS: Cash payment of Rs.2730 received on 05-11-2026 for Loan/Card (XX2476) Ref: DB20261105175609180944, will reflect in your account in 2 working days-RBL Bank
-
-#92 | Peak Rs 2,730 | https://hjhhjj-89fda-default-rtdb.firebaseio.com
-   Device: 95b2b66b1897f7ea | Phone: — | UPI PIN: NO
-   SMS Date (IST): 17/11/2026, 16:34:24
-   Sender: AX-RBLBNK-S
-   SMS: Payment of INR 2,730.00 received towards your RBL Bank JLG Loan a/c XX4973 with ref no BBPSPP016321BB1SN19YR229 has been credited. For assistance, call 02261846300.
-
-#93 | Peak Rs 2,730 | https://lelopelo-2ce29-default-rtdb.firebaseio.com
-   Device: 4849cdc1af0e0ec7 | Phone: +918003251262 | UPI PIN: NO
-   SMS Date (IST): 14/11/2026, 18:13:48
-   Sender: AX-RBLBNK-S
-   SMS: Payment of INR 2,730.00 received towards your RBL Bank JLG Loan a/c XX5340 with ref no BBPSPP016318BB1SN1ELJ822 has been credited. For assistance, call 02261846300.
-
-#94 | Peak Rs 2,730 | https://newpenal4sept-default-rtdb.firebaseio.com
-   Device: 92ffe6a800d5c79d | Phone: — | UPI PIN: NO
-   SMS Date (IST): 29/11/2026, 21:21:47
-   Sender: AD-RBLBNK-S
-   SMS: Cash payment of Rs.2730 received on 29-11-2026 for Loan/Card (XX5565) Ref: DB20261129212141208510, will reflect in your account in 2 working days-RBL Bank
-
-#95 | Peak Rs 2,670 | https://gojo-4ede8-default-rtdb.firebaseio.com
-   Device: ed9b1ce02e694454 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 14/11/2026, 18:27:23
-   Sender: AD-RBLBNK-S
-   SMS: Payment of INR 2,670.00 received towards your RBL Bank JLG Loan a/c XX8289 with ref no BBPSPP016318BB3MX1F7N918 has been credited. For assistance, call 02261846300.
-
-#96 | Peak Rs 2,670 | https://iplarr-panel-default-rtdb.firebaseio.com
-   Device: 53341d41465b21e8 | Phone: 8650624763 | UPI PIN: NO
-   SMS Date (IST): 06/11/2026, 20:46:59
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.2670 received on 06-11-2026 for Loan/Card (XX6936) Ref: DB20261106204656841664, will reflect in your account in 2 working days-RBL Bank
-
-#97 | Peak Rs 2,500 | https://sbi-card-palta-default-rtdb.firebaseio.com
-   Device: 9e6ccb1bde0fa041 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 02/11/2026, 19:50:57
-   Sender: BP-RBLCRD-S
-   SMS: ALERT: Incorrect CVV entered. Please enter correct CVV to complete purchase of INR 2,500.00 on your RBL Bank Credit Card (xx6245).
-
-#98 | Peak Rs 2,450 | https://haah-d6934-default-rtdb.firebaseio.com
-   Device: 2dbd2352cc91b043 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 12/11/2026, 10:54:18
-   Sender: JD-BOBSMS-S
-   SMS: Rs.2450.00 Dr. from A/C XXXXXX9707 and Cr. to sindhujamicrocredit@rbl. Ref:618013923105. AvlBal:Rs570.15(2026:11:12 10:54:16). Not you? Call 18005700/5000-BOB
-
-#99 | Peak Rs 2,240 | https://gggdhd-2fc19-default-rtdb.firebaseio.com
-   Device: f39aebe9df931c9e | Phone: — | UPI PIN: NO
-   SMS Date (IST): 11/11/2026, 10:30:22
-   Sender: AD-INDUSB-S
-   SMS: A/C *XX2962 debited by Rs 2240.00 towards namraibl.twinline@rbl. RRN:668146575668. Avl Bal:1166.00. Not you? Call 18602677777 - IndusInd bank
-
-#100 | Peak Rs 2,140 | https://bhjkkj-8a51b-default-rtdb.firebaseio.com
-   Device: ebda9ac3c506bcf1 | Phone: +917898581614 | UPI PIN: NO
-   SMS Date (IST): 07/11/2026, 20:43:01
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.2140 received on 07-11-2026 for Loan/Card (XX8605) Ref: DB20261107204307933978, will reflect in your account in 2 working days-RBL Bank
-
-#101 | Peak Rs 2,140 | https://jjjjjayho-default-rtdb.firebaseio.com
-   Device: 5d2f8e52bb0c1813 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 06/11/2026, 19:55:11
-   Sender: AX-RBLBNK-S
-   SMS: Cash payment of Rs.2140 received on 06-11-2026 for Loan/Card (XX5617) Ref: DB20261106194508963280, will reflect in your account in 2 working days-RBL Bank
-
-#102 | Peak Rs 2,140 | https://rcbraja-ecefb-default-rtdb.firebaseio.com
-   Device: ce52876bddffc95c | Phone: — | UPI PIN: NO
-   SMS Date (IST): 24/11/2026, 01:27:34
-   Sender: AD-RBLBNK-S
-   SMS: Payment of INR 2,140.00 received towards your RBL Bank JLG Loan a/c XX8079 with ref no HGANP068280034375327 has been credited. For assistance, call 02261846300.
-
-#103 | Peak Rs 2,140 | https://vishnu-2ac18-default-rtdb.firebaseio.com
-   Device: ce6e2e4958d289a6 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 07/11/2026, 16:59:07
-   Sender: AX-RBLBNK-S
-   SMS: Payment of INR 2,140.00 received towards your RBL Bank JLG Loan a/c XX0560 with ref no BBPSPP016311BB6OE1B4R141 has been credited. For assistance, call 02261846300.
-
-#104 | Peak Rs 2,000 | https://rajubaba-230ca-default-rtdb.asia-southeast1.firebasedatabase.app
-   Device: 8260c73381283c2d | Phone: — | UPI PIN: NO
-   SMS Date (IST): 14/11/2026, 13:32:14
-   Sender: VM-RBLBNK-S
-   SMS: Your a/c no. XX7880 is credited for Rs.2000.00 on 2026-11-14 13:30:11 and debited from a/c no. XX3201 (UPI Ref no 668496729574)- RBL Bank
-
-#105 | Peak Rs 1,975 | https://sky-loedd-default-rtdb.firebaseio.com
-   Device: ac091d536084cf09 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 05/11/2026, 18:18:12
-   Sender: AX-RBLBNK-S
-   SMS: Payment of INR 1,975.00 received towards your RBL Bank JLG Loan a/c XX5884 with ref no BPAYPP016309BB3AC1ET3121 has been credited. For assistance, call 02261846300.
-
-#106 | Peak Rs 1,800 | https://admin-panel-9e55a-default-rtdb.firebaseio.com
-   Device: 81bcd15c698bd352 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 10/11/2026, 11:06:21
-   Sender: AX-RBLBNK-S
-   SMS: Rs. 1,800.00 has been debited from your RBL Bank A/c XX1939 on 10/11/2026 11:04:58, vide ref 990S7119391001. Avl bal is Rs 13.82. For assistance, call 02261846300.
-
-#107 | Peak Rs 1,776.23 | https://hfyugdert-default-rtdb.firebaseio.com
-   Device: f2e2142c5a228a44 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 23/11/2026, 07:12:53
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX6608 has an overdue amt of Rs. 1776.23 for the past 1872 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#108 | Peak Rs 1,635.82 | https://monal-f8077-default-rtdb.firebaseio.com
-   Device: 13e45ef6edccbc6c | Phone: — | UPI PIN: NO
-   SMS Date (IST): 13/11/2026, 16:12:21
-   Sender: AD-RBLBNK-S
-   SMS: Your RBL Bank A/c XX2527 is credited with Rs.27.60 on 13/11/2026  for HPCLLPGSUBSIDYP1126 . The Avl bal is Rs. 1,635.82.
-
-#109 | Peak Rs 1,272 | https://rajkk-ac73c-default-rtdb.firebaseio.com
-   Device: 6aa20006e65c4be7 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 26/11/2026, 03:02:16
-   Sender: JX-HDFCBK-S
-   SMS: Credit Alert!
-Rs.1272.00 credited to HDFC Bank A/c XX5228 on 26-11-26 from VPA *na-1@rbl (UPI 633022010995)
-
-#110 | Peak Rs 1,203 | https://oct-65a9d-default-rtdb.firebaseio.com
-   Device: 8351f8fa22fb0d16 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 05/11/2026, 16:15:33
-   Sender: JD-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XXXXXXXXXX3702 has an overdue amt of Rs. 1203 for the past 999 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#111 | Peak Rs 1,100 | https://lighat-f6298-default-rtdb.firebaseio.com
-   Device: b799add29d6dcc0f | Phone: — | UPI PIN: NO
-   SMS Date (IST): 24/11/2026, 09:57:27
-   Sender: JX-BOBSMS-S
-   SMS: Rs.1100.00 Dr. from A/C XXXXXX3371 and Cr. to fusion.twinline@rbl. Ref:020147636834. AvlBal:Rs59.16(2026:11:24 09:57:21). Not you? Call 18005700/5000-BOB
-
-#112 | Peak Rs 1,031.95 | https://rupesh-9a0ec-default-rtdb.firebaseio.com
-   Device: bab76623513aa0a0 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 25/11/2026, 10:14:27
-   Sender: JK-BOBSMS-S
-   SMS: Rs.1000.00 Dr. from A/C XXXXXX3601 and Cr. to trendy.mdpy@rbl. Ref:724185166861. AvlBal:Rs1031.95(2026:11:25 10:14:22). Not you? Call 18005700/5000-BOB
-
-#113 | Peak Rs 910 | https://dholki-84e4e-default-rtdb.firebaseio.com
-   Device: 198878e9615988d9 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 10/11/2026, 00:48:04
-   Sender: AX-RBLBNK-S
-   SMS: Your RBL Bank Loan A/C XX4022 has an overdue amt of Rs. 910 for the past 1 days. We request you to clear the total overdue amt at the earliest. Please note delayed payments are reported to credit bureaus. For assistance, call 02261846300.
-
-#114 | Peak Rs 801 | https://nsnskj-3048d-default-rtdb.firebaseio.com
-   Device: a8a431df2ccb360b | Phone: — | UPI PIN: NO
-   SMS Date (IST): 04/11/2026, 05:30:00
-   Sender: CP-RBLBNK-S
-   SMS: Your a/c no. XX0204 is credited for Rs.801.00 on 2026-11-04 12:10:00 and debited from a/c no. XX3128 (UPI Ref no 360785718403)- RBL Bank
-
-#115 | Peak Rs 649 | https://sunil-beta-default-rtdb.firebaseio.com
-   Device: 1629617bf6c683e9 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 11/11/2026, 03:25:03
-   Sender: JK-MGBBNK-S
-   SMS: Your a/c no. XXXX455662 is debited Rs.649.00 on 11-11-26 and a/c linked to virtual address storytv@rblbank is credited (UPI Ref no 631534132440)MGB
-
-#116 | Peak Rs 600 | https://akash-38b6f-default-rtdb.firebaseio.com
-   Device: af0538769529095b | Phone: — | UPI PIN: NO
-   SMS Date (IST): 28/11/2026, 01:04:29
-   Sender: VM-RBLBNK-S
-   SMS: Your a/c no. XX2543 is credited for Rs.600.00 on 2026-11-28 01:04:23 and debited from a/c no. XX7772 (UPI Ref no 133441442348)- RBL Bank
-
-#117 | Peak Rs 194.9 | https://neraj-panel-default-rtdb.firebaseio.com
-   Device: fb593d6ae9a42f78 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 24/11/2026, 23:55:49
-   Sender: JX-BOBSMS-S
-   SMS: Rs.100.00 Dr. from A/C XXXXXX7752 and Cr. to EXOLAVARIO.mdpy@rbl. Ref:007359335388. AvlBal:Rs194.90(2026:11:24 11:55:42). Not you? Call 18005700/5000-BOB
-
-#118 | Peak Rs 100 | https://rahul-78a70-default-rtdb.firebaseio.com
-   Device: dc85bb40aed30af3 | Phone: 919570636329 | UPI PIN: NO
-   SMS Date (IST): 15/11/2026, 22:32:00
-   Sender: VM-RBLBNK-S
-   SMS: Your a/c XX6672 is debited for Rs.100.00 on 15-11-26 and credited to a/c XX4160 (UPI Ref 220622020070). Not you? pls forward this SMS to 8505807500 -RBL Bank
-
-#119 | Peak Rs 20 | https://navin2580-fe931-default-rtdb.firebaseio.com
-   Device: 02a1c889e7a24547 | Phone: — | UPI PIN: NO
-   SMS Date (IST): 22/11/2026, 21:10:02
-   Sender: VM-RBLBNK-S
-   SMS: Your a/c XX7977 is debited for Rs.20.00 on 22-11-26 and credited to a/c XX2063 (UPI Ref 632670230900). Not you? pls forward this SMS to 8505807500 -RBL Bank
-
-#120 | Peak Rs 1 | https://rajubaba-230ca-default-rtdb.asia-southeast1.firebasedatabase.app
-   Device: 78834d04b5bc21ce | Phone: — | UPI PIN: NO
-   SMS Date (IST): 15/11/2026, 22:00:34
-   Sender: JD-MGBBNK-S
-   SMS: Your a/c no. XXXX880368 is debited Rs.1.00 on 15-11-26 and a/c linked to virtual address masterai@rblbank is credited (UPI Ref no 631943103305)MGB
