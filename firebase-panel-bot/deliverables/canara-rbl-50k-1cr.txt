@@ -1,0 +1,893 @@
+Scan: 4176 panels | online SMS devices: 15866 | time 147s
+Filter Canara peak Rs 50,000 – 1,00,00,000
+Canara matches: 69
+RBL credit card matches: 151
+
+========== CANARA BANK (bada→chota) ==========
+#1 | Peak Rs 17,32,235.72 | https://rani-4e630-default-rtdb.firebaseio.com
+   Device: c5a4920ef6e24931 | Phone: +919976812160 | UPI PIN: NO
+   SMS: Advance amount of Rs.INR 1,00,000.00 credited to Loan A/c XXXXXX863 on 27-NOV-26. Total outstanding Rs.INR 17,32,235.72.
+
+#2 | Peak Rs 15,14,798.71 | https://okay-dd6e8-default-rtdb.firebaseio.com
+   Device: 07936d4d2b9c7d8c | Phone: — | UPI PIN: NO
+   SMS: 308612 is OTP to approve RTGS fund trf of INR 1514798.71 to HPCL from A/C ending 3529 through IB at 10.11.2026 12:33:40.
+
+#3 | Peak Rs 10,00,000 | https://vivek-sign-admin-default-rtdb.firebaseio.com
+   Device: 726f4c291a1088a8 | Phone: 919844827615 | UPI PIN: NO
+   SMS: An amount of INR 10,00,000.00 has been DEBITED to your account XXX712 on 31/10/2026 towards Fund Transfer. Total Avail.b
+
+#4 | Peak Rs 6,00,802.31 | https://vishal-mc-1deb9-default-rtdb.firebaseio.com
+   Device: 13836b5258aa34d5 | Phone: — | UPI PIN: 2580
+   SMS: Dear Customer, Acct XXX301 credited with INR 15,000.00 on 12/11/26 from KANCHI  SUJA; UPI:631694746683; Bal INR 6,00,802
+
+#5 | Peak Rs 5,98,494.16 | https://ankit-c38e5-default-rtdb.firebaseio.com
+   Device: dea559e7a81878ae | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX0144 credited with INR 5,000.00 on 29/11/26 from PRASHANT SRI; UPI:633313794133; Bal INR 5,98,49
+
+#6 | Peak Rs 5,00,062.79 | https://sarwan-67f5c-default-rtdb.europe-west1.firebasedatabase.app
+   Device: 96fa76edb37d4ae3 | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 4,50,000.00 has been credited to XXXX5634 on 06/11/2026 towards RTGS by Sender MAHESHWARI AND COMPANY, 
+
+#7 | Peak Rs 4,84,847 | https://admin-panel-794df-default-rtdb.firebaseio.com
+   Device: 2e3d1f31d660585e | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 4,84,000.00 has been credited to XXX008 on 11/11/2026 towards RTGS by Sender TOTA UTPANNAGALA MARATA SA
+
+#8 | Peak Rs 4,76,621.07 | https://katil-bro-default-rtdb.firebaseio.com
+   Device: 812870a5586a7696 | Phone: — | UPI PIN: NO
+   SMS: Your a/c XXXX7169 CREDITED with INR 35.17 on 05/11/2026. Avail.bal INR 4,76,621.07. - Canara Bank
+
+#9 | Peak Rs 4,02,927.28 | https://gvyp-17416-default-rtdb.firebaseio.com
+   Device: e0ae47f17c8f9985 | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 4,00,000.00 has been credited to XXXX6412 on 25/11/2026 towards NEFT by Sender MUKAN SINGH, IFSC PUNB00
+
+#10 | Peak Rs 4,00,576.42 | https://vatmdj-default-rtdb.firebaseio.com
+   Device: 43301b5a26c3520e | Phone: — | UPI PIN: NO
+   SMS: A/c XXXXX00948 linked to card  debited Rs.INR 400.00 on 13/11/26 ATM txn Seq 2757. Avl Bal Rs.INR 4,00,576.42. Use Canar
+
+#11 | Peak Rs 3,67,456.46 | https://spy2-fb996-default-rtdb.firebaseio.com
+   Device: 853978f7d6d3d668 | Phone: — | UPI PIN: NO
+   SMS: Rs.INR 3,67,456.46 credited to Loan A/c XXXXXX668. Loan A/c successfully closed on 25-NOV-26. -Canara Bank
+
+#12 | Peak Rs 3,66,958.89 | https://manshadevi-default-rtdb.firebaseio.com
+   Device: 7f0292cb26ca6020 | Phone: 919110971178 | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX1684 Dr. INR 45.00 on 01/11/26 to Pawan Kumar; UPI: 667199464302; Bal INR 3,66,958.89.Not you?SM
+
+#13 | Peak Rs 3,59,683.16 | https://rahul-new-97-default-rtdb.firebaseio.com
+   Device: eedd9609caa68930 | Phone: +919926845464 | UPI PIN: NO
+   SMS: An amount of INR 3,51,000.00 has been CREDITED to your account XXX404 on 17/11/2026.Total Avail.bal INR 3,59,683.16.- Ca
+
+#14 | Peak Rs 3,40,000 | https://abhishek-panel-ff83e-default-rtdb.firebaseio.com
+   Device: 3e9f1f98d3ae4d9d | Phone: — | UPI PIN: NO
+   SMS: INR 3,40,000.00 DEBITED to A/c XXX050 on 11/11/2026 towards Cheque Withdrawal. Total Avail.bal INR 3,915.24. - Canara Ba
+
+#15 | Peak Rs 3,00,001.43 | https://maaa-bae42-default-rtdb.firebaseio.com
+   Device: e99f968a54e66e7d | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX800 Dr. INR 1.00 on 19/11/26 to Bank Account; UPI: 000436237602; Bal INR 3,00,001.43.Not you?SMS 
+
+#16 | Peak Rs 2,95,158.34 | https://arvindv2-99be3-default-rtdb.firebaseio.com
+   Device: e9e47f77bb21aca2 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX270 credited with INR 1,000.00 on 14/11/26 from VISHAL CHAUH; UPI:029974801651; Bal INR 2,95,158.
+
+#17 | Peak Rs 2,69,472.9 | https://kapil-c9eca-default-rtdb.firebaseio.com
+   Device: 94852bb578d9a644 | Phone: — | UPI PIN: NO
+   SMS: INR 2,50,000.00 DEBITED to A/c XXX063 on 18/11/2026 towards Cheque Withdrawal. Total Avail.bal INR 2,69,472.90. - Canara
+
+#18 | Peak Rs 2,45,000 | https://sanjeet-b26e1-default-rtdb.firebaseio.com
+   Device: efdb42d64873b666 | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 2,45,000.00 has been CREDITED to your account XXX271 on 18/11/2026.Total Avail.bal INR 2,43,543.00.- Ca
+
+#19 | Peak Rs 2,39,980.01 | https://rahhah-ad63d-default-rtdb.firebaseio.com
+   Device: 1a2e52672c1e784c | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX401 credited with INR 2,800.00 on 04/11/26 from BIVASH  KUMA; UPI:248448060043; Bal INR 2,39,980.
+
+#20 | Peak Rs 2,22,419.7 | https://caldo-23325-default-rtdb.firebaseio.com
+   Device: ed05b4f928d9c11e | Phone: — | UPI PIN: NO
+   SMS: Rs.INR 3,000.00 credited to Loan A/c XXXXXXX3693 on 08-NOV-26. Total outstanding Rs.INR 2,22,419.70. -Canara Bank
+
+#21 | Peak Rs 2,18,648.79 | https://momo333333333333333-default-rtdb.firebaseio.com
+   Device: 737ffb46c8201c88 | Phone: — | UPI PIN: 614056|18/06/1995|00|00|000|Vijay
+   SMS: A/c XX262 Cr INR 2,18,574.00 on 24/11/26 from KRAZYBEE SER; IMPS: 632846971268; Bal INR 2,18,648.79-CanaraBank
+
+#22 | Peak Rs 2,13,163.14 | https://randikabur-43e1b-default-rtdb.firebaseio.com
+   Device: 865aa57260d5f4c0 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX191 credited with INR 2,600.00 on 04/11/26 from Ms Girija De; UPI:630895493515; Bal INR 2,13,163.
+
+#23 | Peak Rs 1,85,352.57 | https://rahul-c0867-default-rtdb.firebaseio.com
+   Device: e2ccabae45f8c6a5 | Phone: 7317849612 | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX208 Dr. INR 248.00 on 28/11/26 to Sushma; UPI: 196245141554; Bal INR 1,85,352.57.Not you?SMS BLOC
+
+#24 | Peak Rs 1,62,895.62 | https://vikash-9d3e6-default-rtdb.firebaseio.com
+   Device: 7525c6c376e92d1b | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 236.00 has been DEBITED to your account XXXX0998 on 21/11/2026 towards DEBIT CARD annual service charge
+
+#25 | Peak Rs 1,48,199.8 | https://admin-no-056-default-rtdb.firebaseio.com
+   Device: 1c7f81186d4002d2 | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 1,15,378.46 has been credited to XXX560 on 16/11/2026 towards NEFT by Sender RUCHA ENGINEERS PVT LTD, I
+
+#26 | Peak Rs 1,39,407.34 | https://ganesh-b8bbb-default-rtdb.firebaseio.com
+   Device: 09577e5e17dde175 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX252 credited with INR 50,000.00 on 10/11/26 from SHUBHAM KUMA; UPI:759373428118; Bal INR 1,39,407
+
+#27 | Peak Rs 1,29,006.18 | https://spy2-fb996-default-rtdb.firebaseio.com
+   Device: 31c3e43b3ab034a4 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX0018 credited with INR 10,000.00 on 15/11/26 from SYED MUDASIR; UPI:668511005644; Bal INR 1,29,0
+
+#28 | Peak Rs 1,09,135 | https://samullli-default-rtdb.firebaseio.com
+   Device: 92c7cb5d4d98dc40 | Phone: 918726273934 | UPI PIN: NO
+   SMS: Dear Customer, Your term Deposit XXX180/1 of INR 1,09,135.00 in Branch CIVIL LINES FAIZABAD is maturing on 10-DEC-26. We
+
+#29 | Peak Rs 1,06,673.39 | https://loki-penal-11-default-rtdb.firebaseio.com
+   Device: b053d650d37deaed | Phone: 919031804841 | UPI PIN: NO
+   SMS: Your a/c XXXXX19540 CREDITED with INR 19,123.00 on 07/11/2026. Avail.bal INR 1,06,673.39. - Canara Bank
+
+#30 | Peak Rs 1,04,380 | https://rto05-f8e82-default-rtdb.firebaseio.com
+   Device: 01b67f376a55ee67 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX580 credited with INR 1,450.00 on 05/11/26 from MUHAFIZUL IS; UPI:491098977915; Bal INR 1,04,380.
+
+#31 | Peak Rs 1,01,500 | https://amit-fd796-default-rtdb.firebaseio.com
+   Device: 65f7ca5aca5b4d8a | Phone: — | UPI PIN: NO
+   SMS: INR 1,00,000.00 credited to A/c XXX926 on 19/11/2026 towards Fund transfer from AAVARAMPOOSHG. Total Avail. Bal. INR 1,0
+
+#32 | Peak Rs 1,00,208 | https://vippanel-52ae5-default-rtdb.firebaseio.com
+   Device: 85983eac91b49c55 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX371 credited with INR 50,000.00 on 30/11/26 from AFRUJA KHATU; UPI:464735323350; Bal INR 1,00,208
+
+#33 | Peak Rs 1,00,065.91 | https://sasji-bc63b-default-rtdb.firebaseio.com
+   Device: 9c6cdcf18b229cf2 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX9046 credited with INR 1,00,000.00 on 16/11/26 from ASHOK KUMAR; UPI:668672488706; Bal INR 1,00,
+
+#34 | Peak Rs 1,00,000 | https://kolkata-rto-2-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 1c35ac867d538ac4 | Phone: +919945407989 | UPI PIN: NO
+   SMS: Dear Customer, your ECS Debit for Rs.100000 fvg HDFCLifeInsuranceCom rejected on account of Insufficient Balance. Rtn ch
+
+#35 | Peak Rs 99,670.33 | https://abhishek-panel-ff83e-default-rtdb.firebaseio.com
+   Device: c2a465c9298389cb | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX3341 Dr. INR 500.00 on 06/11/26 to REHAN ANSARI; UPI: 207297428495; Bal INR 99,670.33.Not you?SM
+
+#36 | Peak Rs 99,478.96 | https://surajkumarcourierservice-default-rtdb.firebaseio.com
+   Device: d89319a4c891a780 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX0500 credited with INR 360.00 on 29/11/26 from BABURAO KHAN; UPI:366625550367; Bal INR 99,478.96
+
+#37 | Peak Rs 98,612.66 | https://bihari2-default-rtdb.firebaseio.com
+   Device: e4a60c7bc099a1e2 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX4780 Dr. INR 1,500.00 on 19/11/26 to Gcgyff; UPI: 195568493236; Bal INR 98,612.66.Not you?SMS BL
+
+#38 | Peak Rs 97,911.56 | https://bittuadmin-1cded-default-rtdb.firebaseio.com
+   Device: 06cb0829d3b45521 | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 12,980.00 has been credited to XXXX5459 on 06/11/2026 towards NEFT by Sender HANSA VAHAN INDIA PRIVATE 
+
+#39 | Peak Rs 91,739.77 | https://kajaldidi-6abd0-default-rtdb.firebaseio.com
+   Device: dac8919389e384d9 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXXX11344 credited with INR 2,000.00 on 09/11/26 from RAMACHANDRAP; UPI:794366978222; Bal INR 91,73
+
+#40 | Peak Rs 89,989.44 | https://suman-4809f-default-rtdb.firebaseio.com
+   Device: af2a6337659d56d7 | Phone: — | UPI PIN: NO
+   SMS: Your a/c XXXX0677 CREDITED with INR 1,000.00 on 05/11/2026. Avail.bal INR 89,989.44. - Canara Bank
+
+#41 | Peak Rs 80,735 | https://uuuu-3efec-default-rtdb.firebaseio.com
+   Device: 41be9dc0cc3f4c1c | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX234 Dr. INR 2,400.00 on 30/11/26 to MD  ZAKIR; UPI: 030457060255; Bal INR 80,735.00.Not you?SMS B
+
+#42 | Peak Rs 78,691.88 | https://amit-a4056-default-rtdb.firebaseio.com
+   Device: fb88d12059048cf9 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXXX29226 Dr. INR 731.00 on 18/11/26 to CreditAccess; UPI: 283206456253; Bal INR 78,691.88.Not you?
+
+#43 | Peak Rs 78,332.15 | https://biku-79b57-default-rtdb.firebaseio.com
+   Device: 858ddcd86d6d725f | Phone: 917324847629 | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX2333 Dr. INR 30.00 on 01/11/26 to JYOTISH KUMA; UPI: 630583158417; Bal INR 78,332.15.Not you?SMS
+
+#44 | Peak Rs 76,780.96 | https://black-d26ab-default-rtdb.firebaseio.com
+   Device: 83ecd72eeef10df5 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX0321 Dr. INR 700.00 on 01/11/26 to Mr Ramachant; UPI: 667196314677; Bal INR 76,780.96.Not you?SM
+
+#45 | Peak Rs 76,107 | https://kumar-b9b80-default-rtdb.firebaseio.com
+   Device: f571bf8e4399a424 | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 8,300.00 has been DEBITED to your account XXX355 on 01/11/2026 towards interest. Total Avail.bal INR 76
+
+#46 | Peak Rs 74,583.85 | https://rahuketu-df5ef-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 947cdd3bb7c1a6cb | Phone: — | UPI PIN: NO
+   SMS: Your a/c XXXXX01320 CREDITED with INR 41.79 on 02/11/2026. Avail.bal INR 74,583.85. - Canara Bank
+
+#47 | Peak Rs 73,623.41 | https://ashapura-f1b21-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 78549d068e7b565c | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXXX47128 credited with INR 100.00 on 29/11/26 from ROOPA VIJAYA; UPI:902645493993; Bal INR 73,623.
+
+#48 | Peak Rs 71,042 | https://masuri-661a2-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 5336c6dac2d6ff50 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXXX29625 Dr. INR 70.00 on 11/11/26 to NANJUNDI MAN; UPI: 766405037138; Bal INR 71,042.00.Not you?S
+
+#49 | Peak Rs 70,001.45 | https://auhdb-8ee06-default-rtdb.firebaseio.com
+   Device: 91ff495135371088 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX2127 credited with INR 70,000.00 on 11/11/26 from BASAVARAJ DH; UPI:416626506249; Bal INR 70,001
+
+#50 | Peak Rs 69,534.03 | https://mahesh-a7b48-default-rtdb.firebaseio.com
+   Device: c584121a4e50013c | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX0122 Dr. INR 8,168.00 on 31/10/26 to SANJAY KUMAR; UPI: 667002239771; Bal INR 69,534.03.Not you?
+
+#51 | Peak Rs 68,013 | https://rahul-92444-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: f075630faa54cc35 | Phone: 918630639228 | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX261 credited with INR 50,000.00 on 07/11/26 from JAITHU SINGH; UPI:719709725739; Bal INR 68,013.0
+
+#52 | Peak Rs 67,653.16 | https://randihetu-5ce6a-default-rtdb.firebaseio.com
+   Device: 86a8df1281361ef9 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXXX16148 Dr. INR 5,000.00 on 01/11/26 to Sai Mobile S; UPI: 998907752526; Bal INR 67,653.16.Not yo
+
+#53 | Peak Rs 67,467.61 | https://black-d26ab-default-rtdb.firebaseio.com
+   Device: 190ef989bb0e0238 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX7323 Dr. INR 2,500.00 on 31/10/26 to JAGADISHA; UPI: 286730850532; Bal INR 67,467.61.Not you?SMS
+
+#54 | Peak Rs 67,087.43 | https://muke-b8c1e-default-rtdb.firebaseio.com
+   Device: 734af301e40974f4 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX0853 credited with INR 2,000.00 on 07/11/26 from Mr LAL PREM; UPI:586057099704; Bal INR 67,087.4
+
+#55 | Peak Rs 66,612.45 | https://comeback-e940e-default-rtdb.firebaseio.com
+   Device: 531044425910bcc4 | Phone: +917878731935 | UPI PIN: NO
+   SMS: Bill payment of INR 66612.45 for ICICI Credit card via Canara Bank BBPS is successful. The BBPS reference no. is CA11632
+
+#56 | Peak Rs 64,128 | https://musadilal-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: aed8ce0d45e4e8fc | Phone: — | UPI PIN: NO
+   SMS: INR 63,000.00 credited to A/c XXXX6128 on 20/11/2026 towards Fund transfer from . Total Avail. Bal. INR 64,128.00. -Cana
+
+#57 | Peak Rs 63,609.43 | https://sjsksjs-319ea-default-rtdb.firebaseio.com
+   Device: 057d8f992df4fbf9 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX2513 credited with INR 25,500.00 on 02/11/26 from LINGESH R; UPI:350140260248; Bal INR 63,609.43
+
+#58 | Peak Rs 60,016 | https://admin-no-083-default-rtdb.firebaseio.com
+   Device: f65ccdfd86a9c858 | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 60,000.00 has been credited to XXXX3410 on 27/11/2026 towards NEFT by Sender JALPAIGURI I TREASURY ePRA
+
+#59 | Peak Rs 59,716.91 | https://updy-2b5ab-default-rtdb.firebaseio.com
+   Device: d0299a6b451c33e8 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX1336 credited with INR 5,000.00 on 11/11/26 from SHIVDEVI INT; UPI:288238844072; Bal INR 59,716.
+
+#60 | Peak Rs 58,914.59 | https://roy21-9ce80-default-rtdb.firebaseio.com
+   Device: 6319f1c5fbb2d232 | Phone: — | UPI PIN: NO
+   SMS: INR 20,000.00 debited from A/c XXXXX15303 on 27/11/26. Avl Bal INR 58,914.59.To stop further debit SMS SUSPECT to 56161,
+
+#61 | Peak Rs 56,107.88 | https://rani-4e630-default-rtdb.firebaseio.com
+   Device: 8f770df10b5cfe8b | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 35,780.00 has been credited to XXXX6560 on 04/11/2026 towards NEFT by Sender Gnalam, IFSC IDIB000B027, 
+
+#62 | Peak Rs 55,631.53 | https://rahul-dd40a-default-rtdb.firebaseio.com
+   Device: 1095404164226019 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX2534 Dr. INR 90.00 on 11/11/26 to SHANKARAPPA; UPI: 668155197219; Bal INR 55,631.53.Not you?SMS 
+
+#63 | Peak Rs 53,737 | https://kkbar-d577e-default-rtdb.firebaseio.com
+   Device: a2f9c0f42a39659b | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 50,830.00 has been credited to XXX861 on 26/11/2026 towards NEFT by Sender GOUPSPARSH Rastriya Krishi V
+
+#64 | Peak Rs 53,380.45 | https://peri-31e34-default-rtdb.firebaseio.com
+   Device: 104f55592b35f07e | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXXX22150 Dr. INR 50,000.00 on 03/11/26 to K BASAVARAJA; UPI: 107305123184; Bal INR 53,380.45.Not y
+
+#65 | Peak Rs 53,082.56 | https://karuuuu890-e3374-default-rtdb.firebaseio.com
+   Device: 1be6734c1ca30f06 | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX1201 credited with INR 20,000.00 on 04/11/26 from THASLEENA JE; UPI:630800662527; Bal INR 53,082
+
+#66 | Peak Rs 52,665.35 | https://ytjryur-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: e9c1edc9bf80db46 | Phone: 7014540733 | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX422 credited with INR 4,000.00 on 08/11/26 from MANGI LAL KU; UPI:917203987399; Bal INR 52,665.35
+
+#67 | Peak Rs 51,877.11 | https://giluu-ab3cf-default-rtdb.firebaseio.com
+   Device: 430e2545597f8c16 | Phone: — | UPI PIN: NO
+   SMS: Bill payment of INR 51877.11 for SBI Card via Canara Bank BBPS is successful. The BBPS reference no. is CA1163250014376D
+
+#68 | Peak Rs 50,631.75 | https://nandan-e5192-default-rtdb.firebaseio.com
+   Device: a80f5b676109033a | Phone: 9561324318 | UPI PIN: NO
+   SMS: Dear Customer, Acct XXX039 credited with INR 50,000.00 on 17/11/26 from ANGAD SO PAR; UPI:668703204325; Bal INR 50,631.7
+
+#69 | Peak Rs 50,297.86 | https://munsi-panel-default-rtdb.firebaseio.com
+   Device: 035dc12a25ca22ff | Phone: — | UPI PIN: NO
+   SMS: Dear Customer, Acct XXXX3011 credited with INR 50,000.00 on 27/11/26 from SAMVIT SWARU; UPI:294822816693; Bal INR 50,297
+
+========== RBL CREDIT CARD (bada→chota) ==========
+#1 | Peak Rs 1,40,441.96 | https://congresssikar-ddb79-default-rtdb.europe-west1.firebasedatabase.app
+   Device: 1318024b545ad32f | Phone: — | UPI PIN: NO
+   SMS: Your A/c XX3936 debited by Rs. 299.00 on 03/11/26; Rblbank credited. RRN 630782715170. Available balance Rs. 1,40,441.96
+
+#2 | Peak Rs 75,243 | https://rexxx-89abb-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 73c162633a440515 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX0750 has an overdue amt of Rs. 75243 for the past 1236 days. We request you to clear the total 
+
+#3 | Peak Rs 74,717.66 | https://puja-669fd-default-rtdb.firebaseio.com
+   Device: 8abce72a749782e0 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX6658 has an overdue amt of Rs. 74717.66 for the past 1891 days. We request you to clear the tot
+
+#4 | Peak Rs 71,783.93 | https://raja-c-2-default-rtdb.firebaseio.com
+   Device: a9b3bf0eff8b901b | Phone: — | UPI PIN: NO
+   SMS: Rs.899.00 Dr. from A/C XXXXXX3908 and Cr. to frontivatrading373991.apy@rbl. Ref:132736853604. AvlBal:Rs71783.93(2026:11:
+
+#5 | Peak Rs 65,164.73 | https://subhash-panel-8137c-default-rtdb.firebaseio.com
+   Device: 71c35362d060ab5f | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX5119 has an overdue amt of Rs. 65164.73 for the past 1078 days. We request you to clear the tot
+
+#6 | Peak Rs 64,868 | https://rahul246-default-rtdb.firebaseio.com
+   Device: e2ac86f02c0acad7 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1304 has an overdue amt of Rs. 64868 for the past 777 days. We request you to clear the total o
+
+#7 | Peak Rs 62,449 | https://roy21-9ce80-default-rtdb.firebaseio.com
+   Device: 5124ef8922c82fbd | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX5134 has an overdue amt of Rs. 62449 for the past 779 days. We request you to clear the total o
+
+#8 | Peak Rs 61,682 | https://rina-king-default-rtdb.firebaseio.com
+   Device: 670ade83fd4b0728 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX2984 has an overdue amt of Rs. 61682 for the past 749 days. We request you to clear the total o
+
+#9 | Peak Rs 59,249.39 | https://raja-4610f-default-rtdb.firebaseio.com
+   Device: b77f707dc53ae9d0 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX0041 has an overdue amt of Rs. 59249.39 for the past 891 days. We request you to clear the tota
+
+#10 | Peak Rs 54,285.95 | https://gudu-86153-default-rtdb.firebaseio.com
+   Device: 7233e4b30bbe8fff | Phone: — | UPI PIN: NO
+   SMS: INR141.30 spent at BOOK MY SHOW SMART G on RBL Bank credit card (4241) on 26-11-2026.AVL limit- INR54,285.95. Not you? C
+
+#11 | Peak Rs 53,949 | https://arun-99ad8-default-rtdb.firebaseio.com
+   Device: ffe83ce7f482d055 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX2756 has an overdue amt of Rs. 53949 for the past 831 days. We request you to clear the total o
+
+#12 | Peak Rs 51,397 | https://cust39-default-rtdb.firebaseio.com
+   Device: 3e1990324eb2bdbc | Phone: +919786524429 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX8384 has an overdue amt of Rs. 51397 for the past 621 days. We request you to clear the total o
+
+#13 | Peak Rs 49,791 | https://simchen-a25c9-default-rtdb.firebaseio.com
+   Device: 303aec7e0c0b2b06 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1329 has an overdue amt of Rs. 49791 for the past 896 days. We request you to clear the total o
+
+#14 | Peak Rs 49,699 | https://mmnm-354b8-default-rtdb.firebaseio.com
+   Device: 794989572c0a8f49 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1190 has an overdue amt of Rs. 49699 for the past 838 days. We request you to clear the total o
+
+#15 | Peak Rs 48,160 | https://priya-926c0-default-rtdb.firebaseio.com
+   Device: e1f7033ed11f34f6 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX8247 has an overdue amt of Rs. 48160 for the past 956 days. We request you to clear the total o
+
+#16 | Peak Rs 47,110 | https://daku-53314-default-rtdb.firebaseio.com
+   Device: 867b84e4a378bcdf | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX4600 has an overdue amt of Rs. 47110 for the past 1141 days. We request you to clear the total 
+
+#17 | Peak Rs 47,029.82 | https://adminrox-804b5-default-rtdb.firebaseio.com
+   Device: d99e977ee10c7863 | Phone: — | UPI PIN: NO
+   SMS: Rs.5086.13 Dr. from A/C XXXXXX7284 and Cr. to creditcards@rbl. Ref:630582848663. AvlBal:Rs47029.82(2026:11:01 03:59:10).
+
+#18 | Peak Rs 46,563 | https://sadhuk-f9f29-default-rtdb.firebaseio.com
+   Device: ac3aa2b72d3ca14c | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1116 has an overdue amt of Rs. 46563 for the past 1048 days. We request you to clear the total 
+
+#19 | Peak Rs 44,660 | https://rorexo-6d0f8-default-rtdb.firebaseio.com
+   Device: 782a0a97b7702d26 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1801 has an overdue amt of Rs. 44660 for the past 403 days. We request you to clear the total o
+
+#20 | Peak Rs 43,480 | https://rakkkk-default-rtdb.firebaseio.com
+   Device: fe8f458f902d308d | Phone: 918150059731 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX9491 has an overdue amt of Rs. 43480 for the past 441 days. We request you to clear the total o
+
+#21 | Peak Rs 42,956.23 | https://gggdhd-2fc19-default-rtdb.firebaseio.com
+   Device: 8f87ee7f3ac0d8df | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX2897 has an overdue amt of Rs. 42956.23 for the past 1836 days. We request you to clear the tot
+
+#22 | Peak Rs 42,415.6 | https://club91-3dffa-default-rtdb.firebaseio.com
+   Device: b40229bdb25962bc | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX0723 has an overdue amt of Rs. 42415.6 for the past 1201 days. We request you to clear the tota
+
+#23 | Peak Rs 40,709.89 | https://hshsndjd-ff778-default-rtdb.firebaseio.com
+   Device: 63dd279c884a034e | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX3081 has an overdue amt of Rs. 40709.89 for the past 1595 days. We request you to clear the tot
+
+#24 | Peak Rs 38,520 | https://pizz7-ce233-default-rtdb.firebaseio.com
+   Device: aa921df2cc4e1313 | Phone: 918103805317 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX9650 has an overdue amt of Rs. 38520 for the past 524 days. We request you to clear the total o
+
+#25 | Peak Rs 38,337 | https://newpanwl-default-rtdb.firebaseio.com
+   Device: c1b8ad9957f908e5 | Phone: 918144576800 | UPI PIN: 1234
+   SMS: Your RBL Bank Loan A/C XX8975 has an overdue amt of Rs. 38337 for the past 743 days. We request you to clear the total o
+
+#26 | Peak Rs 38,139.21 | https://yogeshchor-46474-default-rtdb.firebaseio.com
+   Device: 624b3c8d7b82ba1e | Phone: 919495048425 | UPI PIN: NO
+   SMS: INR310.00 spent at KURISUMMOOTTIL FUELS on RBL Bank credit card (8580) on 03-11-2026.AVL limit- INR38,139.21. Not you? C
+
+#27 | Peak Rs 36,476.7 | https://pintu-b4523-default-rtdb.firebaseio.com
+   Device: 348387b46a7f4cec | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX4471 has an overdue amt of Rs. 36476.7 for the past 1823 days. We request you to clear the tota
+
+#28 | Peak Rs 35,000 | https://johnsean-b9267-default-rtdb.firebaseio.com
+   Device: 172ef03ccf09ad90 | Phone: — | UPI PIN: NO
+   SMS: Hi! Give a missed call on 9870101658 to Increase Credit Limit from Rs.10000 to Rs.35000 across all your RBL Bank Credit 
+
+#29 | Peak Rs 34,027.53 | https://kalicharan-5a546-default-rtdb.firebaseio.com
+   Device: 1de2394a05e5f255 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX0383 has an overdue amt of Rs. 34027.53 for the past 1514 days. We request you to clear the tot
+
+#30 | Peak Rs 33,731.64 | https://murga8-68e7a-default-rtdb.firebaseio.com
+   Device: bd823729d6b333d7 | Phone: — | UPI PIN: 635835
+   SMS: Your RBL Bank Loan A/C XX7870 has an overdue amt of Rs. 33731.64 for the past 1760 days. We request you to clear the tot
+
+#31 | Peak Rs 32,800 | https://diwakarreal-efbe8-default-rtdb.firebaseio.com
+   Device: ca621db9ff78d767 | Phone: — | UPI PIN: NO
+   SMS: 912765 is OTP for txn of INR 32800.00 at PAYTM GOLD on RBL Bank Credit Card 1943. Valid for one time use. DO NOT SHARE I
+
+#32 | Peak Rs 32,434.29 | https://admin-panel-da088-default-rtdb.firebaseio.com
+   Device: 47a95d27be8a32da | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX9191 has an overdue amt of Rs. 32434.29 for the past 503 days. We request you to clear the tota
+
+#33 | Peak Rs 30,464.51 | https://andhra-a14d5-default-rtdb.firebaseio.com
+   Device: e3c152f929eca4a3 | Phone: — | UPI PIN: NO
+   SMS: INR1,640.00 spent at SURBHI INTIMATE.. on RBL Bank credit card (3459) on 01-11-2026.AVL limit- INR30,464.51. Not you? Ca
+
+#34 | Peak Rs 30,003 | https://hdhdjdjdksk-e0de0-default-rtdb.firebaseio.com
+   Device: 4d2abee0848a7b7f | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX6233 has an overdue amt of Rs. 30003 for the past 949 days. We request you to clear the total o
+
+#35 | Peak Rs 29,163.79 | https://jxjdhd-adcf1-default-rtdb.firebaseio.com
+   Device: 2ae3a7faabaecf6d | Phone: 916294910266 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX6885 has an overdue amt of Rs. 29163.79 for the past 1913 days. We request you to clear the tot
+
+#36 | Peak Rs 29,132.99 | https://ururur-f6b34-default-rtdb.firebaseio.com
+   Device: 7e70de6588dc17fd | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX9611 has an overdue amt of Rs. 29132.99 for the past 3338 days. We request you to clear the tot
+
+#37 | Peak Rs 28,190.28 | https://aaaa-a2ce4-default-rtdb.firebaseio.com
+   Device: 4927ff693708493e | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX0119 has an overdue amt of Rs. 28190.28 for the past 1933 days. We request you to clear the tot
+
+#38 | Peak Rs 27,885.15 | https://rahul-new-97-default-rtdb.firebaseio.com
+   Device: d34d9814ac2d29fd | Phone: — | UPI PIN: NO
+   SMS: A/C *XX3541 debited by Rs 2040.00 towards midland.mml@rbl. RRN:667402960094. Avl Bal:27885.15. Not you? Call 18602677777
+
+#39 | Peak Rs 26,510 | https://lokjik-10bc7-default-rtdb.firebaseio.com
+   Device: 22dbe6b662e48ee3 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1694 has an overdue amt of Rs. 26510 for the past 323 days. We request you to clear the total o
+
+#40 | Peak Rs 26,352 | https://mama-90480-default-rtdb.firebaseio.com
+   Device: 807cbdeb38fce615 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1127 has an overdue amt of Rs. 26352 for the past 799 days. We request you to clear the total o
+
+#41 | Peak Rs 25,000 | https://andhra-a14d5-default-rtdb.firebaseio.com
+   Device: 669d9cbda5fcccac | Phone: — | UPI PIN: NO
+   SMS: Your a/c XX2056 is debited for Rs.25000.00 on 30-11-26 and credited to a/c XX6490 (UPI Ref 633413468136). Not you? pls f
+
+#42 | Peak Rs 23,528 | https://chmar-ji-default-rtdb.firebaseio.com
+   Device: 913333b8b84bb038 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX2163 has an overdue amt of Rs. 23528 for the past 469 days. We request you to clear the total o
+
+#43 | Peak Rs 23,379 | https://indima3-default-rtdb.firebaseio.com
+   Device: d2091fb98e3cd522 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1665 has an overdue amt of Rs. 23379 for the past 264 days. We request you to clear the total o
+
+#44 | Peak Rs 23,313 | https://hello-ji-ee915-default-rtdb.firebaseio.com
+   Device: 2146325aa9d781cb | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX8712 has an overdue amt of Rs. 23313 for the past 465 days. We request you to clear the total o
+
+#45 | Peak Rs 21,690 | https://riya-77ef3-default-rtdb.firebaseio.com
+   Device: d2585058ba1064b7 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX0108 has an overdue amt of Rs. 21690 for the past 258 days. We request you to clear the total o
+
+#46 | Peak Rs 21,612.2 | https://suraj-18f60-default-rtdb.firebaseio.com
+   Device: f958cccc9d3c3238 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX7138 has an overdue amt of Rs. 21612.2 for the past 1412 days. We request you to clear the tota
+
+#47 | Peak Rs 20,849.38 | https://kumar-fd9d0-default-rtdb.firebaseio.com
+   Device: 2947413fa54727c0 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank A/c XX3817 is credited with Rs.1,000.00 on 04/11/2026  for ASSISTDESTITUTEOLDC . The Avl bal is Rs. 20,849
+
+#48 | Peak Rs 20,830 | https://rohit-baedf-default-rtdb.firebaseio.com
+   Device: 2607a8faf597cea9 | Phone: +918874674772 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1137 has an overdue amt of Rs. 20830 for the past 518 days. We request you to clear the total o
+
+#49 | Peak Rs 20,598 | https://mutthebhai-28724-default-rtdb.firebaseio.com
+   Device: kuw9-bar9-1ims-jo8k | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX6365 has an overdue amt of Rs. 20598 for the past 718 days. We request you to clear the total o
+
+#50 | Peak Rs 20,572 | https://amsi-8308b-default-rtdb.firebaseio.com
+   Device: 640c06818a2165fa | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX8267 has an overdue amt of Rs. 20572 for the past 797 days. We request you to clear the total o
+
+#51 | Peak Rs 20,510 | https://bihariapp-4a859-default-rtdb.firebaseio.com
+   Device: ed8a4e97112e3850 | Phone: +917888864907 | UPI PIN: NO
+   SMS: Cash payment of Rs.20510 received on 03-11-2026 for Loan/Card (XX5813) Ref: DB20261103103656561261, will reflect in your
+
+#52 | Peak Rs 20,000 | https://yellow-a9b25-default-rtdb.firebaseio.com
+   Device: 04e1127c0ff2834d | Phone: — | UPI PIN: NO
+   SMS: INR20,000.00 spent at SRI VENKATESWARA OIL D on RBL Bank credit card (8904) on 29-11-2026.AVL limit- INR4,957.36. Not yo
+
+#53 | Peak Rs 19,424.9 | https://fjhfvg-default-rtdb.firebaseio.com
+   Device: 893de8b616fe65df | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX7687 has an overdue amt of Rs. 19424.9 for the past 1719 days. We request you to clear the tota
+
+#54 | Peak Rs 18,900 | https://fir-f5dfb-default-rtdb.firebaseio.com
+   Device: 4cef98e5f48002ba | Phone: — | UPI PIN: NO
+   SMS: Your a/c XX2776 is debited for Rs.18900.00 on 27-11-26 and credited to a/c XX3564 (UPI Ref 543884033473). Not you? pls f
+
+#55 | Peak Rs 17,350 | https://sudduadmin-default-rtdb.firebaseio.com
+   Device: ef83e6c3dce4cf52 | Phone: +919928808901 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1892 has an overdue amt of Rs. 17350 for the past 142 days. We request you to clear the total o
+
+#56 | Peak Rs 16,889.41 | https://abbook-f6776-default-rtdb.firebaseio.com
+   Device: 080b61077039b851 | Phone: 919766801503 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX8955 has an overdue amt of Rs. 16889.41 for the past 1638 days. We request you to clear the tot
+
+#57 | Peak Rs 16,241 | https://panditji-a9f4d-default-rtdb.firebaseio.com
+   Device: e72e62ada83c594b | Phone: +917479802698 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX4133 has an overdue amt of Rs. 16241 for the past 448 days. We request you to clear the total o
+
+#58 | Peak Rs 15,811.6 | https://rdsuihh-default-rtdb.firebaseio.com
+   Device: aff69670dde0e1c3 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX1563 has an overdue amt of Rs. 15811.6 for the past 1657 days. We request you to clear the tota
+
+#59 | Peak Rs 15,000.81 | https://kumar-b9b80-default-rtdb.firebaseio.com
+   Device: 4e4613ab1059395f | Phone: — | UPI PIN: NO
+   SMS: An amount of INR 15,000.00 has been credited to XXXX1658 on 16/11/2026 towards NEFT by Sender LEAFRESH SUPER MART, IFSC 
+
+#60 | Peak Rs 14,850 | https://chandan-da30-default-rtdb.firebaseio.com
+   Device: 4e3525aef340d007 | Phone: 919528624926 | UPI PIN: NO
+   SMS: INR 1614.00 credited to RBL Bank a/c xx4850 on . (Ref -NEFT/HDFCH01395065876/RICHACO EXPORTS PRIVATE LIMI). avl.bal. INR
+
+#61 | Peak Rs 13,499.11 | https://rahhah-ad63d-default-rtdb.firebaseio.com
+   Device: 020e8e478680ce7e | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX5291 has an overdue amt of Rs. 13499.11 for the past 1806 days. We request you to clear the tot
+
+#62 | Peak Rs 12,840 | https://club91-3dffa-default-rtdb.firebaseio.com
+   Device: 0050bb1bbb573a9e | Phone: 916280978787 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX4001 has an overdue amt of Rs. 12840 for the past 103 days. We request you to clear the total o
+
+#63 | Peak Rs 12,813.53 | https://tesla-c72aa-default-rtdb.firebaseio.com
+   Device: 2dc8011f1c7dc7d4 | Phone: 9709248921 | UPI PIN: NO
+   SMS: Rs.2090.00 Dr. from A/C XXXXXX6963 and Cr. to payin.nabfinslimited@rbl. Ref:667473868026. AvlBal:Rs12813.53(2026:11:04 0
+
+#64 | Peak Rs 12,526.06 | https://asif-71c22-default-rtdb.firebaseio.com
+   Device: 0e0a9236460b2d4a | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX7239 has an overdue amt of Rs. 12526.06 for the past 1741 days. We request you to clear the tot
+
+#65 | Peak Rs 10,220 | https://pm17-b35f0-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 1f09e453b6a2b6d3 | Phone: — | UPI PIN: NO
+   SMS: 867306 is OTP for txn of INR 10220.00 at DIGI GOLD  on RBL Bank Credit Card 5669. Valid for one time use. DO NOT SHARE I
+
+#66 | Peak Rs 10,200 | https://arun-99ad8-default-rtdb.firebaseio.com
+   Device: 87dcc1b397a74c6f | Phone: — | UPI PIN: NO
+   SMS: Sent Rs.10200.00
+From HDFC Bank A/C *3418
+To RBL Bank Credit Card
+On 07/11/26
+Ref 658594923111
+Not You?
+Call 18002586161
+
+#67 | Peak Rs 9,845.23 | https://fir-928c1-default-rtdb.firebaseio.com
+   Device: 40463fd9c6d4b664 | Phone: 919730421811 | UPI PIN: NO
+   SMS: INR9,845.23 spent at RSP*TATA AIG GENERAL I on RBL Bank credit card (4756) on 13-11-2026.AVL limit- INR9,497.53. Not you
+
+#68 | Peak Rs 8,804.56 | https://chantu-ab63a-default-rtdb.firebaseio.com
+   Device: a8b4cea840c3ebb7 | Phone: — | UPI PIN: NO
+   SMS: A/C *XX0249 debited by Rs 2300.00 towards namraibl.twinline@rbl. RRN:668144441871. Avl Bal:8804.56. Not you? Call 186026
+
+#69 | Peak Rs 8,119.68 | https://pmkisan-4f856-default-rtdb.firebaseio.com
+   Device: 87275999ae4eb43d | Phone: 9936373644 | UPI PIN: NO
+   SMS: INR 1280.00 credited to RBL Bank a/c xx0940 on 30-11-2026. (Ref -NEFT/YESAQ6334041DC11/PAYTM PAYMENTS SERVICES LIMI). av
+
+#70 | Peak Rs 7,518.12 | https://gadiwala-7f08f-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: f770b62ec11090d6 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX6035 has an overdue amt of Rs. 7518.12 for the past 1043 days. We request you to clear the tota
+
+#71 | Peak Rs 6,228.45 | https://amit-f84e6-default-rtdb.firebaseio.com
+   Device: 39b4ee9cabcac386 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX0474 has an overdue amt of Rs. 6228.45 for the past 1147 days. We request you to clear the tota
+
+#72 | Peak Rs 6,073.96 | https://sandeep-sut-aadmi-default-rtdb.firebaseio.com
+   Device: 5d05068287af93be | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX9397 has an overdue amt of Rs. 6073.96 for the past 1638 days. We request you to clear the tota
+
+#73 | Peak Rs 6,000 | https://basuki-penal-v1-default-rtdb.firebaseio.com
+   Device: a200e3d54ef2991b | Phone: 917999740159 | UPI PIN: NO
+   SMS: INR6,000.00 spent at BP ARJUN BARODA.. on RBL Bank credit card (7775) on 25-11-2026.AVL limit- INR2,009.98. Not you? Cal
+
+#74 | Peak Rs 5,986.89 | https://pawan-82f4b-default-rtdb.firebaseio.com
+   Device: 950696e9f53859fb | Phone: 917399154200 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX9742 has an overdue amt of Rs. 5986.89 for the past 1905 days. We request you to clear the tota
+
+#75 | Peak Rs 5,915 | https://surja-577f6-default-rtdb.firebaseio.com
+   Device: a03be0e71f8b52c2 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XXXXXXXXXX3806 has an overdue amt of Rs. 5915 for the past 999 days. We request you to clear the 
+
+#76 | Peak Rs 5,819 | https://deposit-56c5f-default-rtdb.firebaseio.com
+   Device: 1ba5b525310b3409 | Phone: — | UPI PIN: NO
+   SMS: Fund Transfer of INR 5819.00 debited from RBL Bank A/c xx8580 on 05-11-2026 vide Ref No.ACH DR-TP ACH POONA-HSBC00399000
+
+#77 | Peak Rs 5,280 | https://amar-c91e8-default-rtdb.firebaseio.com
+   Device: 04ca1b0436a34630 | Phone: — | UPI PIN: NO
+   SMS: Greetings from RBL Bank! NACH debit of Rs. 5280.00 with ref. No. T05998210325034947 has been returned from your a/c XXXX
+
+#78 | Peak Rs 5,050.16 | https://vnsatechh20-default-rtdb.firebaseio.com
+   Device: 908b171a55f64a0d | Phone: — | UPI PIN: NO
+   SMS: 809867 is OTP for txn of INR 5050.16 at HP Pay on RBL Bank Credit Card 1874. Valid for one time use. DO NOT SHARE IT WIT
+
+#79 | Peak Rs 5,000 | https://ajay-bab2c-default-rtdb.firebaseio.com
+   Device: e3c305bbdbd8fa01 | Phone: — | UPI PIN: NO
+   SMS: Your a/c XX6476 is debited for Rs.5000.00 on 15-11-26 and credited to a/c XX2216 (UPI Ref 591721070780). Not you? pls fo
+
+#80 | Peak Rs 4,861.61 | https://rahul-a0ef7-default-rtdb.firebaseio.com
+   Device: 73c12f16925817a1 | Phone: — | UPI PIN: NO
+   SMS: Rs.3650.00 Dr. from A/C XXXXXX8165 and Cr. to fusionmfl@rbl. Ref:667302214496. AvlBal:Rs4861.61(2026:11:03 08:30:59). No
+
+#81 | Peak Rs 4,779.87 | https://kundan-de831-default-rtdb.firebaseio.com
+   Device: 542ba6f5a7786198 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX2437 has an overdue amt of Rs. 4779.87 for the past 2183 days. We request you to clear the tota
+
+#82 | Peak Rs 4,703 | https://lucky-4cd61-default-rtdb.firebaseio.com
+   Device: c5c28f9129282639 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.4703 received on 12-11-2026 for Loan/Card (XX2713) Ref: DB20261112173835216175, will reflect in your 
+
+#83 | Peak Rs 4,520 | https://bishnudost-2066f-default-rtdb.firebaseio.com
+   Device: 0bb88810fbd38b42 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.4520 received on 13-11-2026 for Loan/Card (XX8449) Ref: DB20261113201747582057, will reflect in your 
+
+#84 | Peak Rs 4,520 | https://judebellingham-default-rtdb.firebaseio.com
+   Device: a6babe45d47c4a80 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.4520 received on 16-11-2026 for Loan/Card (XX6283) Ref: DB20261116165247950830, will reflect in your 
+
+#85 | Peak Rs 4,520 | https://khusi-bee0c-default-rtdb.firebaseio.com
+   Device: b40feb79970e7e91 | Phone: 918427155071 | UPI PIN: 720326
+   SMS: Cash payment of Rs.4520 received on 10-11-2026 for Loan/Card (XX6736) Ref: DB20261110172911367683, will reflect in your 
+
+#86 | Peak Rs 4,520 | https://lord-madara-d721c-default-rtdb.firebaseio.com
+   Device: 2816fbef791d0d9a | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.4520 received on 11-11-2026 for Loan/Card (XX2517) Ref: DB20261111185703825553, will reflect in your 
+
+#87 | Peak Rs 4,500 | https://lelopelo-2ce29-default-rtdb.firebaseio.com
+   Device: f5ad2a68c66c5e27 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.4500 received on 15-11-2026 for Loan/Card (XX5607) Ref: DB20261115174953929986, will reflect in your 
+
+#88 | Peak Rs 4,480 | https://admin-7deff-default-rtdb.firebaseio.com
+   Device: 75e8755fc1d57c82 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.4480 received on 10-11-2026 for Loan/Card (XX9430) Ref: DB20261110194710297410, will reflect in your 
+
+#89 | Peak Rs 4,480 | https://hmtdon-461db-default-rtdb.firebaseio.com
+   Device: 700aec2ec50ee443 | Phone: 9907044879 | UPI PIN: 010520
+   SMS: Cash payment of Rs.4480 received on 14-11-2026 for Loan/Card (XX3403) Ref: DB20261114195449441584, will reflect in your 
+
+#90 | Peak Rs 4,348 | https://rto05-f8e82-default-rtdb.firebaseio.com
+   Device: f6e88e65eecd4653 | Phone: — | UPI PIN: NO
+   SMS: Your a/c XX8833 is debited for Rs.4348.00 on 01-11-26 and credited to a/c XX1247 (UPI Ref 010147509495). Not you? pls fo
+
+#91 | Peak Rs 4,240.44 | https://system-91c56-default-rtdb.firebaseio.com
+   Device: 8c7e187ca294a190 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX6830 has an overdue amt of Rs. 4240.44 for the past 1944 days. We request you to clear the tota
+
+#92 | Peak Rs 4,000 | https://ooooopoooo-default-rtdb.firebaseio.com
+   Device: 5a3b0e1b51908c53 | Phone: — | UPI PIN: NO
+   SMS: Rs.4000.00 Dr. from A/C XXXXXX8069 and Cr. to namraibl.twinline@rbl. Ref:668069007741. AvlBal:Rs2.64(2026:11:10 09:40:03
+
+#93 | Peak Rs 4,000 | https://sandeep-539b2-default-rtdb.firebaseio.com
+   Device: 9ec0dd496a6ba735 | Phone: 6002531673 | UPI PIN: NO
+   SMS: RBL Bank Debit card 5478 is Debited for ATM of Rs 4000 on 17/11/26 14:48 at OPP TARAPUR RAILWAY. Avl bal Rs 3.19. Not yo
+
+#94 | Peak Rs 3,751.85 | https://okkkk-ed484-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 56c19f1154112df3 | Phone: 918349463159 | UPI PIN: NO
+   SMS: A/C *XX7490 debited by Rs 2350.00 towards fusion.twinline@rbl. RRN:040933835143. Avl Bal:3751.85. Not you? Call 18602677
+
+#95 | Peak Rs 3,720 | https://bona-bhios-default-rtdb.firebaseio.com
+   Device: b728de83b3c95e3a | Phone: 916204940933 | UPI PIN: NO
+   SMS: Cash payment of Rs.3720 received on 07-11-2026 for Loan/Card (XX5500) Ref: DB20261107170138523185, will reflect in your 
+
+#96 | Peak Rs 3,710 | https://gggg-3542b-default-rtdb.firebaseio.com
+   Device: 1f5dcfffe060d634 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.3710 received on 27-11-2026 for Loan/Card (XX5218) Ref: DB20261127171006105744, will reflect in your 
+
+#97 | Peak Rs 3,710 | https://subhash-panel-8137c-default-rtdb.firebaseio.com
+   Device: 32b7527a89655bae | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.3710 received on 04-11-2026 for Loan/Card (XX0791) Ref: DB20261104181221039817, will reflect in your 
+
+#98 | Peak Rs 3,678 | https://rto05-f8e82-default-rtdb.firebaseio.com
+   Device: 71fffad045f06b7f | Phone: — | UPI PIN: NO
+   SMS: Greetings from RBL Bank! NACH debit of Rs. 3678.00 with ref. No. Cholamandalaminvestm has been returned from your a/c XX
+
+#99 | Peak Rs 3,670 | https://kumar-b9b80-default-rtdb.firebaseio.com
+   Device: 0a3e1bfafe575f9c | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.3670 received on 14-11-2026 for Loan/Card (XX5141) Ref: DB20261114153628187366, will reflect in your 
+
+#100 | Peak Rs 3,440 | https://noonda-756b8-default-rtdb.firebaseio.com
+   Device: 802065f2dd85a230 | Phone: — | UPI PIN: NO
+   SMS: A/c XX4950 debited Rs 3440.00 on 11-Nov-26 for linked midland.mml@rbl. UPI Ref 829531806029 - NSDLPB
+
+#101 | Peak Rs 3,398.95 | https://surajbhabhi-9d450-default-rtdb.firebaseio.com
+   Device: 2736fbf5a62ccc9a | Phone: — | UPI PIN: NO
+   SMS: Rs.500.00 Dr. from A/C XXXXXX4144 and Cr. to trendy.mdpy@rbl. Ref:632506810262. AvlBal:Rs3398.95(2026:11:21 12:06:19). N
+
+#102 | Peak Rs 3,210 | https://shrutixritik0204-f1ded-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: d96cb8f212b4509f | Phone: — | UPI PIN: NO
+   SMS: Payment of INR 3,210.00 received towards your RBL Bank JLG Loan a/c XX1925 with ref no HGAMP00DF80649170526 has been cre
+
+#103 | Peak Rs 3,210 | https://someseext-default-rtdb.firebaseio.com
+   Device: 6efb35b8bcf10e42 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.3210 received on 10-11-2026 for Loan/Card (XX6849) Ref: DB20261110175957132246, will reflect in your 
+
+#104 | Peak Rs 3,210 | https://tdtdg-3697e-default-rtdb.firebaseio.com
+   Device: 5d897606c65ab248 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.3210 received on 17-11-2026 for Loan/Card (XX2242) Ref: DB20261117182834272069, will reflect in your 
+
+#105 | Peak Rs 3,190 | https://hulu-89a60-default-rtdb.firebaseio.com
+   Device: 3ebfa0ca8c70043e | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.3190 received on 23-11-2026 for Loan/Card (XX0896) Ref: DB20261123191007199816, will reflect in your 
+
+#106 | Peak Rs 3,190 | https://king01-d2941-default-rtdb.firebaseio.com
+   Device: aecaf3aab43b8166 | Phone: — | UPI PIN: NO
+   SMS: Payment of INR 3,190.00 received towards your RBL Bank JLG Loan a/c XX8865 with ref no BBPSPP016317BB48K1GOI151 has been
+
+#107 | Peak Rs 3,150 | https://fir-2df8c-default-rtdb.firebaseio.com
+   Device: 402edb81af81e87e | Phone: 918319927962 | UPI PIN: 8319|N/A|00|00|000|Unknown
+   SMS: Cash payment of Rs.3150 received on 07-11-2026 for Loan/Card (XX8334) Ref: DB20261107203907143774, will reflect in your 
+
+#108 | Peak Rs 3,090 | https://rahul-new-97-default-rtdb.firebaseio.com
+   Device: eedd9609caa68930 | Phone: +919926845464 | UPI PIN: NO
+   SMS: INR3,090.00 spent at PHONEPEWALLETTOPUP.. on RBL Bank credit card (3439) on 13-11-2026.AVL limit- INR795.98. Not you? Ca
+
+#109 | Peak Rs 3,005 | https://blackdoglover-ca879-default-rtdb.firebaseio.com
+   Device: 8b3f45067a3a4e8c | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX5391 has an overdue amt of Rs. 3005 for the past 535 days. We request you to clear the total ov
+
+#110 | Peak Rs 2,940 | https://sadhu-1436-default-rtdb.firebaseio.com
+   Device: bcf103a315aed125 | Phone: 6353855589 | UPI PIN: NO
+   SMS: Payment of INR 2,940.00 received towards your RBL Bank JLG Loan a/c XX0529 with ref no BPAYPP016308BB2VA1I69281 has been
+
+#111 | Peak Rs 2,940 | https://tiwaribaba420-1e1f3-default-rtdb.firebaseio.com
+   Device: 6a5b724e4a8e510d | Phone: — | UPI PIN: NO
+   SMS: Payment of INR 2,940.00 received towards your RBL Bank JLG Loan a/c XX4612 with ref no BBPSYB416329IPXYDB5UWVAG has been
+
+#112 | Peak Rs 2,730 | https://amar-69ccc-default-rtdb.firebaseio.com
+   Device: 19cc8f8fd7106ef5 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.2730 received on 06-11-2026 for Loan/Card (XX9888) Ref: DB20261106190100010018, will reflect in your 
+
+#113 | Peak Rs 2,730 | https://college-37fc8-default-rtdb.firebaseio.com
+   Device: f5db162dfc605655 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.2730 received on 05-11-2026 for Loan/Card (XX2476) Ref: DB20261105175609180944, will reflect in your 
+
+#114 | Peak Rs 2,730 | https://hjhhjj-89fda-default-rtdb.firebaseio.com
+   Device: 95b2b66b1897f7ea | Phone: — | UPI PIN: NO
+   SMS: Payment of INR 2,730.00 received towards your RBL Bank JLG Loan a/c XX4973 with ref no BBPSPP016321BB1SN19YR229 has been
+
+#115 | Peak Rs 2,730 | https://khusboomandal-a1c31-default-rtdb.firebaseio.com
+   Device: 28582b3fdcbb94ca | Phone: — | UPI PIN: NO
+   SMS: Payment of INR 2,730.00 received towards your RBL Bank JLG Loan a/c XX9682 with ref no HGAMP0E0D50635321512 has been cre
+
+#116 | Peak Rs 2,730 | https://lelopelo-2ce29-default-rtdb.firebaseio.com
+   Device: 4849cdc1af0e0ec7 | Phone: +918003251262 | UPI PIN: NO
+   SMS: Payment of INR 2,730.00 received towards your RBL Bank JLG Loan a/c XX5340 with ref no BBPSPP016318BB1SN1ELJ822 has been
+
+#117 | Peak Rs 2,730 | https://newpenal4sept-default-rtdb.firebaseio.com
+   Device: 92ffe6a800d5c79d | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.2730 received on 29-11-2026 for Loan/Card (XX5565) Ref: DB20261129212141208510, will reflect in your 
+
+#118 | Peak Rs 2,730 | https://subhash-panel-8137c-default-rtdb.firebaseio.com
+   Device: 62b50e30293cea77 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.2730 received on 25-11-2026 for Loan/Card (XX3918) Ref: DB20261125201305948133, will reflect in your 
+
+#119 | Peak Rs 2,693 | https://faoj-bcae5-default-rtdb.firebaseio.com
+   Device: 7071ad16ef3b8e38 | Phone: — | UPI PIN: NO
+   SMS: INR 2693.00 debited from Kotak (A/c or Card) XXXXXX0685 for RBL Bank Credit Card (9898219788) on 06-Nov-2026. Ref: HGAMP
+
+#120 | Peak Rs 2,670 | https://iplarr-panel-default-rtdb.firebaseio.com
+   Device: 53341d41465b21e8 | Phone: 8650624763 | UPI PIN: NO
+   SMS: Cash payment of Rs.2670 received on 06-11-2026 for Loan/Card (XX6936) Ref: DB20261106204656841664, will reflect in your 
+
+#121 | Peak Rs 2,670 | https://pawan-82f4b-default-rtdb.firebaseio.com
+   Device: a982af8313e00db5 | Phone: 916003297261 | UPI PIN: NO
+   SMS: Cash payment of Rs.2670 received on 13-11-2026 for Loan/Card (XX7350) Ref: DB20261113191602560821, will reflect in your 
+
+#122 | Peak Rs 2,500 | https://sbi-card-palta-default-rtdb.firebaseio.com
+   Device: 9e6ccb1bde0fa041 | Phone: — | UPI PIN: NO
+   SMS: ALERT: Incorrect CVV entered. Please enter correct CVV to complete purchase of INR 2,500.00 on your RBL Bank Credit Card
+
+#123 | Peak Rs 2,450 | https://haah-d6934-default-rtdb.firebaseio.com
+   Device: 2dbd2352cc91b043 | Phone: — | UPI PIN: NO
+   SMS: Rs.2450.00 Dr. from A/C XXXXXX9707 and Cr. to sindhujamicrocredit@rbl. Ref:618013923105. AvlBal:Rs570.15(2026:11:12 10:5
+
+#124 | Peak Rs 2,410 | https://beta2-bd289-default-rtdb.firebaseio.com
+   Device: 284820d211ac3f54 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.2410 received on 07-11-2026 for Loan/Card (XX4149) Ref: DB20261107200146026011, will reflect in your 
+
+#125 | Peak Rs 2,410 | https://jack-on-top-default-rtdb.firebaseio.com
+   Device: e1a79dd20d3b6957 | Phone: — | UPI PIN: NO
+   SMS: Payment of INR 2,410.00 received towards your RBL Bank JLG Loan a/c XX9685 with ref no BBPSPP016317BB0UB1K5K456 has been
+
+#126 | Peak Rs 2,240 | https://gggdhd-2fc19-default-rtdb.firebaseio.com
+   Device: f39aebe9df931c9e | Phone: — | UPI PIN: NO
+   SMS: A/C *XX2962 debited by Rs 2240.00 towards namraibl.twinline@rbl. RRN:668146575668. Avl Bal:1166.00. Not you? Call 186026
+
+#127 | Peak Rs 2,140 | https://bhjkkj-8a51b-default-rtdb.firebaseio.com
+   Device: ebda9ac3c506bcf1 | Phone: +917898581614 | UPI PIN: NO
+   SMS: Cash payment of Rs.2140 received on 07-11-2026 for Loan/Card (XX8605) Ref: DB20261107204307933978, will reflect in your 
+
+#128 | Peak Rs 2,140 | https://jjjjjayho-default-rtdb.firebaseio.com
+   Device: 5d2f8e52bb0c1813 | Phone: — | UPI PIN: NO
+   SMS: Cash payment of Rs.2140 received on 06-11-2026 for Loan/Card (XX5617) Ref: DB20261106194508963280, will reflect in your 
+
+#129 | Peak Rs 2,140 | https://rcbraja-ecefb-default-rtdb.firebaseio.com
+   Device: ce52876bddffc95c | Phone: — | UPI PIN: NO
+   SMS: Payment of INR 2,140.00 received towards your RBL Bank JLG Loan a/c XX8079 with ref no HGANP068280034375327 has been cre
+
+#130 | Peak Rs 2,140 | https://vishnu-2ac18-default-rtdb.firebaseio.com
+   Device: ce6e2e4958d289a6 | Phone: — | UPI PIN: NO
+   SMS: Payment of INR 2,140.00 received towards your RBL Bank JLG Loan a/c XX0560 with ref no BBPSPP016311BB6OE1B4R141 has been
+
+#131 | Peak Rs 2,055.61 | https://rajad-b2f45-default-rtdb.firebaseio.com
+   Device: d5040800d94805d5 | Phone: — | UPI PIN: NO
+   SMS: Rs.170.00 Dr. from A/C XXXXXX1205 and Cr. to midland.mml@rbl. Ref:672554155315. AvlBal:Rs2055.61(2026:11:02 09:34:36). N
+
+#132 | Peak Rs 2,000 | https://rajubaba-230ca-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 8260c73381283c2d | Phone: — | UPI PIN: NO
+   SMS: Your a/c no. XX7880 is credited for Rs.2000.00 on 2026-11-14 13:30:11 and debited from a/c no. XX3201 (UPI Ref no 668496
+
+#133 | Peak Rs 1,990.79 | https://murga8-68e7a-default-rtdb.firebaseio.com
+   Device: fad8680811df0d3c | Phone: 919483746873 | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX2813 has an overdue amt of Rs. 1990.79 for the past 1999 days. We request you to clear the tota
+
+#134 | Peak Rs 1,975 | https://sky-loedd-default-rtdb.firebaseio.com
+   Device: ac091d536084cf09 | Phone: — | UPI PIN: NO
+   SMS: Payment of INR 1,975.00 received towards your RBL Bank JLG Loan a/c XX5884 with ref no BPAYPP016309BB3AC1ET3121 has been
+
+#135 | Peak Rs 1,800 | https://admin-panel-9e55a-default-rtdb.firebaseio.com
+   Device: 81bcd15c698bd352 | Phone: — | UPI PIN: NO
+   SMS: Rs. 1,800.00 has been debited from your RBL Bank A/c XX1939 on 10/11/2026 11:04:58, vide ref 990S7119391001. Avl bal is 
+
+#136 | Peak Rs 1,272 | https://rajkk-ac73c-default-rtdb.firebaseio.com
+   Device: 6aa20006e65c4be7 | Phone: — | UPI PIN: NO
+   SMS: Credit Alert!
+Rs.1272.00 credited to HDFC Bank A/c XX5228 on 26-11-26 from VPA *na-1@rbl (UPI 633022010995)
+
+#137 | Peak Rs 1,203 | https://oct-65a9d-default-rtdb.firebaseio.com
+   Device: 8351f8fa22fb0d16 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XXXXXXXXXX3702 has an overdue amt of Rs. 1203 for the past 999 days. We request you to clear the 
+
+#138 | Peak Rs 1,100 | https://lighat-f6298-default-rtdb.firebaseio.com
+   Device: b799add29d6dcc0f | Phone: — | UPI PIN: NO
+   SMS: Rs.1100.00 Dr. from A/C XXXXXX3371 and Cr. to fusion.twinline@rbl. Ref:020147636834. AvlBal:Rs59.16(2026:11:24 09:57:21)
+
+#139 | Peak Rs 1,031.95 | https://rupesh-9a0ec-default-rtdb.firebaseio.com
+   Device: bab76623513aa0a0 | Phone: — | UPI PIN: NO
+   SMS: Rs.1000.00 Dr. from A/C XXXXXX3601 and Cr. to trendy.mdpy@rbl. Ref:724185166861. AvlBal:Rs1031.95(2026:11:25 10:14:22). 
+
+#140 | Peak Rs 1,000 | https://rajbhai-76fb3-default-rtdb.firebaseio.com
+   Device: 7264a1f6890c46a0 | Phone: — | UPI PIN: NO
+   SMS: Your a/c no. XX0088 is debited for Rs.1000.00 on 06-11-2026 00:46:44 and credited to vpa orbex.mdpy@rbl (UPI Ref no 6310
+
+#141 | Peak Rs 910 | https://dholki-84e4e-default-rtdb.firebaseio.com
+   Device: 198878e9615988d9 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX4022 has an overdue amt of Rs. 910 for the past 1 days. We request you to clear the total overd
+
+#142 | Peak Rs 871.15 | https://hjhhjj-89fda-default-rtdb.firebaseio.com
+   Device: b544f7d9437e34c3 | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX7371 has an overdue amt of Rs. 871.15 for the past 716 days. We request you to clear the total 
+
+#143 | Peak Rs 801 | https://nsnskj-3048d-default-rtdb.firebaseio.com
+   Device: a8a431df2ccb360b | Phone: — | UPI PIN: NO
+   SMS: Your a/c no. XX0204 is credited for Rs.801.00 on 2026-11-04 12:10:00 and debited from a/c no. XX3128 (UPI Ref no 3607857
+
+#144 | Peak Rs 692.95 | https://pawan-7a5e6-default-rtdb.firebaseio.com
+   Device: 66a823a459c5526c | Phone: — | UPI PIN: NO
+   SMS: Your RBL Bank Loan A/C XX2642 has an overdue amt of Rs. 692.95 for the past 871 days. We request you to clear the total 
+
+#145 | Peak Rs 649 | https://sunil-beta-default-rtdb.firebaseio.com
+   Device: 1629617bf6c683e9 | Phone: — | UPI PIN: NO
+   SMS: Your a/c no. XXXX455662 is debited Rs.649.00 on 11-11-26 and a/c linked to virtual address storytv@rblbank is credited (
+
+#146 | Peak Rs 600 | https://akash-38b6f-default-rtdb.firebaseio.com
+   Device: af0538769529095b | Phone: — | UPI PIN: NO
+   SMS: Your a/c no. XX2543 is credited for Rs.600.00 on 2026-11-28 01:04:23 and debited from a/c no. XX7772 (UPI Ref no 1334414
+
+#147 | Peak Rs 194.9 | https://neraj-panel-default-rtdb.firebaseio.com
+   Device: fb593d6ae9a42f78 | Phone: — | UPI PIN: NO
+   SMS: Rs.100.00 Dr. from A/C XXXXXX7752 and Cr. to EXOLAVARIO.mdpy@rbl. Ref:007359335388. AvlBal:Rs194.90(2026:11:24 11:55:42)
+
+#148 | Peak Rs 100 | https://faizanchinal-default-rtdb.firebaseio.com
+   Device: 63bbfc8962f3c15e | Phone: — | UPI PIN: NO
+   SMS: Your a/c no. XX9439 is credited for Rs.100.00 on 2026-11-29 13:41:02 and debited from a/c no. XX8367 (UPI Ref no 5135253
+
+#149 | Peak Rs 100 | https://rahul-78a70-default-rtdb.firebaseio.com
+   Device: dc85bb40aed30af3 | Phone: 919570636329 | UPI PIN: NO
+   SMS: Your a/c XX6672 is debited for Rs.100.00 on 15-11-26 and credited to a/c XX4160 (UPI Ref 220622020070). Not you? pls for
+
+#150 | Peak Rs 20 | https://navin2580-fe931-default-rtdb.firebaseio.com
+   Device: 02a1c889e7a24547 | Phone: — | UPI PIN: NO
+   SMS: Your a/c XX7977 is debited for Rs.20.00 on 22-11-26 and credited to a/c XX2063 (UPI Ref 632670230900). Not you? pls forw
+
+#151 | Peak Rs 1 | https://rajubaba-230ca-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 78834d04b5bc21ce | Phone: — | UPI PIN: NO
+   SMS: Your a/c no. XXXX880368 is debited Rs.1.00 on 15-11-26 and a/c linked to virtual address masterai@rblbank is credited (U
