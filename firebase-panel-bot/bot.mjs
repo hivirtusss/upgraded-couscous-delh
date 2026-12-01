@@ -87,17 +87,16 @@ function denyNoAccess(ctx) {
   const u = uid(ctx);
   return ctx.reply(
     '━━━━━━━━━━━━━━━━━━━━\n' +
-      '🔐 *PRIVATE BOT*\n' +
+      '🔐 PRIVATE BOT\n' +
       '━━━━━━━━━━━━━━━━━━━━\n\n' +
-      '🚫 *Public access band*\n' +
-      'Is bot ko sirf **owner** ya **authorized** users chala sakte hain.\n' +
-      'Kisi aur ko owner ka Firebase **nahi** dikhta.\n\n' +
-      '👤 *Tera Telegram ID*\n' +
-      `\`${u}\`\n\n` +
-      '📩 *Access ke liye contact*\n' +
+      '🚫 Public access band\n' +
+      'Is bot ko sirf owner ya authorized users chala sakte hain.\n' +
+      'Kisi aur ko Acess Lena Padega Boss\n\n' +
+      '👤 Tera Telegram ID\n' +
+      `${u}\n\n` +
+      '📩 Access ke liye contact\n' +
       '@liqdy\n\n' +
-      '_Auth milne ke baad: apni .txt +_ `addtxt` _— nayi list, alag panels._',
-    { parse_mode: 'Markdown' }
+      'Auth milne ke baad: apni .txt + addtxt — nayi list, alag panels.',
   );
 }
 
