@@ -12,7 +12,16 @@ import {
   saveUserPanels,
   ensureUserPanelsStore,
   ownerTelegramId,
+  isBotOwner,
 } from './lib/userPanels.mjs';
+import {
+  canUseBot,
+  grantAccess,
+  revokeAccess,
+  listAuthorized,
+  isPublicCommand,
+  isOwnerAuthCommand,
+} from './lib/accessControl.mjs';
 import {
   extractSearchKeywords,
   tierFromRest,
@@ -68,21 +77,107 @@ function mergePanels(userId, found) {
 
 const bot = new Telegraf(TOKEN);
 
-bot.start(ctx => {
+function denyNoAccess(ctx) {
   const u = uid(ctx);
-  const n = getPanels(u).length;
-  ctx.reply(
-    '✅ Already authorized!\n\n' +
-      `👤 *Tera Telegram ID:* \`${u}\`\n` +
-      `📁 *Tera panel list:* ${n} Firebase (sirf tera — kisi aur ka nahi)\n\n` +
-      '📩 .txt + caption `addtxt` / `/fb`\n' +
-      '🔎 `/search` — menu\n' +
-      '⚡ `/search avl/bal, bank online` → tap options\n' +
-      '🔥 `/fbscan` — fast online/offline report (no SMS)\n' +
-      '🗑 `/removefb` — Firebase hatao\n' +
-      '/status · /done',
+  return ctx.reply(
+    '🔒 *Private bot* — owner ke Firebase kisi aur ko nahi dikhte.\n\n' +
+      `Tera ID: \`${u}\`\n` +
+      'Owner se bolo: `/auth ' + u + '`\n\n' +
+      'Authorize hone ke baad *sirf apni* .txt se Firebase add hogi (naya list).',
     { parse_mode: 'Markdown' }
   );
+}
+
+bot.use(async (ctx, next) => {
+  const u = uid(ctx);
+  if (!u) return next();
+  const text = ctx.message?.text || '';
+  if (isPublicCommand(text)) return next();
+  if (isOwnerAuthCommand(text) && isBotOwner(u)) return next();
+  if (!canUseBot(DATA_DIR, u)) {
+    if (ctx.callbackQuery) {
+      await ctx.answerCbQuery('Access nahi — owner /auth kare', { show_alert: true });
+      return;
+    }
+    if (text.startsWith('/')) return denyNoAccess(ctx);
+    return denyNoAccess(ctx);
+  }
+  return next();
+});
+
+bot.start(ctx => {
+  const u = uid(ctx);
+  if (!canUseBot(DATA_DIR, u)) return denyNoAccess(ctx);
+  const n = getPanels(u).length;
+  const owner = isBotOwner(u);
+  const role = owner ? '👑 *Owner* — saara access sirf tera' : '✅ *Authorized* — sirf teri list';
+  const extra = owner
+    ? '\n👥 `/auth <id>` — kisi ko allow (unhe naya empty list)\n`/authlist` · `/unauth <id>`\n'
+    : '\n';
+  ctx.reply(
+    `${role}\n\n` +
+      `👤 ID: \`${u}\`\n` +
+      `📁 Panels: *${n}* (kisi aur ka Firebase nahi)\n` +
+      extra +
+      '\n📩 .txt + `addtxt` / `removefb`\n' +
+      '🔎 `/search` · 🔥 `/fbscan` · /status · /done',
+    { parse_mode: 'Markdown' }
+  );
+});
+
+bot.command('myid', ctx => {
+  ctx.reply(`Tera Telegram ID: \`${uid(ctx)}\``, { parse_mode: 'Markdown' });
+});
+
+bot.command('authhelp', ctx => {
+  if (!isBotOwner(uid(ctx))) return ctx.reply('Sirf owner.');
+  ctx.reply(
+    '👑 *Owner auth*\n\n' +
+      '`/auth 123456789` — user allow\n' +
+      '`/auth` (reply to user message) — ID se allow\n' +
+      '`/unauth 123456789` — hatao\n' +
+      '`/authlist` — sab authorized\n\n' +
+      'Naye user ko *empty* list — owner ka Firebase kabhi share nahi hota.',
+    { parse_mode: 'Markdown' }
+  );
+});
+
+bot.command('authlist', ctx => {
+  if (!isBotOwner(uid(ctx))) return ctx.reply('Sirf owner.');
+  const { owner, guests } = listAuthorized(DATA_DIR);
+  const lines = ['👑 Owner: `' + (owner || 'BOT_OWNER_TELEGRAM_ID set karo') + '`', '', 'Authorized users:'];
+  if (!guests.length) lines.push('(koi nahi)');
+  else guests.forEach((id, i) => lines.push(`${i + 1}. \`${id}\` — panels: ${getPanels(id).length}`));
+  ctx.reply(lines.join('\n'), { parse_mode: 'Markdown' });
+});
+
+bot.command('auth', ctx => {
+  if (!isBotOwner(uid(ctx))) return ctx.reply('Sirf owner cmd.');
+  let target = ctx.message.text.replace(/^\/auth\s*/i, '').trim();
+  if (!target && ctx.message.reply_to_message?.from?.id) {
+    target = String(ctx.message.reply_to_message.from.id);
+  }
+  const tid = parseInt(target, 10);
+  if (!Number.isFinite(tid) || tid <= 0) {
+    return ctx.reply('Usage: `/auth 123456789` ya user ke reply pe `/auth`', { parse_mode: 'Markdown' });
+  }
+  const r = grantAccess(DATA_DIR, tid);
+  ctx.reply(
+    r.already
+      ? `ℹ️ \`${tid}\` pehle se authorized. Panels: ${getPanels(tid).length} (sirf uski)`
+      : `✅ \`${tid}\` authorized. *Nayi empty list* — apni .txt bhejega.`,
+    { parse_mode: 'Markdown' }
+  );
+});
+
+bot.command('unauth', ctx => {
+  if (!isBotOwner(uid(ctx))) return ctx.reply('Sirf owner.');
+  const target = ctx.message.text.replace(/^\/unauth\s*/i, '').trim();
+  const tid = parseInt(target, 10);
+  if (!Number.isFinite(tid)) return ctx.reply('`/unauth 123456789`', { parse_mode: 'Markdown' });
+  const r = revokeAccess(DATA_DIR, tid);
+  if (!r.ok) return ctx.reply(r.error);
+  ctx.reply(`🚫 \`${tid}\` access band. (Uske panels file safe rahegi.)`, { parse_mode: 'Markdown' });
 });
 
 bot.command('status', ctx => {

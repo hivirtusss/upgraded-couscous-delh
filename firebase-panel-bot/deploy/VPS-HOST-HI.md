@@ -29,4 +29,6 @@ Panels data (per user): `/opt/panel-search-bot/.bot-data/users/<telegram_id>.jso
 
 Owner ke 16k migrate: `/etc/panel-search-bot.env` mein `BOT_OWNER_TELEGRAM_ID=<apna_id>` (`/start` pe dikhega)
 
+Access: sirf owner + `/auth` wale users. Har user ki alag `users/<id>.json` — owner ka Firebase kisi ko nahi dikhta.
+
 **Security:** root password chat mein mat bhejo — Hostinger se reset karo deploy ke baad.

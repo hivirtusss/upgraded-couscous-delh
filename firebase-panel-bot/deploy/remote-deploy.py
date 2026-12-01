@@ -83,9 +83,19 @@ def main():
     except Exception:
         pass
     owner_new = os.environ.get("BOT_OWNER_TELEGRAM_ID", "").strip() or owner_keep
+    auth_keep = ""
+    try:
+        prev_auth = run(client, "grep -E '^BOT_AUTHORIZED_IDS=' /etc/panel-search-bot.env 2>/dev/null || true")
+        if "BOT_AUTHORIZED_IDS=" in prev_auth:
+            auth_keep = prev_auth.split("=", 1)[1].strip()
+    except Exception:
+        pass
+    auth_new = os.environ.get("BOT_AUTHORIZED_IDS", "").strip() or auth_keep
     env_body = f"TELEGRAM_BOT_TOKEN={TOKEN}\nBOT_DATA_DIR={REMOTE_DIR}/.bot-data\n"
     if owner_new:
         env_body += f"BOT_OWNER_TELEGRAM_ID={owner_new}\n"
+    if auth_new:
+        env_body += f"BOT_AUTHORIZED_IDS={auth_new}\n"
     b64env = base64.b64encode(env_body.encode()).decode()
     run(
         client,
