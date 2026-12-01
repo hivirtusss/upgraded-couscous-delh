@@ -86,10 +86,17 @@ const bot = new Telegraf(TOKEN);
 function denyNoAccess(ctx) {
   const u = uid(ctx);
   return ctx.reply(
-    '🔒 *Private bot* — owner ke Firebase kisi aur ko nahi dikhte.\n\n' +
-      `Tera ID: \`${u}\`\n` +
-      'Owner se bolo: `/auth ' + u + '`\n\n' +
-      'Authorize hone ke baad *sirf apni* .txt se Firebase add hogi (naya list).',
+    '━━━━━━━━━━━━━━━━━━━━\n' +
+      '🔐 *PRIVATE BOT*\n' +
+      '━━━━━━━━━━━━━━━━━━━━\n\n' +
+      '🚫 *Public access band*\n' +
+      'Is bot ko sirf **owner** ya **authorized** users chala sakte hain.\n' +
+      'Kisi aur ko owner ka Firebase **nahi** dikhta.\n\n' +
+      '👤 *Tera Telegram ID*\n' +
+      `\`${u}\`\n\n` +
+      '📩 *Access ke liye contact*\n' +
+      '@liqdy\n\n' +
+      '_Auth milne ke baad: apni .txt +_ `addtxt` _— nayi list, alag panels._',
     { parse_mode: 'Markdown' }
   );
 }
@@ -102,7 +109,7 @@ bot.use(async (ctx, next) => {
   if (isOwnerAuthCommand(text) && isBotOwner(u)) return next();
   if (!canUseBot(DATA_DIR, u)) {
     if (ctx.callbackQuery) {
-      await ctx.answerCbQuery('Access nahi — owner /auth kare', { show_alert: true });
+      await ctx.answerCbQuery('Private bot — access @liqdy se lo', { show_alert: true });
       return;
     }
     if (text.startsWith('/')) return denyNoAccess(ctx);
