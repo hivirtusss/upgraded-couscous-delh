@@ -23,6 +23,12 @@ import {
   isOwnerAuthCommand,
 } from './lib/accessControl.mjs';
 import {
+  tryStartJob,
+  endJob,
+  maxConcurrentUsers,
+  busyUsersLabel,
+} from './lib/runSlots.mjs';
+import {
   extractSearchKeywords,
   tierFromRest,
   optsFromWizard,
@@ -137,10 +143,20 @@ bot.command('authhelp', ctx => {
       '`/auth` (reply to user message) — ID se allow\n' +
       '`/unauth 123456789` — hatao\n' +
       '`/authlist` — sab authorized\n\n' +
-      'Naye user ko *empty* list — owner ka Firebase kabhi share nahi hota.',
+      `Naye user ko *empty* list — owner ka Firebase kabhi share nahi hota.\nMax authorized: *${process.env.BOT_MAX_AUTHORIZED || '10'}* | Ek saath scan: *${maxConcurrentUsers()}*`,
     { parse_mode: 'Markdown' }
   );
 });
+
+function slotBusyReply(ctx, slot) {
+  if (slot.reason === 'self_busy') {
+    return ctx.reply('Pehle /done bhejo ya apna scan khatam hone do.');
+  }
+  return ctx.reply(
+    `⏳ Abhi *${slot.busy}/${slot.cap}* log bot use kar rahe (ek time max ${slot.cap}).\n1–2 min baad dubara try karo ya /done.`,
+    { parse_mode: 'Markdown' }
+  );
+}
 
 bot.command('authlist', ctx => {
   if (!isBotOwner(uid(ctx))) return ctx.reply('Sirf owner.');
@@ -271,6 +287,8 @@ async function executeSearch(ctx, opts) {
   if (SEARCH_ABORT.get(userId) === 'running') {
     return ctx.reply('Pehle /done bhejo ya wait karo.');
   }
+  const slot = tryStartJob(userId, 'search');
+  if (!slot.ok) return slotBusyReply(ctx, slot);
   SEARCH_ABORT.set(userId, 'running');
   const kw = (opts.keywords || ['avl/bal', 'bank']).join(', ');
   const status = await ctx.reply(`⚡ Scan *${panels.length}* Firebase (tere list)...\n📌 ${kw}`, {
@@ -322,6 +340,7 @@ async function executeSearch(ctx, opts) {
       .catch(() => {});
   } finally {
     SEARCH_ABORT.delete(userId);
+    endJob(userId);
   }
 }
 
@@ -422,16 +441,20 @@ bot.command('fb', ctx => {
 });
 
 bot.command('done', ctx => {
-  SEARCH_ABORT.delete(ctx.from.id);
-  SEARCH_WIZARD.delete(ctx.from.id);
-  ctx.reply(`✅ Tere panels: ${getPanels(uid(ctx)).length}\n/search se wizard start karo.`);
+  const userId = uid(ctx);
+  SEARCH_ABORT.delete(userId);
+  SEARCH_WIZARD.delete(userId);
+  endJob(userId);
+  ctx.reply(`✅ Tere panels: ${getPanels(userId).length}\n/search se wizard start karo.`);
 });
 
 bot.command('fetch', async ctx => {
   const userId = uid(ctx);
   const panels = getPanels(userId);
   if (!panels.length) return ctx.reply('Pehle addtxt.');
-  const status = await ctx.reply(`⚡ Fetch ${panels.length} panels (tere)...`);
+  const slot = tryStartJob(userId, 'fetch');
+  if (!slot.ok) return slotBusyReply(ctx, slot);
+  const status = await ctx.reply(`⚡ Fetch ${panels.length} panels (tere)... · busy ${busyUsersLabel()}`);
   try {
     const devices = await fetchAllPanels(panels, {
       batch: 35,
@@ -453,6 +476,8 @@ bot.command('fetch', async ctx => {
     );
   } catch (e) {
     await ctx.telegram.editMessageText(ctx.chat.id, status.message_id, undefined, e.message);
+  } finally {
+    endJob(userId);
   }
 });
 
@@ -501,9 +526,11 @@ bot.command('fbscan', async ctx => {
   if (SEARCH_ABORT.get(userId) === 'running') {
     return ctx.reply('Pehle /done bhejo.');
   }
+  const slot = tryStartJob(userId, 'fbscan');
+  if (!slot.ok) return slotBusyReply(ctx, slot);
   SEARCH_ABORT.set(userId, 'running');
   const n = panels.length;
-  const status = await ctx.reply(`🚀 Tera scan start!\n📥 0/${n}`);
+  const status = await ctx.reply(`🚀 Tera scan start! (busy ${busyUsersLabel()})\n📥 0/${n}`);
   let lastEdit = 0;
   try {
     const out = await runFirebaseScan(panels, prog => {
@@ -545,6 +572,7 @@ bot.command('fbscan', async ctx => {
       .catch(() => {});
   } finally {
     SEARCH_ABORT.delete(userId);
+    endJob(userId);
   }
 });
 

@@ -96,6 +96,7 @@ def main():
         env_body += f"BOT_OWNER_TELEGRAM_ID={owner_new}\n"
     if auth_new:
         env_body += f"BOT_AUTHORIZED_IDS={auth_new}\n"
+    env_body += "BOT_MAX_CONCURRENT_USERS=10\nBOT_MAX_AUTHORIZED=10\n"
     b64env = base64.b64encode(env_body.encode()).decode()
     run(
         client,

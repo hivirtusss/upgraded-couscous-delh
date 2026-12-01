@@ -4,6 +4,11 @@ import { isBotOwner, ownerTelegramId, userPanelsFile } from './userPanels.mjs';
 
 const AUTH_FILE = 'authorized-users.json';
 
+function maxAuthorizedUsers() {
+  const n = parseInt(process.env.BOT_MAX_AUTHORIZED || '10', 10);
+  return Math.max(1, Math.min(Number.isFinite(n) ? n : 10, 50));
+}
+
 function parseEnvIds() {
   const raw = process.env.BOT_AUTHORIZED_IDS || '';
   return raw
@@ -53,6 +58,12 @@ export function grantAccess(dataDir, telegramUserId) {
   if (isBotOwner(telegramUserId)) return { ok: true, already: true };
   const set = loadAuthorizedIds(dataDir);
   if (set.has(telegramUserId)) return { ok: true, already: true };
+  const owner = ownerTelegramId();
+  const guestCount = [...set].filter(id => id !== owner).length;
+  const cap = maxAuthorizedUsers();
+  if (guestCount >= cap) {
+    return { ok: false, error: `Max ${cap} authorized users (owner ko /unauth se jagah khali karo).` };
+  }
   set.add(telegramUserId);
   saveAuthorizedIds(dataDir, set);
   const panelFile = userPanelsFile(dataDir, telegramUserId);
