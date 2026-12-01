@@ -180,7 +180,7 @@ bot.command('authlist', ctx => {
   ctx.reply(lines.join('\n'), { parse_mode: 'Markdown' });
 });
 
-bot.command('auth', ctx => {
+bot.command('auth', async ctx => {
   if (!isBotOwner(uid(ctx))) return ctx.reply('Sirf owner cmd.');
   let target = ctx.message.text.replace(/^\/auth\s*/i, '').trim();
   if (!target && ctx.message.reply_to_message?.from?.id) {
