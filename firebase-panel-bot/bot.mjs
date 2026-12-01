@@ -122,18 +122,24 @@ bot.start(ctx => {
   const u = uid(ctx);
   if (!canUseBot(DATA_DIR, u)) return denyNoAccess(ctx);
   const n = getPanels(u).length;
-  const owner = isBotOwner(u);
-  const role = owner ? '👑 *Owner* — saara access sirf tera' : '✅ *Authorized* — sirf teri list';
-  const extra = owner
-    ? '\n👥 `/auth <id>` — kisi ko allow (unhe naya empty list)\n`/authlist` · `/unauth <id>`\n'
-    : '\n';
+  if (isBotOwner(u)) {
+    return ctx.reply(
+      '👑 *Owner* @liqdy\n\n' +
+        `ID: \`${u}\`\n` +
+        `Panels: *${n}*\n\n` +
+        '👥 `/auth <id>` · `/authlist` · `/unauth <id>`\n\n' +
+        '📩 .txt + `addtxt` / `removefb`\n' +
+        '🔎 `/search` · `/fbscan` · /status · /done',
+      { parse_mode: 'Markdown' }
+    );
+  }
   ctx.reply(
-    `${role}\n\n` +
-      `👤 ID: \`${u}\`\n` +
-      `📁 Panels: *${n}* (kisi aur ka Firebase nahi)\n` +
-      extra +
-      '\n📩 .txt + `addtxt` / `removefb`\n' +
-      '🔎 `/search` · 🔥 `/fbscan` · /status · /done',
+    '✅ *Auth Success*\n' +
+      'By Owner @liqdy\n\n' +
+      `ID: \`${u}\`\n` +
+      `Panels: *${n}*\n\n` +
+      '📩 .txt + `addtxt` / `removefb`\n' +
+      '🔎 `/search` · `/fbscan` · /status · /done',
     { parse_mode: 'Markdown' }
   );
 });
@@ -185,10 +191,19 @@ bot.command('auth', ctx => {
     return ctx.reply('Usage: `/auth 123456789` ya user ke reply pe `/auth`', { parse_mode: 'Markdown' });
   }
   const r = grantAccess(DATA_DIR, tid);
+  if (!r.ok) return ctx.reply(r.error || 'Auth fail');
+  const toUser =
+    '✅ *Auth Success*\n' +
+    'By Owner @liqdy\n\n' +
+    'Ab /start karo · apni .txt + `addtxt` bhejo.';
+  try {
+    await ctx.telegram.sendMessage(tid, toUser, { parse_mode: 'Markdown' });
+  } catch (_) {
+  }
   ctx.reply(
     r.already
-      ? `ℹ️ \`${tid}\` pehle se authorized. Panels: ${getPanels(tid).length} (sirf uski)`
-      : `✅ \`${tid}\` authorized. *Nayi empty list* — apni .txt bhejega.`,
+      ? `ℹ️ \`${tid}\` pehle se authorized.`
+      : `✅ \`${tid}\` authorized · user ko notify bhej diya.`,
     { parse_mode: 'Markdown' }
   );
 });
