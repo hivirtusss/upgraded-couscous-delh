@@ -65,11 +65,19 @@ def main():
     sftp.close()
     os.unlink(tf.name)
 
+    run(
+        client,
+        f"test -d {REMOTE_DIR}/.bot-data && rm -rf /tmp/panel-bot-data-bak && cp -a {REMOTE_DIR}/.bot-data /tmp/panel-bot-data-bak || true",
+    )
     run(client, f"rm -rf {REMOTE_DIR} /opt/firebase-panel-bot")
     run(client, f"tar xzf {remote_tar} -C /opt")
     run(client, f"test -d /opt/firebase-panel-bot && mv /opt/firebase-panel-bot {REMOTE_DIR}")
     run(client, f"test -f {REMOTE_DIR}/package.json")
     run(client, f"cd {REMOTE_DIR} && npm install --omit=dev", timeout=900)
+    run(
+        client,
+        f"test -d /tmp/panel-bot-data-bak && mkdir -p {REMOTE_DIR} && cp -a /tmp/panel-bot-data-bak {REMOTE_DIR}/.bot-data && rm -rf /tmp/panel-bot-data-bak || true",
+    )
 
     import base64
     import re

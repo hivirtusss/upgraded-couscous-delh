@@ -103,6 +103,13 @@ function denyNoAccess(ctx) {
 bot.use(async (ctx, next) => {
   const u = uid(ctx);
   if (!u) return next();
+  if (ctx.callbackQuery) {
+    if (!canUseBot(DATA_DIR, u)) {
+      await ctx.answerCbQuery('Private bot — access @liqdy se lo', { show_alert: true });
+      return;
+    }
+    return next();
+  }
   const text = ctx.message?.text || '';
   if (isPublicCommand(text)) return next();
   if (isOwnerAuthCommand(text) && isBotOwner(u)) return next();
@@ -453,7 +460,16 @@ bot.action(/^sw\|go\|start$/, async ctx => {
       { parse_mode: 'Markdown' }
     );
   } catch (_) {}
-  await executeSearch(ctx, optsFromWizard(w));
+  executeSearch(ctx, optsFromWizard(w)).catch(err => {
+    console.error('wizard search', err);
+    ctx.reply('❌ Search: ' + (err?.message || err)).catch(() => {});
+  });
+});
+
+bot.command(['scan', 'find'], ctx => {
+  ctx.reply('Use:\n🔎 `/search` — SMS bank search\n🔥 `/fbscan` — Firebase online report', {
+    parse_mode: 'Markdown',
+  });
 });
 
 bot.command('fb', ctx => {
@@ -601,7 +617,8 @@ process.on('unhandledRejection', err => {
   console.error('unhandledRejection', err);
 });
 
-bot.launch();
+const handlerTimeout = Number(process.env.BOT_HANDLER_TIMEOUT_MS || 0);
+bot.launch(handlerTimeout > 0 ? { handlerTimeout } : {});
 console.log('Panel search bot (wizard) polling...', ownerNote);
 
 process.once('SIGINT', () => bot.stop('SIGINT'));
