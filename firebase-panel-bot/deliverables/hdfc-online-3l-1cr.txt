@@ -1,0 +1,128 @@
+HDFC | 7386 panels | online only | LAST Avl Bal Rs 3,00,000 – 1,00,00,000 (last ≠ 0)
+Matches: 18 | Scan: 146s | SMS last 1200
+
+========== HDFC — LAST Avl (bada→chota) ==========
+#1 | Last Avl Rs 66,82,153.52 | Peak Rs 69,44,388.37 | https://pankaj-1a9bb-default-rtdb.firebaseio.com
+   Device: 029370ebd77e6140 | Phone: — | UPI PIN: NO | Online | HDFC SMS: 19
+   Last SMS (IST): 03/12/2026, 11:27:18 | AX-HDFCBK-S
+   Update! INR 1,85,099.85 deposited in HDFC Bank A/c XX0390 on 03-DEC-26 for UPI SETTLEMENT -720263- 03/12/26.Avl bal INR -66,82,153.52. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 02/12/2026, 16:42:56
+   UPDATE: INR 2,50,000.00 debited from HDFC Bank XX0390 on 02-DEC-26. Info: RTGS Dr-IDFB0060462-GYAN CHAND AND SONS-BHATAPARA-HDFCR52026120293850668. Avl bal:INR -69,44,388.37
+
+#2 | Last Avl Rs 34,30,292.57 | Peak Rs 1,03,30,292.57 | https://tests-7a239-default-rtdb.firebaseio.com
+   Device: 8c6df7a5b1e513d8 | Phone: 919988452848 | UPI PIN: NO | Online | HDFC SMS: 26
+   Last SMS (IST): 03/12/2026, 05:30:00 | JM-HDFCBK-S
+   Update! INR 30,00,000.00 deposited in HDFC Bank A/c XX6087 on 03-DEC-26 for RTGS Cr-SBIN0050355-T C TERRYTEX LTD-ASHIS LIVING PVT LTD-SBINR52026120352860671.Avl bal INR 34,30,292.57. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 02/12/2026, 05:30:00
+   Update! INR 98,45,996.00 deposited in HDFC Bank A/c XX6087 on 02-DEC-26 for ACH C- RFU2612011757119-SELCR13539728.Avl bal INR 1,03,30,292.57. Cheque deposits in A/C are subject to clearing
+
+#3 | Last Avl Rs 9,60,000 | Peak Rs 9,60,000 | https://abhisheknew-98c2b-default-rtdb.firebaseio.com
+   Device: 4d30a03167000687 | Phone: — | UPI PIN: NO | Online | HDFC SMS: 25
+   Last SMS (IST): 15/05/2026, 05:30:00 | VD-HDFCBK-S
+   UPDATE: INR 1,90,000.00 debited from HDFC Bank XX5712 on 15-MAY-26. Info: FT - Dr - XXXXXXXXXX4050 - JASKARAN SINGH. Avl bal:INR 9,60,000.00
+
+#4 | Last Avl Rs 9,06,447.61 | Peak Rs 9,30,581.62 | https://bhaiji-792e9-default-rtdb.firebaseio.com
+   Device: c5a1afa950f51e02 | Phone: — | UPI PIN: NO | Online | HDFC SMS: 239
+   Last SMS (IST): 22/01/2025, 05:30:00 | AD-HDFCBK
+   Received Chq# 000005 of INR 1,00,000.00 for payment on 22-JAN-25. Paid from your HDFC Bank A/c XX4098. Avl Bal INR -9,06,447.61. Not you? Call 18002586161
+   Peak SMS: 12/12/2024, 05:30:00
+   Received Chq# 000006 of INR 3,00,000.00 for payment on 12-DEC-24. Paid from your HDFC Bank A/c XX4098. Avl Bal INR -9,30,581.62. Not you? Call 18002586161
+
+#5 | Last Avl Rs 7,35,464.23 | Peak Rs 7,91,464.23 | https://sarwan-67f5c-default-rtdb.europe-west1.firebasedatabase.app
+   Device: 96fa76edb37d4ae3 | Phone: — | UPI PIN: NO | Online | HDFC SMS: 10
+   Last SMS (IST): 03/12/2026, 14:53:07 | JD-HDFCBK-S
+   Update! INR 13,500.00 deposited in HDFC Bank A/c XX1731 on 03-DEC-26 for Cash Deposit by - SELF - KESHORAIPATAN.Avl bal INR -7,35,464.23. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 01/10/2026, 03:15:20
+   UPDATE: INR 42,113.00 debited from HDFC Bank XX1731 on 30-SEP-26. Info: Interest debited till 30-SEP-2026. Avl bal:INR -7,91,464.23
+
+#6 | Last Avl Rs 7,27,119.17 | Peak Rs 10,77,125.07 | https://kumar-85251-default-rtdb.firebaseio.com
+   Device: afb8cdb55e7bb799 | Phone: — | UPI PIN: NO | Online | HDFC SMS: 32
+   Last SMS (IST): 22/10/2026, 13:58:31 | JM-HDFCBK-S
+   UPDATE: INR 1,00,000.00 debited from HDFC Bank XX8121 on 22-OCT-26. Info: Cash paid to pankaj kumar - CHQ PAID - MARHAURA. Avl bal:INR 7,27,119.17
+   Peak SMS: 17/10/2026, 16:10:42
+   Update! INR 10,60,537.00 deposited in HDFC Bank A/c XX8121 on 17-OCT-26 for NEFT Cr-KKBK0000958-AMARA RAJA INFRA PRIVATE LIMITED-R  K ELECTRICAL-CMS2902642540327.Avl bal INR 10,77,125.07. Cheque deposits in A/C are subject to clearing
+
+#7 | Last Avl Rs 6,49,947.62 | Peak Rs 6,53,635 | https://santosh-eb52f-default-rtdb.firebaseio.com
+   Device: 53af0693773427fc | Phone: — | UPI PIN: NO | Online | HDFC SMS: 268
+   Last SMS (IST): 28/10/2026, 12:57:12 | JM-HDFCBK-S
+   Update! INR 563.93 deposited in HDFC Bank A/c XX5687 on 28-OCT-26 for ACH C- PRADHAN MANTRI FASAL-D0926001E196.Avl bal INR -6,49,947.62. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 01/10/2026, 05:30:00
+   UPDATE: INR 41,349.00 debited from HDFC Bank XX5687 on 30-SEP-26. Info: Interest debited till 30-SEP-2026. Avl bal:INR -6,53,635.00
+
+#8 | Last Avl Rs 6,48,644.29 | Peak Rs 6,50,048.49 | https://fokumar-b7c27-default-rtdb.firebaseio.com
+   Device: 1c8e17ee2a4c46d5 | Phone: 919523616620 | UPI PIN: NO | Online | HDFC SMS: 571
+   Last SMS (IST): 01/12/2026, 04:25:25 | VD-HDFCBK-S
+   UPDATE: INR 7,980.00 debited from HDFC Bank XX9520 on 30-NOV-26. Info: Interest debited till 30-NOV-2026. Avl bal:INR -6,48,644.29
+   Peak SMS: 01/10/2026, 05:30:00
+   UPDATE: INR 7,887.00 debited from HDFC Bank XX9520 on 30-SEP-26. Info: Interest debited till 30-SEP-2026. Avl bal:INR -6,50,048.49
+
+#9 | Last Avl Rs 6,47,806 | Peak Rs 56,81,567.3 | https://jdudjssisidke-default-rtdb.firebaseio.com
+   Device: 30f358dd081300d4 | Phone: — | UPI PIN: NO | Online | HDFC SMS: 48
+   Last SMS (IST): 06/11/2026, 05:30:00 | VD-HDFCBK-S
+   UPDATE: INR 1,70,000.00 debited from HDFC Bank XX2223 on 06-NOV-26. Info: self - CHQ PAID - KHAKAT. Avl bal:INR 6,47,806.00
+   Peak SMS: 01/10/2026, 05:30:00
+   Update! INR 35,598.00 deposited in HDFC Bank A/c XX6199 on 30-SEP-26 for Interest paid till 30-SEP-2026.Avl bal INR 56,81,567.30. Cheque deposits in A/C are subject to clearing
+
+#10 | Last Avl Rs 5,88,494.16 | Peak Rs 5,88,494.16 | https://ankit-c38e5-default-rtdb.firebaseio.com
+   Device: dea559e7a81878ae | Phone: — | UPI PIN: NO | Online | HDFC SMS: 1
+   Last SMS (IST): 26/11/2026, 11:47:38 | VM-CANBNK-S
+   An amount of INR 4,00,000.00 has been credited to XXXX0144 on 26/11/2026 towards RTGS by Sender AMBIKA SEEDS, IFSC HDFC0005231, Sender A/c XXXX5193, HDFC BANK, BAGEPALLI, UTR HDFCR52026112690736376, Total Avail. Bal INR 588494.16- Canara Bank
+
+#11 | Last Avl Rs 5,34,609.24 | Peak Rs 5,48,264.91 | https://rahul-dd40a-default-rtdb.firebaseio.com
+   Device: 70d17dd72dbb698f | Phone: — | UPI PIN: NO | Online | HDFC SMS: 2
+   Last SMS (IST): 03/12/2026, 13:57:54 | CP-HDFCBK-S
+   Update! INR 13,655.67 deposited in HDFC Bank A/c XX5237 on 03-DEC-26 for CC 000517635XXXXXX8776 Autopay SI-TAD.Avl bal INR -5,34,609.24. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 03/12/2026, 13:57:53
+   UPDATE: INR 13,655.67 debited from HDFC Bank XX5237 on 03-DEC-26. Info: CC 000517635XXXXXX8776 Autopay SI-TAD. Avl bal:INR -5,48,264.91
+
+#12 | Last Avl Rs 4,02,698.73 | Peak Rs 4,02,698.73 | https://riyariy7-9445c-default-rtdb.firebaseio.com
+   Device: 0c91591765c80dc0 | Phone: — | UPI PIN: NO | Online | HDFC SMS: 9
+   Last SMS (IST): 01/12/2026, 17:34:51 | JD-HDFCBK-S
+   Update! INR 25,000.00 deposited in HDFC Bank A/c XX5622 on 01-DEC-26 for NEFT Cr-PUNB0457000-PRITHVI INDUSTRIES-HIMARSINGH AMALIYAR-PUNBW26335612591.Avl bal INR 4,02,698.73. Cheque deposits in A/C are subject to clearing
+
+#13 | Last Avl Rs 3,81,675.11 | Peak Rs 10,00,000 | https://majgigjh-default-rtdb.firebaseio.com
+   Device: 2d3ddda57c0a99cb | Phone: — | UPI PIN: NO | Online | HDFC SMS: 232
+   Last SMS (IST): 10/11/2026, 10:59:54 | CP-HDFCBK-S
+   UPDATE: INR 51,610.00 debited from HDFC Bank XX8661 on 10-NOV-26. Info: ACH D- IDBI Bank Ltd.-1102675100007313. Avl bal:INR 3,81,675.11
+   Peak SMS: 06/10/2026, 05:30:00
+   066581 is your OTP for modifying HDFC Bank Money Transfer limit to Rs.10,00,000.00
+Ref No.XX7830
+NEVER share OTP
+Not you?Call 18002586161
+
+#14 | Last Avl Rs 3,78,755.19 | Peak Rs 3,78,755.19 | https://rahul-c6fe7-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: bc0fca386056ba26 | Phone: — | UPI PIN: NO | Online | HDFC SMS: 1
+   Last SMS (IST): 18/08/2026, 05:30:00 | VA-BOBSMS-S
+   Rs.523.00 Dr. from A/C XXXXXX0392 and Cr. to ajio1.payu@hdfcbank. Ref:783016116000. AvlBal:Rs378755.19(2026:08:18 11:40:55). Not you? Call 18005700/5000-BOB
+
+#15 | Last Avl Rs 3,49,263.94 | Peak Rs 4,19,263.94 | https://yellow-c0b2e-default-rtdb.firebaseio.com
+   Device: d875cb5c69ece40a | Phone: +919099387161 | UPI PIN: NO | Online | HDFC SMS: 142
+   Last SMS (IST): 23/06/2026, 08:21:13 | JD-HDFCBK-S
+   Withdrawn Rs.10000 From HDFC Bank Card x9202 At SARSA On 2026-06-23:08:21:06 Bal Rs.349263.94 Not You? Call 18002586161/SMS BLOCK DC  9202 to 7308080808
+   Peak SMS: 04/06/2026, 13:16:26
+   Withdrawn Rs.10000 From HDFC Bank Card x9202 At ATM SARSA On 2026-06-04:13:16:19 Bal Rs.419263.94 Not You? Call 18002586161/SMS BLOCK DC  9202 to 7308080808
+
+#16 | Last Avl Rs 3,40,659.74 | Peak Rs 13,62,368.12 | https://chinku-38235-default-rtdb.firebaseio.com
+   Device: 7c7494e2050a9c95 | Phone: — | UPI PIN: NO | Online | HDFC SMS: 53
+   Last SMS (IST): 01/12/2026, 02:24:30 | BP-HDFCBK-S
+   UPDATE: INR 3,237.00 debited from HDFC Bank XX0291 on 30-NOV-26. Info: Interest debited till 30-NOV-2026. Avl bal:INR -3,40,659.74
+   Peak SMS: 01/12/2026, 02:23:24
+   UPDATE: INR 12,614.00 debited from HDFC Bank XX3072 on 30-NOV-26. Info: Interest debited till 30-NOV-2026. Avl bal:INR -13,62,368.12
+
+#17 | Last Avl Rs 3,05,886.32 | Peak Rs 16,98,935.85 | https://abbook-f6776-default-rtdb.firebaseio.com
+   Device: 7076f239df07d221 | Phone: 8287223259 | UPI PIN: NO | Online | HDFC SMS: 527
+   Last SMS (IST): 02/12/2026, 16:42:40 | JM-HDFCBK-S
+   Update! INR 6,000.94 deposited in HDFC Bank A/c XX0316 on 02-DEC-26 for NEFT Cr-UTIB0000022-ONE 97 COMMUNICATIONS LIMITED ESCROW ACCOUNT _08-DEVENDER KUMAR-AXNH263360028516.Avl bal INR 3,05,886.32. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 22/10/2026, 22:15:23
+   Received!
+INR 5,00,000.00 in HDFC Bank A/c xx0316
+On 22-10-26
+For IMPS -JYOTI DAIRY FARM- 629522692592
+Avl bal INR 16,98,935.85
+
+#18 | Last Avl Rs 3,03,976.29 | Peak Rs 3,18,976.29 | https://kohli-935a2-default-rtdb.firebaseio.com
+   Device: 9d63f5f375f8b39e | Phone: — | UPI PIN: NO | Online | HDFC SMS: 75
+   Last SMS (IST): 21/11/2026, 14:25:26 | AD-HDFCBK-S
+   Withdrawn Rs.5000 From HDFC Bank Card x5612 At KAWARDHA BR On 2026-11-21:14:25:21 Bal Rs.303976.29 Not You? Call 18002586161/SMS BLOCK DC  5612 to 7308080808
+   Peak SMS: 21/11/2026, 14:23:26
+   Withdrawn Rs.10000 From HDFC Bank Card x5612 At KAWARDHA BR On 2026-11-21:14:23:20 Bal Rs.318976.29 Not You? Call 18002586161/SMS BLOCK DC  5612 to 7308080808

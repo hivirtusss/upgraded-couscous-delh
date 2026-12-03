@@ -1,0 +1,2921 @@
+ONLINE ONLY | All Firebase (owner list) | All-time SMS
+Last Avail Bal Rs 1,00,000 – 1,00,00,000 | last ≠ 0
+Panels: 7386 | Online devices scanned: 34722 | Matches: 414
+Sort: last Avl bada→chota | Time: 287s
+
+========== ONLINE 1L–1Cr (last Avl Bal) ==========
+#1 | Last Avl Rs 53,62,278.4 | Peak Rs 53,62,278.4
+   Firebase: https://me64-cb89f-default-rtdb.firebaseio.com
+   Device: 10dc5c06b97cc0f5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/08/2026, 05:30:00 | AD-UPGBX-T
+   Rs.45696.00 is Credited to A/c ...3727 on 01-08-2026 08:40:34 (Clear Bal Rs.5362278.40) by NEFT Ref:RBISH00758244286-UPGB
+
+#2 | Last Avl Rs 30,00,000 | Peak Rs 30,00,000
+   Firebase: https://pmnew199-default-rtdb.firebaseio.com
+   Device: 3be2b4f6d944149d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/09/2026, 14:45:07 | VM-CBSSBI-S
+   Your A/C XXXXX706838 Debited INR 55,350.00 on 30/09/26 -Transferred to Mr. DASHARATHBHAI RE. Avl Balance INR 30,00,000.00-SBI
+
+#3 | Last Avl Rs 23,65,797.1 | Peak Rs 23,65,797.1
+   Firebase: https://hhhhhhji-5e7cb-default-rtdb.firebaseio.com
+   Device: de087e515e0125f4 | Phone: 918839291441 | UPI PIN: NO
+   Last SMS (IST): 25/08/2026, 05:30:00 | VA-DOPBNK-G
+   Your A/C X2337 is credited with Rs.2300000.00 on 25-08-2026 14:33:14 by 12571570002296. RTGS UTR-HDFCR52026082550342924. Avl Bal: Rs.2365797.10 - DOP
+
+#4 | Last Avl Rs 19,41,295.83 | Peak Rs 20,41,295.83
+   Firebase: https://vnsatechh20-default-rtdb.firebaseio.com
+   Device: 7f44133b7ac3572e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 04/11/2026, 05:30:00 | AX-BOINJG-S
+   BOI-MPGB-Cheque No           473081 for Rs 100000.00 has been Debited(CASH) in your account XX6397 on 04-11-2026 Avail Bal 1941295.83
+   Peak SMS: 03/11/2026, 05:30:00
+   BOI-MPGB-Rs 110446.89 has been Credited in your account XX6397 on 03-11-2026 By NEFT/SOUTH EASTERN COALFIELDS LTD BILASPUR UTR/IN22630715079919 Avl Bal 2041295.83
+
+#5 | Last Avl Rs 18,20,996.89 | Peak Rs 18,20,996.89
+   Firebase: https://munsi-panel-default-rtdb.firebaseio.com
+   Device: b6582b60f0a3d5c6 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 09:50:17 | JD-CBSSBI-S
+   Your A/C XXXXX077510 Debited INR 8,730.00 on 30/11/26 -Transferred to Mr. DILLIP KUMAR MOH. Avl Balance INR 18,20,996.89-SBI
+
+#6 | Last Avl Rs 16,60,421.02 | Peak Rs 16,60,421.02
+   Firebase: https://akashkajija-default-rtdb.firebaseio.com
+   Device: 7e7be55f9acb15f2 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 26/11/2026, 10:40:59 | JK-CBSSBI-S
+   Your A/C XXXXX214187 has credit for BY PEN NOV,26  TDS000000  PEN of Rs 46,360.00 on 26/11/26. Avl Bal Rs 16,60,421.02.-SBI
+
+#7 | Last Avl Rs 15,49,453.03 | Peak Rs 19,62,634.53
+   Firebase: https://vijay132-25035-default-rtdb.firebaseio.com
+   Device: 04d07e695ba9de33 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 29/11/2026, 21:05:47 | JD-BOIIND-T
+   BOI -  Rs 590.00 Debited(TRF) EMI/NACH Failure Chg 28112026 in your Ac XX0025 on 29-11-2026. .Avl Bal-1549453.03.
+   Peak SMS: 08/07/2025, 05:30:00
+   BOI -  Rs 2920.00 Credited(TRF)Loan Coll. From884318210044676 in your Ac XX0025 on 08-07-2025. .Avl Bal-1962634.53.
+
+#8 | Last Avl Rs 14,82,672.08 | Peak Rs 14,99,972.08
+   Firebase: https://mant-8461b-default-rtdb.firebaseio.com
+   Device: d4849e4c27b1f42d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 15/09/2026, 15:26:49 | JM-CBSSBI-S
+   Dear Customer, Your A/C XXXXX106808 has a debit by transfer of Rs 2,200.00 on 15/09/26. Avl Bal Rs 14,82,672.08.-SBI
+   Peak SMS: 15/09/2026, 15:20:55
+   Your A/C XXXXX106808 Debited INR 15,017.00 on 15/09/26 -Transferred to Mr. MDHAROON. Avl Balance INR 14,99,972.08-SBI
+
+#9 | Last Avl Rs 14,61,602 | Peak Rs 14,98,606
+   Firebase: https://ankit-setup-panel-default-rtdb.firebaseio.com
+   Device: c809d08d20153b12 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/10/2026, 01:10:00 | AD-RNSBTX-T
+   Your A/c No.041-XX0809, is debited for Rs.10589.00 towards monthly interest on 30-10-2026 Available Bal. is -1461602.00
+   Peak SMS: 28/01/2026, 05:30:00
+   Your A/c No.041-XX0809, is debited for Rs.9760.00 towards monthly interest on 28-01-2026 Available Bal. is -1498606.00
+
+#10 | Last Avl Rs 14,32,173 | Peak Rs 20,67,304
+   Firebase: https://jdjdjdjd-8777f-default-rtdb.firebaseio.com
+   Device: 531dd29cc78f3464 | Phone: 918159945699 | UPI PIN: NO
+   Last SMS (IST): 23/11/2026, 11:19:02 | VM-WBGBNK-S
+   Ac XXXXXXXX03684 Debited with Rs.100000.00,23-11-2026 11:18:06.. Aval Bal Rs.1432173.00 CR.. Helpline 18001807777-WBGB
+   Peak SMS: 05/09/2025, 05:30:00
+   Ac XXXXXXXX03684 Credited with Rs.12828.00,05-09-2025 20:14:00. Aval Bal Rs.2067304.00 CR. Helpline 18001807777-BGVB
+
+#11 | Last Avl Rs 13,87,134.9 | Peak Rs 13,87,134.9
+   Firebase: https://ytyy-96f6a-default-rtdb.firebaseio.com
+   Device: 1e7802b73b7c52e8 | Phone: +919942108756 | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 08:20:06 | VM-BGBSMS-T
+   BGB: Ac XXXXXXXX30055452 Credited with Rs.8521.00,01-12-2026 08:06:06. Aval Bal Rs.1387134.90 CR. Helpline 18001807777
+
+#12 | Last Avl Rs 13,80,644.93 | Peak Rs 14,34,961.73
+   Firebase: https://raja-35d37-default-rtdb.firebaseio.com
+   Device: c459948362dbe481 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/10/2026, 19:33:04 | JM-CBSSBI-S
+   Your A/C XXXXX289066 has credit for UPI/DRC/627463792056/01102026/ of Rs 50.00 on 02/10/26. Avl Bal Rs 13,80,644.93.-SBI
+   Peak SMS: 25/09/2026, 11:03:00
+   Your A/C XXXXX289066 has credit for ACR AHMEDNAGAR of Rs 42,357.00 on 25/09/26. Avl Bal Rs 14,34,961.73.-SBI
+
+#13 | Last Avl Rs 13,33,096.5 | Peak Rs 13,33,096.5
+   Firebase: https://abbook-f6776-default-rtdb.firebaseio.com
+   Device: cfe99131e863a9db | Phone: — | UPI PIN: NO
+   Last SMS (IST): 25/11/2026, 15:31:52 | AD-APXBNK-S
+   Your Account XXXXX32805 had a CASH DEPOSIT transaction of Rs. 26580.00 CR on 25/11/2026 at 15:31:45.Available balance is Rs. 1333096.50 CR APXBNK 00129
+
+#14 | Last Avl Rs 13,26,618.3 | Peak Rs 13,26,618.3
+   Firebase: https://rajucny-default-rtdb.firebaseio.com
+   Device: ce1515f3316e8246 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:01:53 | BP-ICICIT-S
+   ICICI Bank Acc XX591 debited Rs. 5,00,000.00 on 01-Dec-26 InfoRTGS:ICICR520.Avl Bal Rs. 13,26,618.30.To dispute call 18002662 or SMS BLOCK 591 to 9215676766
+
+#15 | Last Avl Rs 13,19,141.93 | Peak Rs 13,19,141.93
+   Firebase: https://mohan-15459-default-rtdb.firebaseio.com
+   Device: 7fdaab8f36631b27 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 22:16:33 | JX-CANBNK-S
+   A/c XX025 Dr INR 20,000.00 on 01/12/26 to Kalam  ali; IMPS: 633522081858; Bal INR 13,19,141.93.Not you?SMS SUSPECT to 56161-CanaraBank
+
+#16 | Last Avl Rs 12,10,111.46 | Peak Rs 12,10,111.46
+   Firebase: https://babu-9f4dc-default-rtdb.firebaseio.com
+   Device: fca8b6577cf51ef4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 15/10/2023, 05:30:00 | BA-CBSSBI
+   Your A/C XXXXX677930 Credited INR 93,725.00 on 15/10/23 -Deposit by transfer from AL MULLA INTERNATION. Avl Bal INR 12,10,111.46-SBI
+
+#17 | Last Avl Rs 11,39,939.85 | Peak Rs 28,69,939.85
+   Firebase: https://rahul-c6fe7-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: c41605d285321c6e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 11/11/2026, 16:27:38 | VM-PNBSMS-S
+   Ac XX2705 Debited with Rs.150000.00, 11-11-2026 15:16:28. Aval Bal Rs.1139939.85 CR. Helpline 18001800/18002021-PNB
+   Peak SMS: 30/10/2026, 17:49:32
+   Ac XX2705 Debited with Rs.15000.00, 30-10-2026 16:38:16. Aval Bal Rs.2869939.85 CR. Helpline 18001800/18002021-PNB
+
+#18 | Last Avl Rs 11,18,853.66 | Peak Rs 11,18,853.66
+   Firebase: https://project-8781333889745805144-default-rtdb.firebaseio.com
+   Device: 928b2ddcc0e708f9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 10:35:57 | AX-ATMSBI-S
+   Dear SBI Customer, Rs.1000 withdrawn at SBI ATM S5NK013311621 from A/cX0457 on 01Dec26 Transaction Number 9571. Available Balance Rs.1118853.66. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#19 | Last Avl Rs 11,16,772.11 | Peak Rs 11,16,772.11
+   Firebase: https://suraj-54f63-default-rtdb.firebaseio.com
+   Device: b11a353395314862 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:34:22 | VM-AGBCBS-S
+   Ac XXXXXXXX20209 Debited with Rs.70000.00,02-12-2026 11:32:48. Aval Bal Rs.1116772.11 CR. Helpline 18001807777-AGVB
+
+#20 | Last Avl Rs 11,00,173.91 | Peak Rs 11,00,173.91
+   Firebase: https://sanjeet-b26e1-default-rtdb.firebaseio.com
+   Device: f100e0e188dbfd16 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 17:37:12 | VA-PNBSMS-S
+   Ac XX7270 Debited with Rs.150000.00, 01-12-2026 16:46:51. Aval Bal Rs.1100173.91 CR. Helpline 18001800/18002021-PNB
+
+#21 | Last Avl Rs 10,91,907.06 | Peak Rs 16,57,246.06
+   Firebase: https://madan-4a37e-default-rtdb.firebaseio.com
+   Device: 28cdc83bd9805ffe | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 07:19:44 | AD-CBSSBI-S
+   Your A/C XXXXX582685 has credit for BY PEN NOV,26  TDS000000  PEN of Rs 67,920.00 on 30/11/26. Avl Bal Rs 10,91,907.06.-SBI
+   Peak SMS: 06/12/2025, 05:30:00
+   Your A/C XXXXX582685 Debited INR 25,000.00 on 06/12/25 -Transferred to RASHMI FURNITURE MAR. Avl Balance INR 16,57,246.06-SBI
+
+#22 | Last Avl Rs 10,87,772.75 | Peak Rs 10,87,772.75
+   Firebase: https://rupesh-bcbe8-default-rtdb.firebaseio.com
+   Device: b7444df9eac31065 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/09/2023, 05:30:00 | AX-BOIIND
+   BOI -  Rs 412814.00 Credited in your Ac XX6166 on 02-09-2023 By NEFTINWARD RBI2452364515343/MP Vindhyach .Avl Bal 1087772.75
+
+#23 | Last Avl Rs 10,71,905.1 | Peak Rs 10,71,905.1
+   Firebase: https://popot-32f2f-default-rtdb.firebaseio.com
+   Device: 949cf08ce9d67730 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 31/07/2026, 17:26:58 | AX-CBSSBI-S
+   Your A/C XXXXX878381 has credit for Salary of Jul 2026 of Rs 304.00 on 31/07/26. Avl Bal Rs 10,71,905.10.-SBI
+
+#24 | Last Avl Rs 10,66,442.63 | Peak Rs 10,66,442.63
+   Firebase: https://pankaj-vijay-default-rtdb.firebaseio.com
+   Device: 83b60f6d131f8549 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 09:31:38 | AX-CBSSBI-S
+   Your A/C XXXXX772821 has credit for CT0AMYRLE0017510000080573 of Rs 1,53,233.00 on 30/11/26. Avl Bal Rs 10,66,442.63.-SBI
+
+#25 | Last Avl Rs 10,51,474.91 | Peak Rs 10,51,474.91
+   Firebase: https://rina-king-default-rtdb.firebaseio.com
+   Device: aa392ece806ef5e1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 24/11/2026, 21:32:22 | VA-PNBSMS-S
+   Ac XX0273 Credited with Rs.12154.00,24-11-2026 21:31:45 thru NEFT from KKBKH26328977024/MONGA  HARDWARE  STOR. Aval Bal 1051474.91 . Helpline 18001800/18002021-PNB
+
+#26 | Last Avl Rs 10,28,382 | Peak Rs 11,26,589
+   Firebase: https://miss-you-b647e-default-rtdb.firebaseio.com
+   Device: e7e9683069b62bc3 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 03/07/2026, 05:30:00 | JM-UNIONB-S
+   Your SB A/c *2980 Debited for Rs.100000.00 on 03-07-2026 12:39:45 by Cash Avl Bal Rs.1028382.00, If not you, Call 1800222243. -Union Bank of India
+   Peak SMS: 02/07/2026, 05:30:00
+   Your SB A/c *2980 Debited for Rs.45000.00 on 02-07-2026 12:26:13 by Cash Avl Bal Rs.1126589.00, If not you, Call 1800222243. -Union Bank of India
+
+#27 | Last Avl Rs 10,25,362.03 | Peak Rs 11,15,362.03
+   Firebase: https://kartoai-default-rtdb.firebaseio.com
+   Device: d15dd875ba635b8a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 15:46:51 | JD-CBSSBI-S
+   Your AC XXXXX426433 Debited INR 90,000.00 on 30/11/26 -Towards cash payment by Cheque No.855580. Avl Bal INR 10,25,362.03-SBI
+   Peak SMS: 30/11/2026, 15:25:43
+   Your AC XXXXX426433 Debited INR 177.00 on 30/11/26 -MCC ISSUE. Avl Bal INR 11,15,362.03.-SBI
+
+#28 | Last Avl Rs 9,94,917.37 | Peak Rs 9,94,917.37
+   Firebase: https://vnsatechh20-default-rtdb.firebaseio.com
+   Device: c465fc94a5162675 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 25/11/2026, 13:15:30 | AD-ATMSBI-S
+   Dear SBI Customer, Rs.9500 withdrawn at SBI ATM S5NM004909621 from A/cX7373 on 25Nov26 Transaction Number 8818. Available Balance Rs.994917.37. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#29 | Last Avl Rs 9,93,340.99 | Peak Rs 9,93,340.99
+   Firebase: https://arvind-8490c-default-rtdb.firebaseio.com
+   Device: 9b2eee4353d1c76c | Phone: 918800247523 | UPI PIN: NO
+   Last SMS (IST): 28/06/2026, 05:30:00 | VM-CANBNK-S
+   An amount of INR 6,344.00 has been CREDITED to your account XXXXX18938 on 28/06/2026 towards interest. Total Avail.bal INR 9,93,340.99. - Canara Bank
+
+#30 | Last Avl Rs 9,71,940.59 | Peak Rs 22,90,084.29
+   Firebase: https://satish-3d98a-default-rtdb.firebaseio.com
+   Device: ee9780356eed0da7 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 25/11/2026, 16:05:28 | AX-CBREWA-S
+   Your Account XXXXX02043 had a CASH WITHDRAWAL transaction of Rs 50000.00 CR on 25/11/2026 at 16:05:04.Available balance is Rs. 971940.59 CR CBREWA 06203
+   Peak SMS: 23/11/2026, 17:30:29
+   Your AC XXXXX516149 Debited INR 17,641.00 on 23/11/26 -PROCESSING FEE. Avl Bal INR 22,90,084.29.-SBI
+
+#31 | Last Avl Rs 9,60,000 | Peak Rs 9,60,000
+   Firebase: https://abhisheknew-98c2b-default-rtdb.firebaseio.com
+   Device: 4d30a03167000687 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 15/05/2026, 05:30:00 | VD-HDFCBK-S
+   UPDATE: INR 1,90,000.00 debited from HDFC Bank XX5712 on 15-MAY-26. Info: FT - Dr - XXXXXXXXXX4050 - JASKARAN SINGH. Avl bal:INR 9,60,000.00
+
+#32 | Last Avl Rs 9,37,054.36 | Peak Rs 9,37,054.36
+   Firebase: https://admin3-67fb8-default-rtdb.firebaseio.com
+   Device: 7af76998fd50c4a7 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:35:54 | JD-HDFCBK-S
+   Update! INR 8,70,000.00 deposited in HDFC Bank A/c XX8152 on 02-DEC-26 for XXXXXXXXXX0201:SHUBHAM TRADERS Cr - XXXXXXXXXX0201 - MADHAV AGROTECH.Avl bal INR 9,37,054.36. Cheque deposits in A/C are subject to clearing
+
+#33 | Last Avl Rs 9,29,867.06 | Peak Rs 9,29,867.06
+   Firebase: https://uuhh-11053-default-rtdb.firebaseio.com
+   Device: 5db35d7941f8e6ad | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 15:03:39 | VA-CBSSBI-S
+   Dear Customer, Your A/C XXXXX167066 has a credit by Transfer of Rs 5,94,080.00 on 01/12/26 by Bank. Avl Bal Rs 9,29,867.06.-SBI
+
+#34 | Last Avl Rs 9,12,211.33 | Peak Rs 9,77,143.33
+   Firebase: https://fucker-480a3-default-rtdb.firebaseio.com
+   Device: 1c77dd333372121b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 16/11/2026, 13:04:19 | JD-CBSSBI-S
+   Your AC XXXXX003759 Debited INR 3,80,000.00 on 16/11/26 -Towards cash payment by Cheque No.938427. Avl Bal INR 9,12,211.33-SBI
+   Peak SMS: 19/09/2026, 11:44:22
+   Your AC XXXXX003759 Debited INR 2,50,000.00 on 19/09/26 -Towards cash payment by Cheque No.938424. Avl Bal INR 9,77,143.33-SBI
+
+#35 | Last Avl Rs 9,02,510.68 | Peak Rs 13,00,106.38
+   Firebase: https://piya-a2e21-default-rtdb.firebaseio.com
+   Device: e7b35ef94fcce27c | Phone: — | UPI PIN: NO
+   Last SMS (IST): 21/11/2026, 12:23:35 | VM-PNBSMS-S
+   Ac XX5346 Debited with Rs.50000.00, 21-11-2026 12:23:20. Aval Bal Rs.902510.68 CR. Helpline 18001800/18002021-PNB
+   Peak SMS: 22/09/2026, 09:06:33
+   A/c X5346 debited INR 2000.00 Dt 22-09-26 09:06:21 to NANDINI PARASHA thru UPI:663132476699.Bal INR 1300106.38 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#36 | Last Avl Rs 9,01,167.66 | Peak Rs 9,66,543.49
+   Firebase: https://bunty-55017-default-rtdb.firebaseio.com
+   Device: 7237e61309c066b7 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 22:40:09 | VM-IDBIBK-S
+   IDBI Bk A/c. NNNNN16472 credited Rs 10000.00 twds UPI/633518271858/BHAUSO VITTHAL PAWAR. A/c Bal Rs 901167.66 on 01 DEC 22:40 hrs(sub to chq realisation)
+   Peak SMS: 08/09/2026, 14:45:21
+   IDBI Bk A/c. NNNNN16472 credited Rs 50.00 twds UPI/578138347072/SHARDA GOKULDAS PAWAR. A/c Bal Rs 966543.49 on 08 SEP 14:45 hrs(sub to chq realisation)
+
+#37 | Last Avl Rs 9,00,497.51 | Peak Rs 9,05,363.51
+   Firebase: https://jajbxbba-default-rtdb.firebaseio.com
+   Device: 28ee7f2bc160255a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 14/10/2026, 06:58:02 | JM-CANBNK-S
+   An amount of INR 4,866.00 has been DEBITED to your account XXX734 on 14/10/2026 towards Loan Drawdown. Total Avail.bal INR 9,00,497.51. - Canara Bank
+   Peak SMS: 29/09/2026, 21:57:13
+   Dear Customer, Acct XXX734 credited with INR 50,000.00 on 29/09/26 from RAJESH KUMAR; UPI:653030136862; Bal INR 9,05,363.51-CanaraBank
+
+#38 | Last Avl Rs 8,90,331.77 | Peak Rs 8,90,331.77
+   Firebase: https://shut-250f6-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 015981fe31809f4b | Phone: 918459220573 | UPI PIN: 8726|07/02/1996|00|00|000|Santosh pandurang karande
+   Last SMS (IST): 01/12/2026, 18:27:57 | VD-BOIIND-T
+   BOI -  Rs 15000.00 has been Debited to Your Account XX0169 from Mobile Banking ON 01-12-2026.Available Balance 890331.77.
+
+#39 | Last Avl Rs 8,74,041.96 | Peak Rs 8,74,041.96
+   Firebase: https://sanjayyy1-default-rtdb.firebaseio.com
+   Device: 0451907e3d19a249 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 21/11/2026, 13:14:02 | AX-CBSSBI-S
+   Your A/C XXXXX309231 Credited INR 8,00,000.00 on 21/11/26 -Deposited by Cash by SELF. Avl Bal INR 8,74,041.96-SBI
+
+#40 | Last Avl Rs 8,35,580.12 | Peak Rs 8,35,580.12
+   Firebase: https://tawar2ka2-default-rtdb.firebaseio.com
+   Device: 64277b93b10582c3 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 06:00:11 | VM-CANBNK-S
+   An amount of INR 8,687.00 has been DEBITED to your account XXX524 on 01/12/2026 towards interest. Total Avail.bal INR 8,35,580.12. - Canara Bank
+
+#41 | Last Avl Rs 8,24,777 | Peak Rs 8,24,777
+   Firebase: https://rexxx-89abb-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 054dc3e02a733ae7 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 08/09/2025, 05:30:00 | VD-KOTAKB-S
+   INR 750000.00 is credited to your A/c XXXX7965 on 08-09-2025 on account of CASH DEPOSIT BY SHUBHAM AT KANNAUJ.Combined Available Balance is INR 824777.00. Chq deposit subject to clearance. Kotak Bank
+
+#42 | Last Avl Rs 7,98,123.14 | Peak Rs 17,96,179.6
+   Firebase: https://kishor-5877c-default-rtdb.firebaseio.com
+   Device: 9715e60b6110a21a | Phone: +917631487292 | UPI PIN: NO
+   Last SMS (IST): 12/11/2026, 05:30:00 | VA-BGBSMS-T
+   BGB: Ac XXXXXXXX001198 Credited with Rs.3000.00,12-11-2026 11:58:49. Aval Bal Rs.798123.14 CR. Helpline 18001807777
+   Peak SMS: 11/03/2024, 05:30:00
+   DBGB: Ac XXXXXXXX001198 Credited with Rs.316800.00,11-03-2024 18:09:21 . Aval Bal Rs 1796179.60 CR
+
+#43 | Last Avl Rs 7,77,230.35 | Peak Rs 7,77,230.35
+   Firebase: https://kajal-6a916-default-rtdb.firebaseio.com
+   Device: b6239d8de677c42e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 06:12:11 | AD-CANBNK-S
+   An amount of INR 15,782.00 has been DEBITED to your account XXX181 on 01/12/2026 towards interest. Total Avail.bal INR 7,77,230.35. - Canara Bank
+
+#44 | Last Avl Rs 7,72,596.7 | Peak Rs 7,72,596.7
+   Firebase: https://abhishek-panel-ff83e-default-rtdb.firebaseio.com
+   Device: df4592eea76381a7 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/04/2026, 05:30:00 | AX-MDCBKL-S
+   Your Account XXXXX62071 had a BULK POSTING transaction of Rs. 25.00 CR on 01/04/2026 at 17:00:11.Available balance is Rs. 772596.70 CRMDCC Bank 00070
+
+#45 | Last Avl Rs 7,67,030 | Peak Rs 25,54,127
+   Firebase: https://gajrajxyadmin-default-rtdb.firebaseio.com
+   Device: 18056b186332a33c | Phone: +919623415868 | UPI PIN: NO
+   Last SMS (IST): २५-०१-२०२६ | ०७:५२ PM | AD-IDFCFB-T
+   Your A/c XX1148 debited by Rs. 97,614.00 on 25/01/26; RAMCHANDRA RAJARAM K credited. RRN 602566977889. Available balance Rs. 7,67,030.00. Team IDFC FIRST Bank
+   Peak SMS: २०-०२-२०२६ | ०६:५६ PM
+   Your A/c XX1148 debited by Rs. 1,000.00 on 20/02/26; Mr Sunil Prabhakar A credited. RRN 605101270076. Available balance Rs. 25,54,127.00. Team IDFC FIRST Bank
+
+#46 | Last Avl Rs 7,64,590.06 | Peak Rs 7,85,296.95
+   Firebase: https://nehal-99bde-default-rtdb.firebaseio.com
+   Device: 3fc5e25dde43e0c3 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/11/2026, 10:28:30 | VA-HPGSMS-S
+   Ac XXXXXXXX057254 Credited with Rs.56542.00,02-11-2026 10:25:18. Aval Bal Rs.764590.06 CR. Helpline 18001807777-HPGB
+   Peak SMS: 01/08/2026, 15:04:28
+   Ac XXXXXXXX057254 Debited with Rs.50000.00,01-08-2026 15:04:03. Aval Bal Rs.785296.95 CR. Helpline 18001807777-HPGB
+
+#47 | Last Avl Rs 7,62,831.82 | Peak Rs 9,60,735.02
+   Firebase: https://new-panel2-default-rtdb.firebaseio.com
+   Device: d4e6f2fe62de6405 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 17:31:23 | VM-BOIIND-T
+   BOI -  Rs 46.18 Credited(TRF)Loan Coll. From943510510000911 in your Ac XX0004 on 30-11-2026. .Avl Bal-762831.82.
+   Peak SMS: 08/01/2025, 05:30:00
+   BOI -  Rs 6843.02 Debited(TRF) CUSTOM MANUAL TRAN250108532034 in your Ac XX0004 on 08-01-2025. .Avl Bal-960735.02.
+
+#48 | Last Avl Rs 7,43,782.86 | Peak Rs 7,43,782.86
+   Firebase: https://mh9ne-9196d-default-rtdb.firebaseio.com
+   Device: e9664f993ad0b931 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 31/01/2026, 05:30:00 | VA-CBSSBI-S
+   Your AC XXXXX091981 Debited INR 4,08,000.00 on 31/01/26 -Towards cash payment by Cheque No.657619. Avl Bal INR 7,43,782.86-SBI
+
+#49 | Last Avl Rs 7,27,723.44 | Peak Rs 7,27,723.44
+   Firebase: https://laxmi4755-d4c8d-default-rtdb.firebaseio.com
+   Device: 9e6901fb6f5633c5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 05:30:00 | AD-BOINJG-T
+   BOI-MPGB-Rs 600000.00 has been Credited(CASH) in your account XX9274 on 30-11-2026. Avail Bal 727723.44
+
+#50 | Last Avl Rs 7,19,227.2 | Peak Rs 7,86,615.8
+   Firebase: https://crash-e216e-default-rtdb.firebaseio.com
+   Device: 3ba73615dbf5842f | Phone: 918271766233 | UPI PIN: NO
+   Last SMS (IST): 13/11/2026, 15:44:15 | JX-CBSSBI-S
+   Dear Customer, Your A/C XXXXX559047 has a credit by Transfer of Rs 1,43,158.00 on 13/11/26 by Bank. Avl Bal Rs 7,19,227.20.-SBI
+   Peak SMS: 02/08/2025, 05:30:00
+   Dear Customer, Your A/C XXXXX559047 has a credit by Transfer of Rs 2,37,116.00 on 02/08/25 by Bank. Avl Bal Rs 7,86,615.80.-SBI
+
+#51 | Last Avl Rs 6,74,196 | Peak Rs 60,31,472.3
+   Firebase: https://monu-da2e4-default-rtdb.firebaseio.com
+   Device: 9b2791dbfb151109 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 22/10/2026, 10:01:54 | BT-ICICIT-S
+   ICICI Bank Account XX005 credited:Rs. 2,50,000.00 on 22-Oct-26. Info NEFT-RMGBN26295890016-R10260. Available Balance is Rs. 6,74,196.00.
+   Peak SMS: 28/05/2025, 05:30:00
+   Received Chq# 000054 of INR 48,000.00 for payment on 28-MAY-25. Paid from your HDFC Bank A/c XX1058. Avl Bal INR 60,31,472.30. Not you? Call 18002586161
+
+#52 | Last Avl Rs 6,49,947.62 | Peak Rs 6,53,635
+   Firebase: https://santosh-eb52f-default-rtdb.firebaseio.com
+   Device: 53af0693773427fc | Phone: — | UPI PIN: NO
+   Last SMS (IST): 28/10/2026, 12:57:12 | JM-HDFCBK-S
+   Update! INR 563.93 deposited in HDFC Bank A/c XX5687 on 28-OCT-26 for ACH C- PRADHAN MANTRI FASAL-D0926001E196.Avl bal INR -6,49,947.62. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 01/10/2026, 05:30:00
+   UPDATE: INR 41,349.00 debited from HDFC Bank XX5687 on 30-SEP-26. Info: Interest debited till 30-SEP-2026. Avl bal:INR -6,53,635.00
+
+#53 | Last Avl Rs 6,47,806 | Peak Rs 56,81,567.3
+   Firebase: https://jdudjssisidke-default-rtdb.firebaseio.com
+   Device: 30f358dd081300d4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 06/11/2026, 05:30:00 | VD-HDFCBK-S
+   UPDATE: INR 1,70,000.00 debited from HDFC Bank XX2223 on 06-NOV-26. Info: self - CHQ PAID - KHAKAT. Avl bal:INR 6,47,806.00
+   Peak SMS: 01/10/2026, 05:30:00
+   Update! INR 35,598.00 deposited in HDFC Bank A/c XX6199 on 30-SEP-26 for Interest paid till 30-SEP-2026.Avl bal INR 56,81,567.30. Cheque deposits in A/C are subject to clearing
+
+#54 | Last Avl Rs 6,47,733.5 | Peak Rs 6,51,632.5
+   Firebase: https://revenge-bf73c-default-rtdb.firebaseio.com
+   Device: ff401d5b2c5e934a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 08:59:00 | JD-CBSSBI-S
+   Your A/C XXXXX738918 has credit for SBIP_H0112260175568-UPI of Rs 1.00 on 02/12/26. Avl Bal Rs 6,47,733.50.-SBI
+   Peak SMS: 01/12/2026, 15:05:32
+   Your A/C XXXXX738918 Credited INR 31,000.00 on 01/12/26 -Deposited by Cash by SELF. Avl Bal INR 6,51,632.50-SBI
+
+#55 | Last Avl Rs 6,34,348.6 | Peak Rs 6,34,348.6
+   Firebase: https://kalu-11558-default-rtdb.firebaseio.com
+   Device: 2cce9a049c548560 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 12/06/2026, 05:30:00 | VM-CENTBK-T
+   A/c XX7092 debited by Rs. 80.00 via UPI with Ref No. 261431719240 Total Bal  Rs. 634348.60 Clr Bal  Rs. 5651.40. -CBoI
+
+#56 | Last Avl Rs 6,26,480.09 | Peak Rs 6,59,520.08
+   Firebase: https://anvithaya-default-rtdb.firebaseio.com
+   Device: 1d5c92e800637766 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 14:44:52 | JK-SHGSMS-S
+   Ac XXXXXXXX011682 Debited with Rs.30000.00,30-11-2026 14:39:36. Aval Bal Rs.626480.09 CR. Helpline 18001807777
+   Peak SMS: 07/11/2026, 11:51:10
+   Ac XXXXXXXX011682 Credited with Rs.3200.00,07-11-2026 11:11:41. Aval Bal Rs.659520.08 CR. Helpline 18001807777
+
+#57 | Last Avl Rs 6,23,749.49 | Peak Rs 34,11,648.22
+   Firebase: https://nita-a27ce-default-rtdb.firebaseio.com
+   Device: 818e40853bfc398d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 07/07/2026, 12:25:04 | AX-KCBANK-S
+   A/C XX8198 IS DEBITED BY RS.43000.00 ON 07-07-2026 BY CASH. BAL RS.623749.49.BAL WITH FFD RS.623749.49 - KCCBL
+   Peak SMS: 05/07/2026, 10:42:08
+   ICICI Bank Account XX313 credited:Rs. 26,958.29 on 05-Jul-26. Info INF*INFT*000089119908*Self. Available Balance is Rs. 34,11,648.22.
+
+#58 | Last Avl Rs 6,19,464.3 | Peak Rs 15,29,994.4
+   Firebase: https://rahul-c6fe7-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: bc0fca386056ba26 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 28/11/2026, 21:29:40 | JX-BOBSMS-S
+   Rs.32.00 Dr. from A/C XXXXXX0392 and Cr. to DMRCQR@ybl. Ref:647394431848. AvlBal:Rs619464.30(2026:11:28 09:29:35). Not you? Call 18005700/5000-BOB
+   Peak SMS: 25/08/2026, 05:30:00
+   Your UCO Bank a/c XX8318 is debited with Rs.206.50 for AMC of ATM card. Avl Bal. Rs.1529994.40. Refer to our website for details.
+
+#59 | Last Avl Rs 6,09,189 | Peak Rs 21,45,189
+   Firebase: https://lakrabaka-15a8c-default-rtdb.firebaseio.com
+   Device: aa8bd204f4cebdc9 | Phone: — | UPI PIN: 123456
+   Last SMS (IST): 24/08/2026, 11:44:46 | CP-HDFCBK-S
+   Update! INR 5,84,000.00 deposited in HDFC Bank A/c XX9790 on 24-AUG-26 for RTGS Cr-UTIB0000627-J J INSTITUTE OF MEDICAL SCIENCE PRIVATE-DAKSHAY MEHRA-UTIBR62026082403019448.Avl bal INR 6,09,189.00. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 08/08/2026, 16:02:29
+   Update! INR 21,15,000.00 deposited in HDFC Bank A/c XX9790 on 08-AUG-26 for RTGS Cr-UTIB0000627-J J INSTITUTE OF MEDICAL SCIENCE PRIVATE-DAKSHAY MEHRA-UTIBR62026080895624469.Avl bal INR 21,45,189.00. Cheque deposits in A/C are subject to clearing
+
+#60 | Last Avl Rs 6,06,476.1 | Peak Rs 6,06,476.1
+   Firebase: https://new-panel-4-default-rtdb.firebaseio.com
+   Device: 94413a79766ff3c4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:21:38 | VM-BGBSMS-T
+   BGB: Ac XXXXXXXX199597 Credited with Rs.40000.00,02-12-2026 11:21:22. Aval Bal Rs.606476.10 CR. Helpline 18001807777
+
+#61 | Last Avl Rs 5,98,494.16 | Peak Rs 5,98,494.16
+   Firebase: https://ankit-c38e5-default-rtdb.firebaseio.com
+   Device: dea559e7a81878ae | Phone: — | UPI PIN: NO
+   Last SMS (IST): 29/11/2026, 13:10:54 | AX-CANBNK-S
+   Dear Customer, Acct XXXX0144 credited with INR 5,000.00 on 29/11/26 from PRASHANT SRI; UPI:633313794133; Bal INR 5,98,494.16-CanaraBank
+
+#62 | Last Avl Rs 5,97,961 | Peak Rs 6,33,435.38
+   Firebase: https://suraj-tu-default-rtdb.firebaseio.com
+   Device: 59c4ffe603b700cb | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 12:19:22 | BG-CBSSBI-S
+   Your A/C XXXXX738384 Credited INR 1,500.00 on 02/12/26 -Deposit by transfer from Mr. SANJEEVMURMU. Avl Bal INR 5,97,961.00-SBI
+   Peak SMS: 02/12/2026, 12:14:23
+   Your A/C XXXXX579825 Debited INR 20,000.00 on 02/12/26 -Transferred to Mr. SANJEEVMURMU. Avl Balance INR 6,33,435.38-SBI
+
+#63 | Last Avl Rs 5,95,253.91 | Peak Rs 5,95,253.91
+   Firebase: https://rajucny-default-rtdb.firebaseio.com
+   Device: a1be40143926910a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 07:06:29 | BP-ICICIT-S
+   ICICI Bank Acc XX983 debited Rs. 32,839.00 on 02-Dec-26 Info043005004983:.Avl Bal Rs. 5,95,253.91.To dispute call 18002662 or SMS BLOCK 983 to 9215676766
+
+#64 | Last Avl Rs 5,90,411.64 | Peak Rs 6,00,411.64
+   Firebase: https://dujfysf-default-rtdb.firebaseio.com
+   Device: b8b38d0ce692e37d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 14:36:37 | AX-INDBNK-T
+   A/c *9329 debited by Rs.5000.00 towards mandate for ETERNAL LIMI on 30/11/2026.RRN:111332572318.Avl bal is Rs.590411.64 -INDIAN BANK
+   Peak SMS: 30/11/2026, 12:10:19
+   Your A/c *9329 is credited with Rs.1000.00 on 30-11-26 by HEMLATA DUBEY. RRN 866560817328. Available balance is Rs. 600411.64 - Indian Bank
+
+#65 | Last Avl Rs 5,88,477.13 | Peak Rs 5,88,477.13
+   Firebase: https://raja-cha-142-default-rtdb.firebaseio.com
+   Device: 7a2fc3934560d7f4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 07:33:46 | AX-CBSSBI-S
+   Dear Customer, Your A/C XXXXX512738 has a debit by transfer of Rs 14,828.00 on 02/12/26. Avl Bal Rs 5,88,477.13.-SBI
+
+#66 | Last Avl Rs 5,84,288.59 | Peak Rs 5,84,288.59
+   Firebase: https://vabanavmavakhgf-default-rtdb.firebaseio.com
+   Device: ea15c70b31b5ffc1 | Phone: +917623845722 | UPI PIN: NO
+   Last SMS (IST): 09/07/2026, 13:18:28 | CP-UJJIVN-S
+   A/C XX390 debited Rs 58.41 on 09-07-26-RTGS Charges UJVNR26190499351.Avl Bal Rs 584288.59.If not you pls call 18002082121-Ujjivan SFB
+
+#67 | Last Avl Rs 5,73,915.46 | Peak Rs 5,73,915.46
+   Firebase: https://pppppp-6693f-default-rtdb.firebaseio.com
+   Device: 2dd67552ae98ebb6 | Phone: 917505104828 | UPI PIN: NO
+   Last SMS (IST): 13/11/2026, 12:53:34 | JD-CBSSBI-S
+   Dear Customer, Your A/C XXXXX837650 has a Cash withdrawal of Rs 50,000.00 on 13/11/26 . Avl Bal Rs 5,73,915.46.-SBI
+
+#68 | Last Avl Rs 5,61,659.11 | Peak Rs 5,61,659.11
+   Firebase: https://santosh-94519-default-rtdb.firebaseio.com
+   Device: 5eecfdbd21405e5a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:34:38 | AX-BOINJG-S
+   BOI-MPGB-Rs 561600.00 has been Credited in your account XX3377 on 01-12-2026 By NEFT/Vallabh Bhawan Treasury UTR/RBISH01059911334 Avl Bal 561659.11
+
+#69 | Last Avl Rs 5,58,904.92 | Peak Rs 5,59,372.92
+   Firebase: https://losskabiwimera-default-rtdb.firebaseio.com
+   Device: cf270c921586e128 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 09/11/2026, 21:04:06 | JK-BOBSMS-S
+   Rs.70.00 Dr. from A/C XXXXXX4102 and Cr. to paytm.s1gvpgf@pty. Ref:631329041931. AvlBal:Rs558904.92(2026:11:09 09:04:00). Not you? Call 18005700/5000-BOB
+   Peak SMS: 09/11/2026, 16:45:01
+   Rs.900.00 Dr. from A/C XXXXXX4102 and Cr. to q186092542@ybl. Ref:667988196443. AvlBal:Rs559372.92(2026:11:09 04:44:55). Not you? Call 18005700/5000-BOB
+
+#70 | Last Avl Rs 5,56,906.22 | Peak Rs 5,56,906.22
+   Firebase: https://kajal-6a916-default-rtdb.firebaseio.com
+   Device: ac7642289a8e096f | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:01:49 | BG-PNBSMS-S
+   A/c XX1006 debited with Rs.5000.00,01-12-2026 16:00:58 thru card XX5498  . Out of 5 free txn on PNB ATM, you utilized 1 txn. Chrgs applicable as per policy. Bal Rs.556906.22 CR. If not done, fwd SMS to 9264092640 to block card/call 18001800/18002021-PNB
+
+#71 | Last Avl Rs 5,54,287.95 | Peak Rs 8,02,102.92
+   Firebase: https://sachin-1362a-default-rtdb.firebaseio.com
+   Device: 5a26858113ddab22 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 18:24:50 | VM-BOIIND-S
+   BOI -  Rs.2000.00 Credited to your Ac XX5821 on 30-11-26 by UPI ref No.968840706055.Avl Bal 554287.95
+   Peak SMS: 18/12/2025, 05:30:00
+   BOI -  Rs 50000.00 Credited(TRF)BY CLG-SBI-384779 in your Ac XX5821 on 18-12-2025. .Avl BalRs 802102.92.
+
+#72 | Last Avl Rs 5,34,841.57 | Peak Rs 5,34,841.57
+   Firebase: https://raja-a435c-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 5b9151c19f6f8275 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 04/10/2026, 20:45:01 | VA-PNBSMS-S
+   Dear Customer,your A/c XX6588 debited with Rs.2.07 towards bank charges on 04-10-2026.Available balance: Rs.534841.57-PNB
+
+#73 | Last Avl Rs 5,12,599.54 | Peak Rs 5,12,599.54
+   Firebase: https://jgjffitsitssti-default-rtdb.firebaseio.com
+   Device: c735f47af101dcab | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:16:51 | VM-CENTBK-T
+   A/c 5xxxxx8739credited by Rs. 5000.00 at LOCHAN RAJ Dindori    Avl Bal: 512599.54CR. Call 24x7 at 18003030-CBoI
+
+#74 | Last Avl Rs 5,07,731.25 | Peak Rs 7,62,597.25
+   Firebase: https://vggtew-643d3-default-rtdb.firebaseio.com
+   Device: 7eea012d89999a80 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 19:12:40 | AD-BOINJG-S
+   BOI-MPGB-Rs 9337.00 has been Credited in your account XX2774 on 01-12-2026 By NEFT/District Treasury Mandla UTR/RBISH01062224802 Avl Bal 507731.25
+   Peak SMS: 26/11/2026, 17:28:40
+   BOI-MPGB-Rs 760000.00 has been Credited(TRF) in your account XX2774 on 26-11-2026. Avail Bal 762597.25
+
+#75 | Last Avl Rs 5,02,502.69 | Peak Rs 6,63,933.64
+   Firebase: https://hero-f9557-default-rtdb.firebaseio.com
+   Device: 88f5f5b58d5b4831 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 05/08/2026, 05:30:00 | VM-BDNSMS-S
+   ALERT: Your A/C XXXXXXXXXX5251 has been debited for Rs.72808 on 2026-08-05 11:01:41 through debit mandate towards Cholamandalaminvestm. Available balance is  Rs.502502.69. Bandhan Bank
+   Peak SMS: 01/08/2026, 05:30:00
+   INR 5500.00 credited to Axis Bank A/c no. XX381361 on 01-08-2026 11:09:48. Info- BNA-DEPOSIT/AXIS BANK LIMITED/AXPR/4399. Avl Bal INR 663933.64.
+
+#76 | Last Avl Rs 5,00,311.79 | Peak Rs 5,00,311.79
+   Firebase: https://newpanel-9366f-default-rtdb.firebaseio.com
+   Device: c149c1fdf40da666 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 11:18:18 | VM-CENTBK-T
+   A/c XX3790 debited by Rs. 430.00 via UPI with Ref No. 752537900108 Total Bal  Rs. 500311.79 Clr Bal  Rs. 500311.79. -CBoI
+
+#77 | Last Avl Rs 4,96,606.36 | Peak Rs 4,96,606.36
+   Firebase: https://sanja-c8b4d-default-rtdb.firebaseio.com
+   Device: bd7898c76bf5c581 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 14:47:45 | JX-CBSSBI-S
+   Your AC XXXXX349862 Debited INR 25,000.00 on 01/12/26 -Towards cash payment by Cheque No.574433. Avl Bal INR 4,96,606.36-SBI
+
+#78 | Last Avl Rs 4,96,210 | Peak Rs 4,96,210
+   Firebase: https://kunal-64ffe-default-rtdb.firebaseio.com
+   Device: 428719b8a071bc0e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 20/11/2026, 13:38:28 | AX-UCOBNK-S
+   Your UCO Bank A/c XX7624 has been Debited with Rs.1,00,000.00 by Transfer.Avl Bal in your A/c is Rs.-4,96,210.00.
+
+#79 | Last Avl Rs 4,96,205.64 | Peak Rs 13,00,099.4
+   Firebase: https://rahul-dd770-default-rtdb.firebaseio.com
+   Device: 893a0b4bc45de12f | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/10/2026, 16:15:10 | AD-ATMSBI-S
+   Dear SBI Customer, Rs.10000 withdrawn at SBI ATM T1NW001084019 from A/cX7510 on 01Oct26 Transaction Number 2579. Available Balance Rs.496205.64. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 02/04/2026, 19:40:20
+   Dear SBI Customer, Rs.500 withdrawn at SBI ATM T1NW001084019 from A/cX7510 on 02Apr26 Transaction Number 7757. Available Balance Rs.1300099.40. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#80 | Last Avl Rs 4,83,807 | Peak Rs 4,83,807
+   Firebase: https://jgvbubibj-default-rtdb.firebaseio.com
+   Device: 7924f4fed4082683 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 16/10/2026, 18:05:58 | VD-CBSSBI-S
+   Your A/C XXXXX696981 has credit for BY SALARY of Rs 91,807.00 on 16/10/26. Avl Bal Rs 4,83,807.00.-SBI
+
+#81 | Last Avl Rs 4,80,856.92 | Peak Rs 4,80,856.92
+   Firebase: https://laldirh-default-rtdb.firebaseio.com
+   Device: 45907561393f9d91 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 03/11/2026, 16:28:28 | AD-DCBANK-T
+   INR 4500.00 credited to your DCB Bank a/c 0514 from UPI ID vasavasurendra1308@oksbi. UPI ref. 630772509844. Available balance INR 480856.92.
+
+#82 | Last Avl Rs 4,65,517.9 | Peak Rs 4,65,517.9
+   Firebase: https://rahul-new-97-default-rtdb.firebaseio.com
+   Device: c52d66e121c92282 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 22/08/2026, 12:43:06 | AX-CANBNK-S
+   Dear Customer, Acct XXXXX14230 Dr. INR 524.42 on 22/08/26 to Jio Mobile B; UPI: 213812523762; Bal INR 4,65,517.90.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#83 | Last Avl Rs 4,55,024.11 | Peak Rs 16,02,178.64
+   Firebase: https://src-of-default-rtdb.firebaseio.com
+   Device: b321439bcd0f23cf | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 11:14:30 | BP-ICICIT-S
+   ICICI Bank Acc XX631 debited Rs. 6,154.95 on 01-Dec-26 InfoBIL*INFT*FL12.Avl Bal Rs. 4,55,024.11.To dispute call 18002662 or SMS BLOCK 631 to 9215676766
+   Peak SMS: 05/10/2026, 14:15:45
+   ICICI Bank Account XX631 credited:Rs. 16,00,000.00 on 05-Oct-26. Info RTGS-UBINR22026100501060953-. Available Balance is Rs. 16,02,178.64.
+
+#84 | Last Avl Rs 4,44,540.95 | Peak Rs 4,44,540.95
+   Firebase: https://rk-admin-supar-panel-default-rtdb.firebaseio.com
+   Device: b6c665165454e063 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 16/10/2026, 14:08:12 | JK-INDBNK-S
+   Rs. 13,127 credited to A/c XX7619 on 16/10/2026 at 14:08:04 UTR:RBISXX79640/NEFT/BR219- NAT/         Avl Bal- Rs. 4,44,540.95 CR -Indian Bank
+
+#85 | Last Avl Rs 4,36,309.51 | Peak Rs 4,38,309.51
+   Firebase: https://mamu-135-default-rtdb.firebaseio.com
+   Device: c638df65fc417b97 | Phone: 918839340384 | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 12:47:16 | JX-CENTBK-T
+   A/c XX8714 debited by Rs. 2000.00 via UPI with Ref No. 633412758734 Total Bal  Rs. 436309.51 Clr Bal  Rs. 436309.51. -CBoI
+   Peak SMS: 30/11/2026, 12:44:58
+   A/c XX8714 debited by Rs. 3000.00 via UPI with Ref No. 633412925163 Total Bal  Rs. 438309.51 Clr Bal  Rs. 438309.51. -CBoI
+
+#86 | Last Avl Rs 4,32,203.02 | Peak Rs 4,32,203.02
+   Firebase: https://new-project-wix-default-rtdb.firebaseio.com
+   Device: 408b5fc2e0c002ce | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 18:52:42 | VM-BOIIND-T
+   BOI -  Cheque No. 142794 for Rs 11770.00 Debited(Clearing) in your A/c XX0405 on 01-12-2026 TO CLG. Avl Bal Rs432203.02
+
+#87 | Last Avl Rs 4,28,193.05 | Peak Rs 7,69,972.69
+   Firebase: https://suni5566-default-rtdb.firebaseio.com
+   Device: 6a11cff27b50f0fe | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/07/2026, 13:21:56 | AD-CBSSBI-S
+   Dear Customer, Your A/C XXXXX252021 has a credit by Cheque of Rs 3,50,000.00 on 27/07/26. Avl Bal Rs 4,28,193.05.-SBI
+   Peak SMS: 30/01/2024, 05:30:00
+   Your AC XXXXX252021 Debited INR 6,00,000.00 on 30/01/24 -Towards cash payment by Cheque No.315275. Avl Bal INR 7,69,972.69-SBI
+
+#88 | Last Avl Rs 4,25,024.61 | Peak Rs 4,25,024.61
+   Firebase: https://nsnskj-3048d-default-rtdb.firebaseio.com
+   Device: d1ec8f7d8964ba81 | Phone: 9525488939 | UPI PIN: NO
+   Last SMS (IST): 29/09/2026, 05:30:00 | AD-CBSSBI-S
+   Your A/C XXXXX161455 Credited INR 49,997.00 on 29/09/26 -Deposit by transfer from NEARBY TECHNOLOGIES. Avl Bal INR 4,25,024.61-SBI
+
+#89 | Last Avl Rs 4,16,332.5 | Peak Rs 4,16,421
+   Firebase: https://planningwithoo-default-rtdb.firebaseio.com
+   Device: 1b51d0d0143e8267 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 03/11/2026, 12:53:39 | JX-CBSSBI-S
+   Your AC XXXXX601153 Debited INR 88.50 on 03/11/26 -MCC ISSUE. Avl Bal INR 4,16,332.50.-SBI
+   Peak SMS: 27/10/2026, 14:07:35
+   Your A/C XXXXX601153 Credited INR 1,800.00 on 27/10/26 -Deposited by Cash by SELF. Avl Bal INR 4,16,421.00-SBI
+
+#90 | Last Avl Rs 4,14,798.09 | Peak Rs 4,14,798.09
+   Firebase: https://tajkum-3389e-default-rtdb.firebaseio.com
+   Device: 34ea0e3856845a0e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 16/11/2026, 16:15:26 | AD-UCOBNK-S
+   Your UCO Bank A/c XX5941 has been Debited with Rs.2,30,000.00 by Cash.Avl Bal in your A/c is Rs.4,14,798.09.
+
+#91 | Last Avl Rs 4,11,491 | Peak Rs 4,11,491
+   Firebase: https://admin-75f38-default-rtdb.firebaseio.com
+   Device: 488d60cddcf7c7c3 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 17/11/2026, 11:35:16 | JD-CBSSBI-S
+   Your A/C XXXXX542285 Credited INR 747.00 on 17/11/26 -Deposit by transfer from H PURAM TULASI PLG. Avl Bal INR 4,11,491.00-SBI
+
+#92 | Last Avl Rs 4,08,536.73 | Peak Rs 4,08,536.73
+   Firebase: https://hhhhhhji-5e7cb-default-rtdb.firebaseio.com
+   Device: 491fb03aa22bd5ee | Phone: — | UPI PIN: NO
+   Last SMS (IST): 28/01/2026, 05:30:00 | VM-UNIONB-S
+   Your SB A/c *4473 Credited for Rs.408200.00 on 28-01-2026 11:11:43 by Cash Avl Bal Rs.408536.73.Cover with hand while entering ATM PIN-Union Bank of India
+
+#93 | Last Avl Rs 4,04,119.91 | Peak Rs 4,05,127.9
+   Firebase: https://admin-b51cf-default-rtdb.firebaseio.com
+   Device: 506d1adc531a8fd3 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:01:57 | JX-BOBSMS-S
+   Rs.4007.99 Dr. from A/C XXXXXX2656 and Cr. to bobfinancialsolu.bdpg15@kotakpay. Ref:776601367670. AvlBal:Rs404119.91(2026:12:02 10:58:42). Not you? Call 18005700/5000-BOB
+   Peak SMS: 02/12/2026, 10:06:42
+   Rs.150.00 Dr. from A/C XXXXXX2656 and Cr. to 8875181053@ybl. Ref:612627370960. AvlBal:Rs405127.90(2026:12:02 10:05:59). Not you? Call 18005700/5000-BOB
+
+#94 | Last Avl Rs 4,02,698.73 | Peak Rs 4,02,698.73
+   Firebase: https://riyariy7-9445c-default-rtdb.firebaseio.com
+   Device: 0c91591765c80dc0 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 17:34:51 | JD-HDFCBK-S
+   Update! INR 25,000.00 deposited in HDFC Bank A/c XX5622 on 01-DEC-26 for NEFT Cr-PUNB0457000-PRITHVI INDUSTRIES-HIMARSINGH AMALIYAR-PUNBW26335612591.Avl bal INR 4,02,698.73. Cheque deposits in A/C are subject to clearing
+
+#95 | Last Avl Rs 3,99,848 | Peak Rs 3,99,848
+   Firebase: https://fir-c62bd-default-rtdb.firebaseio.com
+   Device: 8171af7431925b4e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 17/09/2026, 05:30:00 | VM-CBSSBI-S
+   Your A/C XXXXX921672 Credited INR 2,00,000.00 on 17/09/26 -Deposit by transfer from Mr. SUKKANSAMMAL. Avl Bal INR 3,99,848.00-SBI
+
+#96 | Last Avl Rs 3,99,673.35 | Peak Rs 7,13,323.13
+   Firebase: https://manish-7fb32-default-rtdb.firebaseio.com
+   Device: d265ced82742e885 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 24/11/2026, 19:53:41 | BP-ICICIT-S
+   ICICI Bank Acc XX732 debited Rs. 899.00 on 24-Nov-26 InfoBIL*ONL*00126.Avl Bal Rs. 3,99,673.35.To dispute call 18002662 or SMS BLOCK 732 to 9215676766
+   Peak SMS: 04/08/2025, 05:30:00
+   ICICI Bank Acc XX732 debited Rs. 859.00 on 04-Aug-25 InfoBIL*NUCL*0010.Avl Bal Rs. 7,13,323.13.To dispute call 18002662 or SMS BLOCK 732 to 9215676766
+
+#97 | Last Avl Rs 3,97,410.6 | Peak Rs 5,87,431.27
+   Firebase: https://krishna-43375-default-rtdb.firebaseio.com
+   Device: 37992d07f5a6f8ea | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:55:48 | AD-JKBANK-S
+   A/C XX01542 debited by INR 60000 at 11:52 by mTFR/9419031851/MUSHTAQ AH.Bal INR 397410.6 Cr.To dispute,call 18008902122 or SMS BLOCK 01542 to 8657973208.JK BANK
+   Peak SMS: 15/11/2026, 20:11:03
+   A/C XX01542 Credited by INR 50000 at 20:11 by mTFR/7006521091/ADNAN YOUS.A/C Bal is INR 408977.88 Cr, Available Bal is INR 587431.27 Cr JK BANK.
+
+#98 | Last Avl Rs 3,92,691.91 | Peak Rs 5,79,222.24
+   Firebase: https://vijjjj-9557a-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: f0d4030cba08e8c5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 07/10/2026, 12:44:01 | JM-CANBNK-S
+   An amount of INR 5.00 has been DEBITED to your account XXX020 on 07/10/2026 towards issuance of cash withdrawal slip service charges. Total Avail. bal INR 3,92,691.91. - Canara Bank
+   Peak SMS: 02/06/2026, 15:10:54
+   Your AC XXXXX888944 Debited INR 2,00,000.00 on 02/06/26 -Towards cash payment by Cheque No.564869. Avl Bal INR 5,79,222.24-SBI
+
+#99 | Last Avl Rs 3,89,076.04 | Peak Rs 4,41,197.5
+   Firebase: https://bona-bhios-default-rtdb.firebaseio.com
+   Device: b4d497409163c909 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 05/09/2026, 05:30:00 | VM-ICICIT-S
+   Your ICICI Bank Account XX779 credited:Rs. 24,500.00 on 05-Sep-26. Info CAM*48021SRY*CA. Available Balance is Rs. 3,89,076.04.
+   Peak SMS: 20/03/2026, 05:30:00
+   ICICI Bank Acc XX779 debited Rs. 10,000.00 on 20-Mar-26 NFS*CASH WDL*. Avb Bal Rs. 4,41,197.50. To dispute Call 18002662 or SMS BLOCK 779 to 9215676766 .
+
+#100 | Last Avl Rs 3,86,306.55 | Peak Rs 4,37,306.55
+   Firebase: https://dipak-345ad-default-rtdb.firebaseio.com
+   Device: 8b985bcf1915e748 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 13:55:01 | JD-CANBNK-S
+   Dear Customer, Acct XXXX4903 Dr. INR 5,000.00 on 01/12/26 to Ram; UPI: 869262963356; Bal INR 3,86,306.55.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+   Peak SMS: 07/11/2026, 08:45:44
+   Dear Customer, Acct XXXX4903 credited with INR 50,000.00 on 07/11/26 from AJAY KUMAR P; UPI:631142798242; Bal INR 4,37,306.55-CanaraBank
+
+#101 | Last Avl Rs 3,84,169.38 | Peak Rs 3,84,169.38
+   Firebase: https://vishnu-2ac18-default-rtdb.firebaseio.com
+   Device: bfcbebecdb02c8c8 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:34:21 | JM-UCOBNK-S
+   Your UCO Bank A/c XX2372 has been Credited with Rs.16,000.00 by Transfer.Avl Bal in your A/c is Rs.3,84,169.38.
+
+#102 | Last Avl Rs 3,79,749.08 | Peak Rs 3,79,749.08
+   Firebase: https://cuteboy-581c1-default-rtdb.firebaseio.com
+   Device: ded00c21b3549bf5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 18:47:17 | VM-BOIIND-T
+   BOI -  Rs 110.00 Credited(TRF)Loan Coll. From541610110008201 in your Ac XX0484 on 01-12-2026. .Avl Bal-379749.08.
+
+#103 | Last Avl Rs 3,77,539.14 | Peak Rs 3,77,539.14
+   Firebase: https://biru-d2504-default-rtdb.firebaseio.com
+   Device: e3e1f71199faf66b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 17/11/2026, 12:26:15 | VA-CBSSBI-S
+   Dear Customer, Your A/C XXXXX760689 has a Cash withdrawal of Rs 6,000.00 on 17/11/26 . Avl Bal Rs 3,77,539.14.-SBI
+
+#104 | Last Avl Rs 3,75,680.98 | Peak Rs 4,00,160.98
+   Firebase: https://apkpure-4656b-default-rtdb.firebaseio.com
+   Device: 7663bb8d9883f040 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 17:24:25 | AD-JKBANK-S
+   A/C XX07480 debited by INR 2700 at 17:21 by mCTL/AB AZIZ BHAT.Bal INR 375680.98 Cr.To dispute,call 18008902122 or SMS BLOCK 07480 to 8657973208.JK BANK
+   Peak SMS: 01/12/2026, 15:12:44
+   A/C XX07480 debited by INR 13400 at 15:09 by mTFR/7051283889/PARVEEZ AH.Bal INR 400160.98 Cr.To dispute,call 18008902122 or SMS BLOCK 07480 to 8657973208.JK BANK
+
+#105 | Last Avl Rs 3,73,719.33 | Peak Rs 3,73,719.33
+   Firebase: https://dhiraj7758-a3555-default-rtdb.firebaseio.com
+   Device: c7fbde72f8d3085c | Phone: — | UPI PIN: NO
+   Last SMS (IST): 23/09/2026, 10:13:34 | AX-ATMSBI-S
+   Dear SBI Customer, Rs.5000 withdrawn at ICI ATM 75081HHR from A/cX2404 on 23Sep26 Transaction Number 626610009974. Available Balance Rs.373719.33. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#106 | Last Avl Rs 3,67,305.93 | Peak Rs 7,01,946.01
+   Firebase: https://sandeep-997c2-default-rtdb.firebaseio.com
+   Device: e1d376ad9d703314 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 15:26:26 | AX-ICICIT-S
+   ICICI Bank Account XX116 credited:Rs. 2,75,989.00 on 01-Dec-26. Info RTGS-HDFCR52026120193258515-. Available Balance is Rs. 3,67,305.93.
+   Peak SMS: 23/11/2026, 07:06:54
+   ICICI Bank Account XX116 credited:Rs. 7,01,946.00 on 23-Nov-26. Info RTGS-HDFCR52026112389201885-. Available Balance is Rs. 7,01,946.01.
+
+#107 | Last Avl Rs 3,62,331.9 | Peak Rs 3,62,331.9
+   Firebase: https://nandan-e5192-default-rtdb.firebaseio.com
+   Device: 93a9dba3d5786ff4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 24/08/2026, 05:30:00 | AX-ATMSBI-S
+   Dear SBI Customer, Rs.1500 withdrawn at SBI ATM S1BW002968010 from A/cX7527 on 24Aug26 Transaction Number 190. Available Balance Rs.362331.90. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#108 | Last Avl Rs 3,61,322.38 | Peak Rs 3,61,322.38
+   Firebase: https://mstk-2a8d1-default-rtdb.firebaseio.com
+   Device: b1cc7c795e21288e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:52:12 | AD-JKBANK-S
+   A/C XX01263 Credited by INR 30000 at 11:49 by mTFR/6006655759/SHAHID AJA.A/C Bal is INR 361322.38 Cr, Available Bal is INR 361322.38 Cr JK BANK.
+
+#109 | Last Avl Rs 3,59,583.09 | Peak Rs 3,59,583.09
+   Firebase: https://kirtiyare-default-rtdb.firebaseio.com
+   Device: 247898c4b0d737e4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/11/2026, 15:33:15 | VA-PNBSMS-S
+   Ac XX4791 Credited with Rs.7104.28,27-11-2026 15:32:11 thru NEFT from IN22633138630909/BALRAMPUR CHINI MILLS. Aval Bal 359583.09 CR Helpline 18001800/18002021-PNB
+
+#110 | Last Avl Rs 3,58,582.74 | Peak Rs 3,58,582.74
+   Firebase: https://money-6dad6-default-rtdb.firebaseio.com
+   Device: e71d629fe5747fb1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 18:03:33 | VA-TMBANK-S
+   CA 800008 credited Rs.1,00,000.00 on 01-12-26 18:02.Info: NEFT-KKBK0000958-JANANI PROPERTY AND-KKBKH26335735248.Clr Bal Rs.3,58,582.74-TMB
+
+#111 | Last Avl Rs 3,53,718 | Peak Rs 10,67,932.12
+   Firebase: https://beta-ji-af55d-default-rtdb.firebaseio.com
+   Device: 35ff6a69577ffe02 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/10/2026, 14:18:07 | VM-PNBSMS-S
+   A/c X8060 credited for INR 30000.00 on 27-10-26 14:18:01 by NITISH KUMAR thru UPI.AvlBal INR 353718.00(UPI:630043310333).-PNB
+   Peak SMS: 30/04/2026, 05:30:00
+   BGB: Ac XXXXXXXX011532 Debited with Rs.8000.00,30-04-2026 18:46:51 thru ATM.Free txn on oth bank ATM-5(incl max 3 in Metro) in SB A/C only. Aval Bal Rs.1067932.12 CR. Helpline 18001807777
+
+#112 | Last Avl Rs 3,51,298.32 | Peak Rs 5,19,961.98
+   Firebase: https://fantu-79d45-default-rtdb.firebaseio.com
+   Device: 0f7a364578336377 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 22/10/2026, 12:20:26 | AX-KAGBNK-S
+   Your A/c XX9152 credited for Rs.20000 available bal after txn Rs 351298.32 Msg Id 2918564455 Time 22-10-2026 12:20:01-KARNATAKA GRAMEENA BANK
+   Peak SMS: 05/02/2026, 05:30:00
+   Your A/c XX9152 credited for Rs.14856 available bal after txn Rs 519961.98 Msg Id 2353300283 Time 05-02-2026 14:35:39-KARNATAKA GRAMEENA BANK
+
+#113 | Last Avl Rs 3,50,937.61 | Peak Rs 3,84,309.77
+   Firebase: https://dipak-345ad-default-rtdb.firebaseio.com
+   Device: 058da2cbba71c8a8 | Phone: +917250891531 | UPI PIN: NO
+   Last SMS (IST): 17/11/2026, 15:16:16 | AX-CANBNK-S
+   Dear Customer, Acct XXXX0456 credited with INR 1.00 on 17/11/26 from GOOGLE INDIA; UPI:656218603216; Bal INR 3,50,937.61-CanaraBank
+   Peak SMS: 07/11/2026, 13:49:58
+   Your A/C XXXXX372727 has credit for CT0AMAYJD10001900SBI SP STAFF of Rs 38,463.00 on 07/11/26. Avl Bal Rs 3,84,309.77.-SBI
+
+#114 | Last Avl Rs 3,50,670.3 | Peak Rs 3,50,670.3
+   Firebase: https://rajan-65a91-default-rtdb.firebaseio.com
+   Device: 66dad0fc8468fbb4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 07:40:37 | AD-CBSSBI-S
+   Your A/C XXXXX118205 has credit for BY PEN NOV,26  TDS000000  PEN of Rs 15,340.00 on 30/11/26. Avl Bal Rs 3,50,670.30.-SBI
+
+#115 | Last Avl Rs 3,48,763.22 | Peak Rs 3,48,763.22
+   Firebase: https://nandan-e5192-default-rtdb.firebaseio.com
+   Device: 15deeb461cfffb8b | Phone: 7588888824 | UPI PIN: NO
+   Last SMS (IST): 10/11/2026, 18:40:46 | VA-BGBSMS-T
+   BGB: Ac XXXXXXXX10001047 Credited with Rs.1100.00,10-11-2026 18:30:10. Aval Bal Rs.348763.22 CR. Helpline 18001807777
+
+#116 | Last Avl Rs 3,47,766.18 | Peak Rs 3,95,227.6
+   Firebase: https://rajeshraj-3fff5-default-rtdb.firebaseio.com
+   Device: 6d63475bd138c4ed | Phone: +918894150066 | UPI PIN: NO
+   Last SMS (IST): 29/11/2025, 05:30:00 | AD-ATMSBI-S
+   Dear SBI Customer, Rs.9000 withdrawn at HDF ATM P3CNSO16 from A/cX0634 on 29Nov25 Transaction Number 533313010776. Available Balance Rs.347766.18. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 09/06/2025, 05:30:00
+   Dear SBI Customer, Rs.9000 withdrawn at PNB ATM N1915900 from A/cX0634 on 09Jun25 Transaction Number 516014500338. Available Balance Rs.395227.60. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#117 | Last Avl Rs 3,43,020 | Peak Rs 3,43,020
+   Firebase: https://ravikishan-49fe4-default-rtdb.firebaseio.com
+   Device: e680b1571aeff957 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 23/11/2026, 15:02:25 | JM-BOIIND-S
+   BOI -  Rs 4,500.00 Credited in your Ac XX0744 on 23-11-2026 By NEFTINWARD RBISH01036013771/GOJHSPARSH-JH .Avl Bal 343020.00
+
+#118 | Last Avl Rs 3,40,659.74 | Peak Rs 13,62,368.12
+   Firebase: https://chinku-38235-default-rtdb.firebaseio.com
+   Device: 7c7494e2050a9c95 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 02:24:30 | BP-HDFCBK-S
+   UPDATE: INR 3,237.00 debited from HDFC Bank XX0291 on 30-NOV-26. Info: Interest debited till 30-NOV-2026. Avl bal:INR -3,40,659.74
+   Peak SMS: 01/12/2026, 02:23:24
+   UPDATE: INR 12,614.00 debited from HDFC Bank XX3072 on 30-NOV-26. Info: Interest debited till 30-NOV-2026. Avl bal:INR -13,62,368.12
+
+#119 | Last Avl Rs 3,37,791.92 | Peak Rs 12,95,258.96
+   Firebase: https://sandeep-997c2-default-rtdb.firebaseio.com
+   Device: e86854474a25e7f9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 21:00:38 | VM-UNIONB-S
+   Union Bank of India A/c *0123 Debited Rs:100000.00 on 30-11-2026 20:59:55 by Mob Bk to RAGINI G NEFT/UTR:UBINR26334876894 Avl Bal Rs:337791.92. Not you?Call 18002333/SMS BLOCK 0123 to 8879365472
+   Peak SMS: 25/11/2026, 15:09:12
+   Your CD A/c *0123 Debited for Rs.100000.00 on 25-11-2026 15:07:59 by Cash Avl Bal Rs.1295258.96, If not you, Call 1800222243. -Union Bank of India
+
+#120 | Last Avl Rs 3,37,614.83 | Peak Rs 5,00,011.53
+   Firebase: https://undho-fb490-default-rtdb.firebaseio.com
+   Device: 3954dfa07b915c77 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 23/11/2026, 13:25:11 | JX-UTKDBK-S
+   Dear Customer, your A/c ********4320 has been Debited with INR 3500.00 Details:-PRCR/63510201/70000200000/ASTI.(CLR BAL  337614.83CR)(UNCLR BAL 0.00CR)  ( 23-11-2026 13:25:07)) UTTARKASHI ZILA SAHKARI BANK LIMITED
+   Peak SMS: 12/06/2026, 08:29:47
+   Dear Customer, your A/c ********4320 has been Credited with INR 29100.00 Details:-CRTR/000000546487/12-06-2026 0.(CLR BAL  500011.53CR)(UNCLR BAL 0.00CR)  ( 12-06-2026 08:29:43)) UTTARKASHI ZILA SAHKARI BANK LIMITED
+
+#121 | Last Avl Rs 3,29,564.64 | Peak Rs 3,29,564.64
+   Firebase: https://test-project-6feac-default-rtdb.firebaseio.com
+   Device: 8971b029303e5ef9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:29:11 | VA-PSBANK-S
+   P&S Bank- A/c  **8426 Debited with Rs 5000-UPI/DR/633509085487/M on 01-12-26.(CLR BAL 329564.64CR).send SMS "BLOCK <A/C>" to 5616118 if txn not done.
+
+#122 | Last Avl Rs 3,20,430 | Peak Rs 3,20,430
+   Firebase: https://jkkkkmskslsjsm-default-rtdb.firebaseio.com
+   Device: e41791f846223177 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 28/11/2026, 14:18:38 | TX-BOIIND-S
+   BOI -  Rs 1822.00 has been Credited (NACH) in your account XXXX1619 - NACH CR INW - NA 2065304498 NAM on 28-11-2026.Avl Bal 320430.00
+
+#123 | Last Avl Rs 3,18,700.26 | Peak Rs 3,18,700.26
+   Firebase: https://mukesh-admin-pnaan-default-rtdb.firebaseio.com
+   Device: cea4c60297050e01 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 15:52:47 | AX-CBSSBI-S
+   Dear Customer, Your A/C XXXXX634545 has a Cash withdrawal of Rs 20,000.00 on 01/12/26 . Avl Bal Rs 3,18,700.26.-SBI
+
+#124 | Last Avl Rs 3,18,233.2 | Peak Rs 3,18,233.2
+   Firebase: https://amit-f84e6-default-rtdb.firebaseio.com
+   Device: a4f25d341a52f3e7 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 29/07/2026, 05:30:00 | AX-CBSSBI-S
+   Your A/C XXXXX973074 Debited INR 1,00,000.00 on 29/07/26 -Transferred to Mr. GaneshLal. Avl Balance INR 3,18,233.20-SBI
+
+#125 | Last Avl Rs 3,17,940.16 | Peak Rs 76,74,748.9
+   Firebase: https://vijay132-25035-default-rtdb.firebaseio.com
+   Device: 09ccc8a25af00829 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 10:32:58 | JD-CBSSBI-S
+   Your A/C XXXXX365642 Debited INR 19,000.00 on 01/12/26 -Transferred to Mrs. Sharanamma.. Avl Balance INR 3,17,940.16-SBI
+   Peak SMS: 29/10/2026, 17:25:36
+   Dear Customer, Your A/C XXXXX694201 has a credit by Cheque of Rs 10,00,000.00 on 29/10/26. Avl Bal Rs 76,74,748.90.-SBI
+
+#126 | Last Avl Rs 3,10,720.91 | Peak Rs 3,25,720.91
+   Firebase: https://fantu-79d45-default-rtdb.firebaseio.com
+   Device: 95163c76677dc4e2 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 15/06/2026, 20:19:31 | AD-ATMSBI-S
+   Dear SBI Customer, Rs.5000 withdrawn at SBI ATM S1BN011433001 from A/cX8337 on 15Jun26 Transaction Number 9709. Available Balance Rs.310720.91. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 15/06/2026, 20:10:52
+   Dear SBI Customer, Rs.5000 withdrawn at SBI ATM S1BN011433001 from A/cX8337 on 15Jun26 Transaction Number 9701. Available Balance Rs.325720.91. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#127 | Last Avl Rs 3,09,268.29 | Peak Rs 3,09,268.29
+   Firebase: https://dipak-345ad-default-rtdb.firebaseio.com
+   Device: 5e652f39a5b6e4bb | Phone: — | UPI PIN: NO
+   Last SMS (IST): 15/10/2026, 13:28:44 | JD-CBSSBI-S
+   Your A/C XXXXX801990 Debited INR 2,000.00 on 15/10/26 -Transferred to SAVE SOLUTIONS PVT L. Avl Balance INR 3,09,268.29-SBI
+
+#128 | Last Avl Rs 3,08,339.09 | Peak Rs 3,11,154.57
+   Firebase: https://hdhf-80986-default-rtdb.firebaseio.com
+   Device: a1d91875ca8ba532 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 01:49:39 | AD-JKBANK-S
+   A/C XX00491 debited by INR 2419 at 01:47 by 0351020100000491:Int.Coll:.Bal INR 308339.09 Cr.To dispute,call 18008902122 or SMS BLOCK 00491 to 8657973208.JK BANK
+   Peak SMS: 20/11/2026, 15:39:15
+   A/C XX00491 Credited by INR 95000 at 15:38 by By Cash: 30.A/C Bal is INR 66837.88 Dr, Available Bal is INR 311154.57 Cr JK BANK.
+
+#129 | Last Avl Rs 3,07,915.18 | Peak Rs 9,17,129.18
+   Firebase: https://abhay-b8de2-default-rtdb.firebaseio.com
+   Device: 2a74b71f0059c8ab | Phone: — | UPI PIN: NO
+   Last SMS (IST): 29/11/2026, 09:46:53 | JM-ATMSBI-S
+   Dear SBI Customer, Rs.10000 withdrawn at SBI ATM S1BP004514001 from A/cX6334 on 29Nov26 Transaction Number 3263. Available Balance Rs.307915.18. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 12/02/2026, 15:46:14
+   Your AC XXXXX216334 Debited INR 1,00,000.00 on 12/02/26 -Towards cash payment by Cheque No.243897. Avl Bal INR 9,17,129.18-SBI
+
+#130 | Last Avl Rs 3,07,563.61 | Peak Rs 6,07,563.61
+   Firebase: https://nirmal-ka-sala-default-rtdb.firebaseio.com
+   Device: 9b62a79ed893fe7b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 24/11/2026, 16:02:10 | BP-ICICIT-S
+   ICICI Bank Acc XX194 debited Rs. 8,00,000.00 on 24-Nov-26 InfoRTGS*ICICR120.Avl Bal Rs. 3,07,563.61.To dispute call 18002662 or SMS BLOCK 194 to 9215676766
+   Peak SMS: 23/11/2026, 18:53:10
+   ICICI Bank Acc XX194 debited Rs. 1,99,000.00 on 23-Nov-26 InfoBIL*NEFT*IN12.Avl Bal Rs. 6,07,563.61.To dispute call 18002662 or SMS BLOCK 194 to 9215676766
+
+#131 | Last Avl Rs 3,03,659.5 | Peak Rs 3,03,659.5
+   Firebase: https://mp-don-default-rtdb.firebaseio.com
+   Device: 09693c28c81f8ee5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 10:34:48 | AX-CBSSBI-S
+   Your A/C XXXXX570955 Credited INR 3,00,000.00 on 30/11/26 -Deposit by transfer from MOGRA MAHILA SVYAMSA. Avl Bal INR 3,03,659.50-SBI
+
+#132 | Last Avl Rs 3,00,433.41 | Peak Rs 3,00,433.41
+   Firebase: https://vatmdj-default-rtdb.firebaseio.com
+   Device: 51f1a60845640b38 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 06/01/2026, 05:30:00 | AX-PNBSMS-S
+   Dear Customer,your A/c XX3937 debited with Rs.4.13 towards bank charges on 06-01-2026.Available balance: Rs.300433.41-PNB
+
+#133 | Last Avl Rs 2,99,531.53 | Peak Rs 3,16,232.42
+   Firebase: https://admin-panel-rahul-default-rtdb.firebaseio.com
+   Device: 677addfa1a75d615 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 28/11/2026, 16:07:09 | VM-UPGBX-T
+   Rs.1000.00 is Credited to A/c ...5520 on 28-11-2026 16:05:54(Clear Bal Rs.299531.53) by UPI Ref:CR/926310584-UPGB
+   Peak SMS: 11/10/2026, 06:34:22
+   Rs.59.00 is Debited to A/c ...5520 on 11-10-2026 06:33:46(Clear Bal Rs.316232.42) by UPI Ref:DR/628441318-UPGB
+
+#134 | Last Avl Rs 2,99,155.71 | Peak Rs 10,73,266.33
+   Firebase: https://pankaj-1a9bb-default-rtdb.firebaseio.com
+   Device: 9aa71621f62208db | Phone: 917987560533 | UPI PIN: NO
+   Last SMS (IST): 25/11/2026, 05:30:00 | VD-HDFCBK-S
+   Update! INR 2,00,000.00 deposited in HDFC Bank A/c XX8230 on 25-NOV-26 for Cash Deposit by - self - BHATAPARA.Avl bal INR 2,99,155.71. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 26/12/2023, 05:30:00
+   Update! INR 5,51,865.00 deposited in HDFC Bank A/c XX8230 on 26-DEC-23 for NEFT Cr-RATN0000999-RETAIL ASSET DISBURSEMENT ACCOUNT-Badalcommunication-000351301405.Avl bal INR 10,73,266.33. Cheque deposits in A/C are subject to clearing
+
+#135 | Last Avl Rs 2,98,266.87 | Peak Rs 4,50,823.57
+   Firebase: https://rajkumar-a07dd-default-rtdb.firebaseio.com
+   Device: 328af89172596afe | Phone: — | UPI PIN: NO
+   Last SMS (IST): 06/08/2026, 05:30:00 | AD-CANBNK-S
+   INR 2,68,000.00 credited to A/c XXXXX00454 on 06/08/2026 towards Fund transfer from . Total Avail. Bal. INR 2,98,266.87. -Canara Bank
+   Peak SMS: 07/05/2026, 05:30:00
+   An amount of INR 4,15,000.00 has been CREDITED to your account XXXXX00454 on 07/05/2026 towards Fund Transfer. Total Avail.bal INR 4,50,823.57. - Canara Bank
+
+#136 | Last Avl Rs 2,97,863.84 | Peak Rs 2,97,863.84
+   Firebase: https://ramu-16aa8-default-rtdb.firebaseio.com
+   Device: c95944c84df784e5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/09/2026, 08:41:07 | AD-ATMSBI-S
+   Dear SBI Customer, Rs.5000 withdrawn at AXS ATM CECN2132 from A/cX3360 on 27Sep26 Transaction Number 627008003377. Available Balance Rs.297863.84. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#137 | Last Avl Rs 2,96,002 | Peak Rs 7,60,002
+   Firebase: https://baba14-afa85-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 380d1ec03d532c0e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 09/11/2026, 22:04:38 | JX-GRAMEN-S
+   Your JKGB A/C XXXXXXX1 is Credited by INR 25000 at 22:02 on account of TRTR/631314727. A/C Bal is INR 296002 Cr, Available Bal is INR 296002 Cr
+   Peak SMS: 18/07/2026, 13:39:38
+   Your JKGB A/C XXXXXXX1 is Credited by INR 92000 at 13:30 on account of TRTR/619998054. A/C Bal is INR 760002 Cr, Available Bal is INR 760002 Cr
+
+#138 | Last Avl Rs 2,95,146.98 | Peak Rs 2,95,146.98
+   Firebase: https://surajbabu-10c55-default-rtdb.firebaseio.com
+   Device: 31634ff2def4578c | Phone: 8225821782 | UPI PIN: NO
+   Last SMS (IST): 30/07/2026, 05:30:00 | AX-BLDCCB-S
+   Your Account XXXXX64035 debited by Rs 806.52 DR on 30/07/2026 at 16:29:29.Available balance is Rs. 295146.98 CR BLDCCB
+
+#139 | Last Avl Rs 2,94,900.25 | Peak Rs 2,94,900.25
+   Firebase: https://pm-kisan-baa3b-default-rtdb.firebaseio.com
+   Device: f008f60fa22f359b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 04/05/2026, 05:30:00 | JD-ATMSBI-S
+   Dear SBI Customer, Rs.10000 withdrawn at SBI ATM S1BE015216001 from A/cX5327 on 04May26 Transaction Number 2855. Available Balance Rs.294900.25. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#140 | Last Avl Rs 2,93,401.22 | Peak Rs 2,93,401.22
+   Firebase: https://rsgsgs-27122-default-rtdb.firebaseio.com
+   Device: a77079db3ebd373b | Phone: Unknown | UPI PIN: NO
+   Last SMS (IST): 19/11/2026, 10:16:20 | JD-PNBSMS-S
+   Ac XX9231 Credited with Rs.19000.00 19-11-2026 10:16:08  by Sonu  Ku thru UPI . Aval Bal Rs.293401.22 CR. (UPI Ref ID:173912951835) -PNB
+
+#141 | Last Avl Rs 2,92,653.92 | Peak Rs 4,80,008
+   Firebase: https://mamu-135-default-rtdb.firebaseio.com
+   Device: df3edec77fde2059 | Phone: 918084773472 | UPI PIN: NO
+   Last SMS (IST): 11/11/2026, 12:29:39 | JK-CBSSBI-S
+   Your A/C XXXXX949459 Credited INR 80,000.00 on 11/11/26 -Deposited by Cash by SELF. Avl Bal INR 2,92,653.92-SBI
+   Peak SMS: 18/02/2026, 05:30:00
+   Your A/C XXXXX011392 Debited INR 50,000.00 on 18/02/26 -Transferred to Mr. AHMADANSARI. Avl Balance INR 4,80,008.00-SBI
+
+#142 | Last Avl Rs 2,92,555.38 | Peak Rs 2,92,555.38
+   Firebase: https://muze-app-2-default-rtdb.firebaseio.com
+   Device: b8bbe7c77eb2c61b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 25/10/2026, 20:09:14 | AX-FINOBK-S
+   Hi, a/c no. XXXX3136 is credited with Rs. 19000 & Avl bal is Rs. 292555.38 on 25-10-2026 20:09:12 . Ref no. for this trxn is 173005262989095879. Thanks-Fino
+
+#143 | Last Avl Rs 2,89,479.65 | Peak Rs 2,89,479.65
+   Firebase: https://hcjfchjc-efeb2-default-rtdb.firebaseio.com
+   Device: 9ac225a353d6ba2f | Phone: — | UPI PIN: NO
+   Last SMS (IST): 03/11/2026, 15:23:52 | AD-BLDCCB-S
+   Your A/C XXXXX43490 had a CASH CHEQUE ,Chq no.102244 transaction of Rs. 25000.00 DR on 03/11/2026 at 15:22:40.Available balance is Rs. 289479.65 CR BLDCCB
+
+#144 | Last Avl Rs 2,89,163.06 | Peak Rs 3,41,663.06
+   Firebase: https://tiger-c8db7-default-rtdb.firebaseio.com
+   Device: 919ee41e64b3c549 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 21/11/2026, 09:35:00 | JD-CBSSBI-S
+   Your A/C XXXXX478295 Debited INR 50,000.00 on 21/11/26 -Transferred to Mr. Pawan KumarYad. Avl Balance INR 2,89,163.06-SBI
+   Peak SMS: 20/11/2026, 11:23:45
+   Your A/C XXXXX478295 Credited INR 1,70,000.00 on 20/11/26 -Deposit by transfer from Naik MANDRIKAYADAW. Avl Bal INR 3,41,663.06-SBI
+
+#145 | Last Avl Rs 2,84,693.39 | Peak Rs 5,31,120.39
+   Firebase: https://bishnu-f1b61-default-rtdb.firebaseio.com
+   Device: 6d3a420c2f1cb331 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/11/2026, 16:12:23 | TX-BOIIND-T
+   BOI -  Rs 9420.00 has been Credited in Your Account XX3929 By BC ON 27-11-2026.Available Balance 284693.39
+   Peak SMS: 08/09/2026, 05:30:00
+   BOI -  Rs 49900.00 Credited(TRF)BY JAI DURGA PRAGATI SAMUH NIM in your Ac XX3929 on 08-09-2026. .Avl BalRs 531120.39.
+
+#146 | Last Avl Rs 2,82,707.95 | Peak Rs 3,62,707.95
+   Firebase: https://lolipop-76333-default-rtdb.firebaseio.com
+   Device: 09e1980b1cc16ac2 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 11:07:12 | AD-AXISBK-S
+   INR 20000.00 debited from A/c no. XX047752 on AXIS BANK L 01-12-2026 11:07:08 IST. Avl bal: INR 282707.95. Not you? SMS BLOCKCARD XX2691 to +919951860002 - Axis Bank
+   Peak SMS: 01/12/2026, 11:01:51
+   INR 20000.00 debited from A/c no. XX047752 on AXIS BANK L 01-12-2026 11:01:41 IST. Avl bal: INR 362707.95. Not you? SMS BLOCKCARD XX2691 to +919951860002 - Axis Bank
+
+#147 | Last Avl Rs 2,81,928.94 | Peak Rs 2,81,928.94
+   Firebase: https://batichod512-default-rtdb.firebaseio.com
+   Device: 0568238ab81f717f | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 08:16:56 | VM-BGBSMS-T
+   BGB: Ac XXXXXXXX30281981 Credited with Rs.720.00,01-12-2026 07:59:50. Aval Bal Rs.281928.94 CR. Helpline 18001807777
+
+#148 | Last Avl Rs 2,81,210.72 | Peak Rs 2,81,210.72
+   Firebase: https://jonny-2313d-default-rtdb.firebaseio.com
+   Device: 619ee1f72f557325 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 15:58:39 | AX-CBSSBI-S
+   Your AC XXXXX469678 Debited INR 212.40 on 01/12/26 -CASH HND CHR. Avl Bal INR 2,81,210.72.-SBI
+
+#149 | Last Avl Rs 2,75,677.29 | Peak Rs 3,70,686.02
+   Firebase: https://rahul-cc182-default-rtdb.firebaseio.com
+   Device: d99f0b1acc4431e0 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 15:16:20 | VA-PNBSMS-S
+   Chq.527847,Rs. 100000,fvg. AAREDHILLS INFRA PROJECT debited from A/C XXXXXXXX00237664,thru clg.Avail Bal Rs.         275677.29.Helpline 18001800/18002021-PNB
+   Peak SMS: 06/07/2026, 05:30:00
+   Dear Customer,your A/c XX7664 debited with Rs.4.42 towards bank charges on 05-07-2026.Available balance: Rs.370686.02-PNB
+
+#150 | Last Avl Rs 2,75,282.17 | Peak Rs 2,75,282.17
+   Firebase: https://sumit-97b7d-default-rtdb.firebaseio.com
+   Device: fe5f088b627ceb37 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 10/07/2026, 11:46:40 | AD-CBSSBI-S
+   Your AC XXXXX990077 Dbt INR 2,50,000.00 on 10/07/26-Towards transfer to Mr. CHANDRA SEKHAR, chq No.105649. Avl Bal INR 2,75,282.17-SBI
+
+#151 | Last Avl Rs 2,72,646.32 | Peak Rs 2,92,681.72
+   Firebase: https://rameshwaram-f256a-default-rtdb.firebaseio.com
+   Device: 53534719b1913d98 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:39:36 | AD-ATMSBI-S
+   Dear SBI Customer, Rs.10000 withdrawn at SBI ATM S1NN021049004 from A/cX2753 on 02Dec26 Transaction Number 8969. Available Balance Rs.272646.32. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 02/12/2026, 11:38:00
+   Your AC XXXXX602753 Debited INR 17.70 on 02/12/26 -FI CHR DR. Avl Bal INR 2,92,681.72.-SBI
+
+#152 | Last Avl Rs 2,71,763.31 | Peak Rs 2,71,763.31
+   Firebase: https://hshshshshsh-427a9-default-rtdb.firebaseio.com
+   Device: 39ac4a1748585f18 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 09:36:30 | JM-CBSSBI-S
+   Your A/C XXXXX467266 has credit for Salary of Nov 2026 of Rs 644.00 on 30/11/26. Avl Bal Rs 2,71,763.31.-SBI
+
+#153 | Last Avl Rs 2,68,195.25 | Peak Rs 2,68,195.25
+   Firebase: https://hfhffh-854-default-rtdb.firebaseio.com
+   Device: 548637b3adbf1735 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 12:18:47 | JD-CBSSBI-S
+   Your A/C XXXXX788041 has credit for BY SALARY of Rs 85,470.00 on 30/11/26. Avl Bal Rs 2,68,195.25.-SBI
+
+#154 | Last Avl Rs 2,66,992.5 | Peak Rs 2,66,992.5
+   Firebase: https://rajucny-default-rtdb.firebaseio.com
+   Device: d892529a3a884863 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:35:12 | AX-NNSBNK-S
+   NNSB - Your Ac No. XXXXXXXXXXX7730 has been credited by INR 200000 On 02-12-2026 by Cash. Your net available balance is INR 266992.5 Info- CASH
+
+#155 | Last Avl Rs 2,64,152.63 | Peak Rs 2,64,152.63
+   Firebase: https://apna-1450b-default-rtdb.firebaseio.com
+   Device: a2e020fc8ea75472 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 10:46:07 | AD-JKBANK-S
+   A/C XX00510 debited by INR 10000 at 10:43 by mTFR/9906127381/SAJAD AHMA.Bal INR 264152.63 Cr.To dispute,call 18008902122 or SMS BLOCK 00510 to 8657973208.JK BANK
+
+#156 | Last Avl Rs 2,63,466.63 | Peak Rs 60,52,852.26
+   Firebase: https://abbook-f6776-default-rtdb.firebaseio.com
+   Device: 7076f239df07d221 | Phone: 8287223259 | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 11:27:45 | VD-HDFCBK-S
+   Update! INR 2,00,537.00 deposited in HDFC Bank A/c XX0316 on 01-DEC-26 for RTGS Cr-ICIC0000104-MAKEMYTRIP  INDIA  LIMITED-Devender Kumar-ICICR22026120120439274.Avl bal INR 2,63,466.63. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 18/05/2026, 12:58:38
+   Update! INR 30,00,000.00 deposited in HDFC Bank A/c XX0316 on 18-MAY-26 for RTGS Cr-IBKL0000178-HARI OM PANDEY-DEVENDER KUMAR-IBKLR92026051800065916.Avl bal INR 60,52,852.26. Cheque deposits in A/C are subject to clearing
+
+#157 | Last Avl Rs 2,62,530.18 | Peak Rs 6,66,154.87
+   Firebase: https://mutthebhai-28724-default-rtdb.firebaseio.com
+   Device: yk0n-5vuu-v762-v9is | Phone: — | UPI PIN: NO
+   Last SMS (IST): 06/07/2026, 12:17:09 | JM-ICICIT-S
+   ICICI Bank Acc XX806 debited Rs. 2,00,000.00 on 06-Jul-26 InfoINF*NEFT*IN42.Avl Bal Rs. 2,62,530.18.To dispute call 18002662 or SMS BLOCK 806 to 9215676766
+   Peak SMS: 05/12/2025, 16:40:50
+   ICICI Bank Acc XX806 debited Rs. 55,000.00 on 05-Dec-25 InfoINF*NEFT*IN42.Avl Bal Rs. 6,66,154.87.To dispute call 18002662 or SMS BLOCK 806 to 9215676766
+
+#158 | Last Avl Rs 2,59,575.38 | Peak Rs 2,78,606.8
+   Firebase: https://udit-fee74-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: eee696bad64e5b6f | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/10/2026, 04:43:56 | JD-HDFCBK-S
+   UPDATE: INR 15,601.00 debited from HDFC Bank XX5923 on 30-SEP-26. Info: Interest debited till 30-SEP-2026. Avl bal:INR -2,59,575.38
+   Peak SMS: 01/04/2026, 05:20:17
+   UPDATE: INR 17,162.00 debited from HDFC Bank XX5923 on 31-MAR-26. Info: Interest debited till 31-MAR-2026. Avl bal:INR -2,78,606.80
+
+#159 | Last Avl Rs 2,59,349 | Peak Rs 26,16,863.54
+   Firebase: https://sanjeet-b26e1-default-rtdb.firebaseio.com
+   Device: 614ea7d16a4c9a1d | Phone: 9966224532 | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 11:59:40 | JK-CBSSBI-S
+   Your A/C XXXXX565510 Debited INR 5,20,365.00 on 01/12/26 -Transferred to Mr. SATHI BABUBHEE. Avl Balance INR 2,59,349.00-SBI
+   Peak SMS: 05/12/2025, 05:30:00
+   ICICI Bank Account XX806 credited:Rs. 26,00,000.00 on 05-Dec-25. Info TRFR FROM: SANGEETHA PRAKASA. Available Balance is Rs. 26,16,863.54.
+
+#160 | Last Avl Rs 2,58,290.16 | Peak Rs 4,06,883.04
+   Firebase: https://rajkumar-df47b-default-rtdb.firebaseio.com
+   Device: 4e33d6404541c69a | Phone: 919957114778 | UPI PIN: NO
+   Last SMS (IST): 05/10/2026, 07:25:17 | JX-CBSSBI-S
+   Dear Customer, Your A/C XXXXX193721 has a debit by transfer of Rs 2,499.88 on 05/10/26. Avl Bal Rs 2,58,290.16.-SBI
+   Peak SMS: 21/09/2026, 19:55:40
+   Dear SBI Customer, Rs.10000 withdrawn at SBI ATM U1BF002065006 from A/cX3721 on 21Sep26 Transaction Number 1076. Available Balance Rs.406883.04. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#161 | Last Avl Rs 2,57,919.96 | Peak Rs 2,57,919.96
+   Firebase: https://rajan-ra-default-rtdb.firebaseio.com
+   Device: 7f76b2bb47cd25a9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 14:32:42 | BT-PNBSMS-S
+   Ac XX4930 Credited with Rs.57758.00,01-12-2026 14:32:23 . Aval Bal Rs 257919.96 CR Helpline 18001802222.-PNB
+
+#162 | Last Avl Rs 2,57,728.54 | Peak Rs 2,58,338.54
+   Firebase: https://rajjko-default-rtdb.firebaseio.com
+   Device: 91cc2d20809c1cfb | Phone: — | UPI PIN: NO
+   Last SMS (IST): 20/11/2026, 17:09:20 | VA-CGBNTF-S
+   A/C XXXXX99277 had NEFT I/W TXN of RS. 240.00 CR from GOCGSPARSH-CT263-SNP(3975) on 20/11/2026 at 17:08:22, UTR: RBISH01033796912. IFSC: RBIS0GOCGEP. Curr bal Rs. 257728.54. CGB
+   Peak SMS: 06/11/2026, 20:43:19
+   A/C XXXXX99277 had NEFT I/W TXN of RS. 2700.00 CR from GOCGSPARSH-CT265-AS-G(3975) on 06/11/2026 at 20:42:40, UTR: RBISH01006122861. IFSC: RBIS0GOCGEP. Curr bal Rs. 258338.54. CGB
+
+#163 | Last Avl Rs 2,56,713.29 | Peak Rs 9,03,986.09
+   Firebase: https://kartik-18e50-default-rtdb.firebaseio.com
+   Device: 2cecc33e69c15c92 | Phone: 9832686987 | UPI PIN: NO
+   Last SMS (IST): 10/01/2026, 05:30:00 | JD-CBSSBI-S
+   Your A/C XXXXX555168 Debited INR 15,276.00 on 10/01/26 -Transferred to Mr. LEELA PRASAD SHA. Avl Balance INR 2,56,713.29-SBI
+   Peak SMS: 11/11/2025, 05:30:00
+   Your A/C XXXXX555168 Credited INR 8,99,000.00 on 11/11/25 -Deposit by transfer from Mr. LEELA PRASAD SHA. Avl Bal INR 9,03,986.09-SBI
+
+#164 | Last Avl Rs 2,53,428.45 | Peak Rs 12,97,904
+   Firebase: https://vnsatechh20-default-rtdb.firebaseio.com
+   Device: 4bb2934c63d15b71 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 29/11/2026, 04:15:26 | BG-KVBANK-S
+   NEFT Inward to A/c No:XX0868,INR:67,100.00,Ref No:YESAQ63335739913,Rem:PhonePe Limited,Avl Bal INR 2,53,428.45 -Pending Verification -KVB
+   Peak SMS: 25/06/2026, 05:30:00
+   NEFT Inward to A/c No:XX0868,INR:23,348.64,Ref No:YESAP61764356479,Rem:PhonePe Limited,Avl Bal INR 12,97,904.00 -Pending Verification -KVB
+
+#165 | Last Avl Rs 2,50,745.19 | Peak Rs 4,45,589.07
+   Firebase: https://good-b63b3-default-rtdb.firebaseio.com
+   Device: 8fe301bd2cf4ab6a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 24/11/2026, 11:16:38 | AD-HDFCBK-S
+   Update! INR 2,50,000.00 deposited in HDFC Bank A/c XX2273 on 24-NOV-26 for A2AINT01-C50811241126111610-BajajFin Disbursement-XXXXXXXXXX8467-BAJAJ FINANCE LIMITED.Avl bal INR 2,50,745.19. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 11/11/2026, 13:11:56
+   Your Account XXXXX39576 credited by Rs 444465.00 CR on 11/11/2026 at 13:09:45.Available balance is Rs. 445589.07 JSKBDG
+
+#166 | Last Avl Rs 2,50,643.94 | Peak Rs 2,70,643.94
+   Firebase: https://rat-4df7e-default-rtdb.firebaseio.com
+   Device: 83fb6e3f7f96252f | Phone: — | UPI PIN: NO
+   Last SMS (IST): 05/11/2026, 11:19:48 | VM-IDBIBK-S
+   IDBI Bank A/c NN3603 debited for INR 20000; ATM WDL. Bal INR 250643.94 (incl. of uncleared chqs) as of 05NOV 11:17hrs. If card not used by you, call 1800226999
+   Peak SMS: 03/11/2026, 18:40:31
+   IDBI Bank A/c NN3603 debited for INR 20000; ATM WDL. Bal INR 270643.94 (incl. of uncleared chqs) as of 03NOV 18:38hrs. If card not used by you, call 1800226999
+
+#167 | Last Avl Rs 2,50,561.46 | Peak Rs 3,15,561.46
+   Firebase: https://sk-devloper-121-default-rtdb.firebaseio.com
+   Device: 1cb606571b92d8c2 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 17:37:30 | JD-CBSSBI-S
+   Your AC XXXXX539170 Dbt INR 25,000.00 on 01/12/26-Towards transfer to Mr. KAMLESHSINGH, chq No.639561. Avl Bal INR 2,50,561.46-SBI
+   Peak SMS: 01/12/2026, 15:47:42
+   Dear Customer, Your A/C XXXXX539170 has a credit by Cheque of Rs 1,00,000.00 on 01/12/26. Avl Bal Rs 3,15,561.46.-SBI
+
+#168 | Last Avl Rs 2,50,550.58 | Peak Rs 3,73,554.18
+   Firebase: https://uday-5dff3-default-rtdb.firebaseio.com
+   Device: 1fc35f46243e2170 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 18/11/2026, 12:24:44 | AD-UCOBNK-S
+   Your UCO Bank A/c XX1448 has been Debited with Rs.50,000.00 by Cash.Avl Bal in your A/c is Rs.2,50,550.58.
+   Peak SMS: 25/09/2026, 05:30:00
+   Your UCO Bank A/c XX1448 has been Debited with Rs.20.00 by Transfer.Avl Bal in your A/c is Rs.3,73,554.18.
+
+#169 | Last Avl Rs 2,48,211.89 | Peak Rs 3,07,399.69
+   Firebase: https://gas-mitr1-default-rtdb.firebaseio.com
+   Device: 95c6565ae13db4a4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 12:18:08 | AX-CBSSBI-S
+   Your A/C XXXXX702165 has credit for BY SALARY of Rs 55,254.00 on 02/12/26. Avl Bal Rs 2,48,211.89.-SBI
+   Peak SMS: 17/10/2026, 17:00:08
+   Your AC XXXXX702165 Debited INR 3,00,000.00 on 17/10/26 -Towards cash payment by Cheque No.268595. Avl Bal INR 3,07,399.69-SBI
+
+#170 | Last Avl Rs 2,47,112.91 | Peak Rs 2,47,112.91
+   Firebase: https://ramesh-af1c4-default-rtdb.firebaseio.com
+   Device: f4d41d0e49d2973e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 28/05/2026, 05:30:00 | AX-CBSSBI-S
+   Your A/C XXXXX182315 Credited INR 1,95,000.00 on 28/05/26 -Deposited by Cash by SELF. Avl Bal INR 2,47,112.91-SBI
+
+#171 | Last Avl Rs 2,45,951.73 | Peak Rs 2,95,142.05
+   Firebase: https://mp-don-default-rtdb.firebaseio.com
+   Device: b826a4625cf51dfc | Phone: — | UPI PIN: NO
+   Last SMS (IST): 21/11/2026, 18:42:39 | VA-UNIONB-T
+   Union Bank of India A/c *7503 Debited for Rs.10000.00 on 21-11-2026 18:42:29 by ATM Avl Bal Rs.245951.73, Not you?Call 18002333/SMS BLOCK 7503 to 8879365472
+   Peak SMS: 12/11/2026, 19:34:27
+   Union Bank of India A/c *7503 Debited for Rs.10000.00 on 12-11-2026 19:34:16 by ATM Avl Bal Rs.295142.05, Not you?Call 18002333/SMS BLOCK 7503 to 8879365472
+
+#172 | Last Avl Rs 2,44,222.32 | Peak Rs 2,44,222.32
+   Firebase: https://pmnew225-default-rtdb.firebaseio.com
+   Device: e4cb227bd7edaad1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:35:01 | BT-PNBSMS-S
+   A/c X0665 debited INR 23000.00 Dt 02-12-26 11:34:48 to Amit  Kumar thru UPI:618844654202.Bal INR 244222.32 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#173 | Last Avl Rs 2,43,362.67 | Peak Rs 2,43,362.67
+   Firebase: https://ramuji-cd93a-default-rtdb.firebaseio.com
+   Device: 1fd1a2eb8cc5658b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 12:06:04 | TX-BOIIND-T
+   BOI -  Rs 6000.00 Debited(CASH) in your Ac XX8135 on 02-12-2026.Avl BalRs 243362.67.
+
+#174 | Last Avl Rs 2,41,811.94 | Peak Rs 2,52,027.94
+   Firebase: https://subhash-b9938-default-rtdb.firebaseio.com
+   Device: 5e1aaa4389d76497 | Phone: 917999701474 | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 11:09:58 | AX-CBSSBI-S
+   Your A/C XXXXX326647 Debited INR 1,500.00 on 01/12/26 -Transferred to Miss. ARADHANASURY. Avl Balance INR 2,41,811.94-SBI
+   Peak SMS: 12/02/2026, 05:30:00
+   Dear SBI Customer, Rs.10000 withdrawn at SBI ATM U1BA015142151 from A/cX6647 on 12Feb26 Transaction Number 8024. Available Balance Rs.252027.94. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#175 | Last Avl Rs 2,41,563.6 | Peak Rs 2,41,563.6
+   Firebase: https://ranikf-default-rtdb.firebaseio.com
+   Device: d41cc82e864c3a30 | Phone: 919881211190 | UPI PIN: NO
+   Last SMS (IST): 24/07/2026, 05:30:00 | JM-FEDBNK-T
+   Debited Rs .36 from a/c XX5025 on 24JUL2026 14:12:27.Bal Rs 241563.60.Not you?Call 18004251199 -Federal Bank
+
+#176 | Last Avl Rs 2,41,264.68 | Peak Rs 18,73,667.08
+   Firebase: https://pankaj-1a9bb-default-rtdb.firebaseio.com
+   Device: b1ca828c7d990673 | Phone: 919644480053 | UPI PIN: NO
+   Last SMS (IST): 27/11/2026, 05:30:00 | VK-IDBIBK-S
+   Dear Customer, Acct XX709 is credited with Rs 37460.00 on 27-Nov-26 from Mr KAMLESH KUMA. UPI:990721019218 Avl Bal Rs 241264.68-IDBI Bank
+   Peak SMS: 04/08/2026, 05:30:00
+   Dear Customer, Acct XX709 is credited with Rs 28960.00 on 04-Aug-26 from OMPRAKASH GENDR. UPI:379550439116 Avl Bal Rs 1873667.08-IDBI Bank
+
+#177 | Last Avl Rs 2,40,573.2 | Peak Rs 2,40,573.2
+   Firebase: https://sjsksjs-319ea-default-rtdb.firebaseio.com
+   Device: b76cbdc15f84d775 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 21/11/2026, 11:04:21 | AD-HDFCBK-S
+   Update! INR 2,00,000.00 deposited in HDFC Bank A/c XX6013 on 21-NOV-26 for A2AINT01 - C35292211126105712 -  - XXXXXXXXXX6569 - KTL PRIVATE LIMITED.Avl bal INR 2,40,573.20. Cheque deposits in A/C are subject to clearing
+
+#178 | Last Avl Rs 2,39,517.87 | Peak Rs 2,39,662.87
+   Firebase: https://chandan-ka-7e28f-default-rtdb.firebaseio.com
+   Device: 01c9181aecad075b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 04:42:55 | VM-HDFCBK-S
+   Update! INR 145.00 deposited in HDFC Bank A/c XX7841 on 01-DEC-26 for NEFT Cr-UTIB0001506-PHONEPE LIMITED-PAYMENT AGGREGATOR ESCROW ACCOUNT-JAGESHWAR PRASAD VERMA-AXNPN33503335345.Avl bal INR -2,39,517.87. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 01/12/2026, 03:05:28
+   UPDATE: INR 2,723.00 debited from HDFC Bank XX7841 on 30-NOV-26. Info: Interest debited till 30-NOV-2026. Avl bal:INR -2,39,662.87
+
+#179 | Last Avl Rs 2,37,185.41 | Peak Rs 2,47,185.41
+   Firebase: https://mutthebhai-28724-default-rtdb.firebaseio.com
+   Device: mrlj-oaml-msf0-rrv2 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 10/11/2026, 12:38:56 | AD-CENTBK-T
+   A/c 3xxxxx5809debited by Rs. 10000.00 at DEEPENDRA  Damoh      Avl Bal: 237185.41CR. Call 24x7 at 18003030-CBoI
+   Peak SMS: 07/11/2026, 14:07:55
+   A/c 3xxxxx5809debited by Rs. 10000.00 at DEEPENDRA  Damoh      Avl Bal: 247185.41CR. Call 24x7 at 18003030-CBoI
+
+#180 | Last Avl Rs 2,36,347.69 | Peak Rs 2,39,231.69
+   Firebase: https://rajan-ra-default-rtdb.firebaseio.com
+   Device: 52153a26abf8eec3 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:29:16 | JX-PNBSMS-S
+   A/c X4342 debited INR 2500.00 Dt 02-12-26 11:29:08 to DAYA  VANTI thru UPI:633669516205.Bal INR 236347.69 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+   Peak SMS: 02/12/2026, 10:19:29
+   A/c X4342 debited INR 150.00 Dt 02-12-26 10:19:17 to LEELA  PRAKASH thru UPI:633688925664.Bal INR 239231.69 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#181 | Last Avl Rs 2,32,771.48 | Peak Rs 2,35,393.79
+   Firebase: https://durga-5e45f-default-rtdb.firebaseio.com
+   Device: 99db662e1a6ff712 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 05/10/2026, 05:30:00 | JK-PNBSMS-S
+   Dear Customer,your A/c XX2733 debited with Rs.5.31 towards bank charges on 04-10-2026.Available balance: Rs.232771.48-PNB
+   Peak SMS: 25/08/2026, 05:30:00
+   A/c X2733 debited INR 60.00 Dt 25-08-26 16:35:24 to Anil Kumar thru UPI:832098085625.Bal INR 235393.79 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#182 | Last Avl Rs 2,28,111.39 | Peak Rs 9,54,469.79
+   Firebase: https://sjsksjs-319ea-default-rtdb.firebaseio.com
+   Device: 3b51241b05922303 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 20/11/2026, 08:48:58 | BP-HDFCBK-S
+   UPDATE: INR 10,000.00 debited from HDFC Bank XX4344 on 20-NOV-26. Info: ACH D- BD-MIRAE MF-TTAF15885265. Avl bal:INR 2,28,111.39
+   Peak SMS: 27/07/2026, 19:26:27
+   Dear Customer,
+Your CD A/c *7615 is credited for Rs. 875000.00 vide Chq No. 113232 on 27-07-2026 at 19:26:19 by clearing. Available Balance is Rs. 954469.79. -Union Bank of India
+
+#183 | Last Avl Rs 2,27,614.93 | Peak Rs 3,81,956.43
+   Firebase: https://hindimal-default-rtdb.firebaseio.com
+   Device: d3562a2b2b4c8ebd | Phone: — | UPI PIN: NO
+   Last SMS (IST): 12/11/2026, 12:35:49 | AX-JSKBRT-S
+   Your Account XXXXX11740 credited by Rs 80000.00 CR on 12/11/2026 at 12:35:37.Available balance is Rs. 227614.93 CR JSKBRT 00012
+   Peak SMS: 09/10/2023, 05:30:00
+   Your Account XXXXX11740 credited by Rs 4573.77 CR on 09/10/2023 at 17:26:49.Available balance is Rs. 381956.43 CR JSKBRT 00012
+
+#184 | Last Avl Rs 2,24,857.51 | Peak Rs 2,39,952.51
+   Firebase: https://madan-4a37e-default-rtdb.firebaseio.com
+   Device: 717848d51c46efc8 | Phone: 9102045702 | UPI PIN: NO
+   Last SMS (IST): 22/07/2026, 05:30:00 | JM-BOIIND-S
+   BOI -  Rs.500.00 Credited to your Ac XX1645 on 22-07-26 by UPI ref No.620333600001.Avl Bal 224857.51
+   Peak SMS: 17/07/2026, 05:30:00
+   BOI -  Rs 2000.00 has been Credited in Your Account XX1645 By BC ON 17-07-2026.Available Balance 239952.51
+
+#185 | Last Avl Rs 2,22,653.29 | Peak Rs 7,21,169.29
+   Firebase: https://rajeshraj-3fff5-default-rtdb.firebaseio.com
+   Device: fd71802f17e77646 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/10/2026, 05:30:00 | AX-CBSSBI-S
+   Your A/C XXXXX783358 Debited INR 25,000.00 on 02/10/26 -Transferred to Constable STANZINK. Avl Balance INR 2,22,653.29-SBI
+   Peak SMS: 26/05/2026, 05:30:00
+   Your A/C XXXXX783358 has credit for C26100962226TA PAYMENT S0526 C of Rs 17,313.00 on 26/05/26. Avl Bal Rs 7,21,169.29.-SBI
+
+#186 | Last Avl Rs 2,22,198.83 | Peak Rs 2,22,198.83
+   Firebase: https://raju-aa1fa-default-rtdb.firebaseio.com
+   Device: e365b1c9422af6db | Phone: +917654616328 | UPI PIN: NO
+   Last SMS (IST): 19/08/2025, 05:30:00 | JM-UNIONB-S
+   A/c *1359 Credited for Rs.2000.00 on 19-08-2025 20:54:18 by Mob Bk Rev Tran ref no 829076415099 Avl Bal Rs.222198.83 -Union Bank of India
+
+#187 | Last Avl Rs 2,21,837.14 | Peak Rs 2,21,837.14
+   Firebase: https://sk-admin-v12-default-rtdb.firebaseio.com
+   Device: 199cd3b08c2d6864 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 08:02:05 | AD-JKBANK-S
+   A/C XX03186 Credited by INR 1394 at 07:59 by NEFT-ZEPTO LTD FORMERLY KN.A/C Bal is INR 221837.14 Cr, Available Bal is INR 221837.14 Cr JK BANK.
+
+#188 | Last Avl Rs 2,21,618.76 | Peak Rs 2,21,618.76
+   Firebase: https://cust41-default-rtdb.firebaseio.com
+   Device: 822672115433b7e2 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 13:54:32 | BP-ICICIT-S
+   ICICI Bank Acc XX434 debited Rs. 50,000.00 on 01-Dec-26 InfoBIL*NEFT*IN12.Avl Bal Rs. 2,21,618.76.To dispute call 18002662 or SMS BLOCK 434 to 9215676766
+
+#189 | Last Avl Rs 2,19,349.24 | Peak Rs 2,19,349.24
+   Firebase: https://kajal-9500b-default-rtdb.firebaseio.com
+   Device: bfb70d50a3aa2051 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 10:37:45 | BT-SLCBNK-T
+   Rs. 676 received in slice A/c xx0422 on 02-Dec-26 from SADANAN BEHERA via UPI (Ref ID: 339546109207). Avl. Bal. Rs. 2,19,349.24 - slice
+
+#190 | Last Avl Rs 2,17,942.85 | Peak Rs 2,21,115.85
+   Firebase: https://noga-945d5-default-rtdb.firebaseio.com
+   Device: 7e85e7d88e590931 | Phone: 918638283867 | UPI PIN: NO
+   Last SMS (IST): 26/08/2026, 05:30:00 | JD-ATMSBI-S
+   Dear SBI Customer, Rs.9500 withdrawn at SBI ATM S5NM018533621 from A/cX6348 on 26Aug26 Transaction Number 7066. Available Balance Rs.217942.85. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 30/03/2026, 05:30:00
+   Dear SBI Customer, Rs.10000 withdrawn at KTB ATM KBNA2070 from A/cX6348 on 30Mar26 Transaction Number 608920420245. Available Balance Rs.221115.85. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#191 | Last Avl Rs 2,16,358.33 | Peak Rs 2,16,358.33
+   Firebase: https://jana-770ea-default-rtdb.firebaseio.com
+   Device: f450a33e1613f1cf | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 08:59:04 | VK-PSBANK-S
+   PSB000000005200474
+A/c No **7487 Credited with Rs 1500--UPI/CR/133629553298/SINDUJA MANOHARAN/HDFC/5010 (CLR BAL 216358.33CR)(02-12-2026 08:58:59)-Punjab&Sind Bank
+
+#192 | Last Avl Rs 2,16,208 | Peak Rs 2,16,208
+   Firebase: https://amisha-das-default-rtdb.firebaseio.com
+   Device: 6bf376149becdbcc | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 11:01:37 | AX-CBSSBI-S
+   Your A/C XXXXX974957 Credited INR 2,18,000.00 on 01/12/26 -Deposit by transfer from ADARSA SHG BISHALKHI. Avl Bal INR 2,16,208.00-SBI
+
+#193 | Last Avl Rs 2,15,054.32 | Peak Rs 4,24,016.81
+   Firebase: https://rajan-65a91-default-rtdb.firebaseio.com
+   Device: 2dac0e13fa8e7542 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 18:01:30 | AX-AXISBK-S
+   INR 20000.00 credited to Axis Bank A/c no. XX582155 on 01-12-2026 18:01:27. Info- BNA-DEPOSIT/AXIS BANK LIMITED/ENET/4656. Avl Bal INR 215054.32.
+   Peak SMS: 17/10/2026, 15:33:49
+   Your UCO Bank A/c XX7658 has been Credited with Rs.3,00,000.00 by Transfer.Avl Bal in your A/c is Rs.4,24,016.81.
+
+#194 | Last Avl Rs 2,12,736.15 | Peak Rs 2,66,089.23
+   Firebase: https://spappa-4b60a-default-rtdb.firebaseio.com
+   Device: 9def7cd04a5d5962 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 19:26:15 | AD-JKBANK-S
+   A/C XX00384 debited by INR 420 at 19:23 by mTFR/9906742344/ZAHID HUSS.Bal INR 212736.15 Cr.To dispute,call 18008902122 or SMS BLOCK 00384 to 8657973208.JK BANK
+   Peak SMS: 30/05/2026, 20:50:14
+   A/C XX00384 Credited by INR 6000 at 20:47 by mTFR/8825057873/MOHAMMAD I.A/C Bal is INR 6180.35 Cr, Available Bal is INR 266089.23 Cr JK BANK.
+
+#195 | Last Avl Rs 2,11,625.17 | Peak Rs 3,14,962.17
+   Firebase: https://yellow-a9b25-default-rtdb.firebaseio.com
+   Device: 289808fc3fac2e28 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 01:42:41 | VA-PNBSMS-S
+   Ac XX8013 Credited with Rs.1350.00,30-11-2026 01:32:59 thru NEFT from YESAQ633400E1991/PAYTM PAYMENTS SERVIC. Aval Bal 211625.17 CR Helpline 18001800/18002021-PNB
+   Peak SMS: 11/11/2026, 08:21:37
+   Ac XX8013 Debited with Rs.5000.00, 11-11-2026 08:14:27. Aval Bal Rs.314962.17 CR. Helpline 18001800/18002021-PNB
+
+#196 | Last Avl Rs 2,10,568.75 | Peak Rs 2,10,568.75
+   Firebase: https://rbl-bank-18675-default-rtdb.firebaseio.com
+   Device: c79a0aea0f3946c3 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 13:48:00 | VA-CBSSBI-S
+   Dear Customer, Your A/C XXXXX756554 has a debit by transfer of Rs 20,769.00 on 02/12/26. Avl Bal Rs 2,10,568.75.-SBI
+
+#197 | Last Avl Rs 2,10,072.12 | Peak Rs 2,10,072.12
+   Firebase: https://deepak-66828-default-rtdb.firebaseio.com
+   Device: f982d7278f61a900 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 13:44:44 | AX-CBSSBI-S
+   Your A/C XXXXX077877 has credit for DEPOSITE TO SHG CC ACCOUNT of Rs 6,620.00 on 30/11/26. Avl Bal Rs 2,10,072.12.-SBI
+
+#198 | Last Avl Rs 2,09,879.31 | Peak Rs 2,09,879.31
+   Firebase: https://rkhdhdhd-35c83-default-rtdb.firebaseio.com
+   Device: f3bf0a74db9e78c1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 07/11/2026, 11:16:15 | JM-UNIONB-S
+   Dear Customer, your A/c XXXX**12990 is credited with Rs. 3200.00 on 07-11-2026 at 11:10:51 via NACH Credit from Credit Through PFMS PFM. Available Balance: Rs. 209879.31. -Union Bank of India.
+
+#199 | Last Avl Rs 2,07,648.1 | Peak Rs 3,07,672.1
+   Firebase: https://nanduchachu-4de9a-default-rtdb.firebaseio.com
+   Device: 896614aa653376aa | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:45:31 | AD-FEDBNK-T
+   Debited Rs 24 from a/c XX4238 on 01DEC2026 16:44:52.Bal Rs 207648.1.Not you?Call 18004251199 -Federal Bank
+   Peak SMS: 01/12/2026, 10:47:22
+   Debited Rs 40000 from a/c XX4238 on 01DEC2026 10:47:10.Bal Rs 307672.1.Not you?Call 18004251199 -Federal Bank
+
+#200 | Last Avl Rs 2,04,815.77 | Peak Rs 3,22,937.01
+   Firebase: https://qqqqq-17369-default-rtdb.firebaseio.com
+   Device: 7f18f0614397766c | Phone: — | UPI PIN: NO
+   Last SMS (IST): 10/11/2026, 13:24:53 | AX-CBSSBI-S
+   Your AC XXXXX199011 Credited INR 2,000.00 on 10/11/26 -REVERSE ATM WDL. Avl Bal INR 2,04,815.77.-SBI
+   Peak SMS: 12/10/2026, 09:09:59
+   Your A/C XXXXX199011 Debited INR 10,000.00 on 12/10/26 -Transferred to SAVE SOLUTIONS PVT L. Avl Balance INR 3,22,937.01-SBI
+
+#201 | Last Avl Rs 2,04,570.71 | Peak Rs 2,04,570.71
+   Firebase: https://rahul-92444-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: c647c0cdd4f8863c | Phone: 7983241734 | UPI PIN: NO
+   Last SMS (IST): 25/11/2026, 05:30:00 | VD-UPGBX-T
+   Rs.50000.00 is Credited to A/c ...2639 on 25-11-2026 15:03:16(Clear Bal Rs.204570.71)-UPGB
+
+#202 | Last Avl Rs 2,03,333 | Peak Rs 2,05,442
+   Firebase: https://ro999i13-default-rtdb.firebaseio.com
+   Device: c56e121bd1236ef5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 24/09/2026, 10:42:45 | JK-PNBSMS-S
+   Ac XX3041 Debited with Rs.6000.00, 24-09-2026 10:37:46. Aval Bal Rs.203333.00 CR. Helpline 18001800/18002021-PNB
+   Peak SMS: 03/09/2026, 05:30:00
+   A/c X3041 credited for INR 10000.00 on 03-09-26 08:03:22 by JAI  CHAND thru UPI.AvlBal INR 205442.00(UPI:624697720869).-PNB
+
+#203 | Last Avl Rs 2,03,162 | Peak Rs 2,03,162
+   Firebase: https://rajkumar-df47b-default-rtdb.firebaseio.com
+   Device: 345fa85bf37743b4 | Phone: 916003329101 | UPI PIN: NO
+   Last SMS (IST): 24/09/2026, 16:41:51 | VM-AGBCBS-S
+   Ac XXXXXXXX43005 Credited with Rs.12690.00,24-09-2026 16:31:45 . Aval Bal Rs 203162.00 CR-AGVB
+
+#204 | Last Avl Rs 2,02,691.28 | Peak Rs 4,02,927.28
+   Firebase: https://gvyp-17416-default-rtdb.firebaseio.com
+   Device: e0ae47f17c8f9985 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 10:04:06 | JK-CANBNK-S
+   An amount of INR 236.00 has been DEBITED to your account XXXX6412 on 02/12/2026 towards cash handling service charges. Total Avail. bal INR 2,02,691.28. - Canara Bank
+   Peak SMS: 25/11/2026, 18:48:03
+   An amount of INR 4,00,000.00 has been credited to XXXX6412 on 25/11/2026 towards NEFT by Sender MUKAN SINGH, IFSC PUNB0015910, Sender A/c XXXX7913, PUNJAB NATIONAL BANK, SITAPU, UTR PUNBS26329221907, Total Avail. Bal INR 402927.28- Canara Bank
+
+#205 | Last Avl Rs 2,02,187.65 | Peak Rs 2,02,187.65
+   Firebase: https://sumanalax5-default-rtdb.firebaseio.com
+   Device: 7a429957b214207e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/10/2026, 23:20:50 | JM-BOIIND-S
+   BOI -  Rs.10.00 Credited to your Ac XX0795 on 27-10-26 by UPI ref No.714018764050.Avl Bal 202187.65
+
+#206 | Last Avl Rs 2,01,448.9 | Peak Rs 2,79,921.78
+   Firebase: https://raju-2b5b5-default-rtdb.firebaseio.com
+   Device: 668766c28fb3392d | Phone: +918112424511 | UPI PIN: 123458
+   Last SMS (IST): 28/10/2026, 19:11:15 | VA-PNBSMS-S
+   A/c X2338 debited INR 9.99 Dt 28-10-26 19:11:10 to Fatteh Bahadur thru UPI:630119100403.Bal INR 201448.90 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+   Peak SMS: 22/10/2026, 05:30:00
+   A/c X2338 credited for INR 3000.00 on 22-10-26 17:57:51 by SHADAB  ALAM thru UPI.AvlBal INR 279921.78(UPI:666106127487).-PNB
+
+#207 | Last Avl Rs 2,00,000 | Peak Rs 2,47,151.99
+   Firebase: https://koinhiaona-default-rtdb.firebaseio.com
+   Device: 5c1e8805850e4971 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/04/2026, 12:51:50 | VA-CBSSBI-S
+   Your A/C XXXXX071919 Credited INR 2,00,000.00 on 02/04/26 -Deposit by transfer from Mr. VANLALHRUAITLU. Avl Bal INR 2,00,000.00-SBI
+   Peak SMS: 02/04/2026, 12:43:55
+   Your A/C XXXXX172189 Credited INR 2,14,071.00 on 02/04/26 -Deposit by transfer from Mr. VANLALHRUAITLU. Avl Bal INR 2,47,151.99-SBI
+
+#208 | Last Avl Rs 1,99,888.45 | Peak Rs 4,69,978.45
+   Firebase: https://repokuku-7a542-default-rtdb.firebaseio.com
+   Device: 2d7715030d4e9566 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 15/11/2026, 16:06:11 | AD-HDFCBK-S
+   Withdrawn Rs.20000 From HDFC Bank Card x3775 At BAPOLI BRANCH ATM On 2026-11-15:16:06:03 Bal Rs.199888.45 Not You? Call 18002586161/SMS BLOCK DC  3775 to 7308080808
+   Peak SMS: 03/11/2026, 16:38:56
+   Withdrawn Rs.20000 From HDFC Bank Card x3775 At BAPOLI BRANCH ATM On 2026-11-03:16:38:49 Bal Rs.469978.45 Not You? Call 18002586161/SMS BLOCK DC  3775 to 7308080808
+
+#209 | Last Avl Rs 1,96,955.04 | Peak Rs 1,96,955.04
+   Firebase: https://momoragdako-default-rtdb.firebaseio.com
+   Device: 6e6cc3f8eea21c88 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 19/06/2026, 13:56:53 | VA-CANBNK-S
+   An amount of INR 1,80,000.00 has been CREDITED to your account XXXXX72963 on 19/06/2026 towards Fund Transfer. Total Avail.bal INR 1,96,955.04. - Canara Bank
+
+#210 | Last Avl Rs 1,95,517.25 | Peak Rs 1,95,517.25
+   Firebase: https://dinesh-b8e59-default-rtdb.firebaseio.com
+   Device: 2dcdc06b4deacec6 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 23/09/2024, 05:30:00 | AD-CBSSBI
+   Your A/C XXXXX516380 Credited INR 21,000.00 on 23/09/24 -Deposited by Cash by SELF. Avl Bal INR 1,95,517.25-SBI
+
+#211 | Last Avl Rs 1,95,080.22 | Peak Rs 2,44,107.72
+   Firebase: https://kunal-84995-default-rtdb.firebaseio.com
+   Device: 0427909a74e47348 | Phone: 6394804581 | UPI PIN: NO
+   Last SMS (IST): 25/11/2026, 05:30:00 | JK-UPGBX-T
+   Rs.10000.00 is Debited to A/c ...6309 on 25-11-2026 15:18:09(Clear Bal Rs.195080.22)-UPGB
+   Peak SMS: 04/04/2026, 05:30:00
+   Rs.219000.00 is Credited to A/c ...6309 on 04-04-2026 16:13:05(Clear Bal Rs.244107.72)-UPGB
+
+#212 | Last Avl Rs 1,91,192.2 | Peak Rs 1,91,192.2
+   Firebase: https://promax-7212f-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: c84ce97c869257df | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/05/2026, 12:21:00 | VM-HDFCBK-S
+   Received!
+INR 1,91,010.00 in HDFC Bank A/c xx6906
+On 30-05-26
+For IMPS -CAPRI GLOBAL CAPITAL LIMITED- 615080677900
+Avl bal INR 1,91,192.20
+
+#213 | Last Avl Rs 1,88,636.63 | Peak Rs 2,19,831.6
+   Firebase: https://huripn-397d3-default-rtdb.firebaseio.com
+   Device: c43e32a8a2152051 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 17/08/2026, 05:30:00 | AX-CBSSBI-S
+   Your A/C XXXXX155160 has credit for UPI/DRC/622913328100/17082026/ of Rs 804.00 on 17/08/26. Avl Bal Rs 1,88,636.63.-SBI
+   Peak SMS: 09/08/2026, 05:30:00
+   Your A/C XXXXX642669 has credit for ITDTAX REFUND 2026-27 AYXPS340 of Rs 7,380.00 on 09/08/26. Avl Bal Rs 2,19,831.60.-SBI
+
+#214 | Last Avl Rs 1,87,880.54 | Peak Rs 5,58,607.04
+   Firebase: https://bandi-6-default-rtdb.firebaseio.com
+   Device: 8ef1000d7e9fc774 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 23/11/2026, 17:37:23 | VA-CBSSBI-S
+   Your A/C XXXXX500572 Debited INR 200.00 on 23/11/26 -Transferred to Miss. RVANLALRUATI. Avl Balance INR 1,87,880.54-SBI
+   Peak SMS: 27/07/2025, 05:30:00
+   Your A/C XXXXX500572 Debited INR 1.00 on 27/07/25 -Transferred to Miss. RVANLALRUATI. Avl Balance INR 5,58,607.04-SBI
+
+#215 | Last Avl Rs 1,87,765.58 | Peak Rs 2,01,371.58
+   Firebase: https://raja-cha-142-default-rtdb.firebaseio.com
+   Device: 3c250aac6c7ba77d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 07:01:07 | JK-BOBSMS-S
+   Rs.682.00 Dr. from A/C XXXXXX0629 and Cr. to paytm-72650807@ptybl. Ref:186432036117. AvlBal:Rs187765.58(2026:12:02 07:01:00). Not you? Call 18005700/5000-BOB
+   Peak SMS: 01/12/2026, 07:01:27
+   Rs.682.00 Dr. from A/C XXXXXX0629 and Cr. to paytm-72650807@ptybl. Ref:186414731199. AvlBal:Rs201371.58(2026:12:01 07:01:19). Not you? Call 18005700/5000-BOB
+
+#216 | Last Avl Rs 1,86,028.1 | Peak Rs 1,86,028.1
+   Firebase: https://pm-kisan-baa3b-default-rtdb.firebaseio.com
+   Device: f84dcd02374d8e5d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 19:49:30 | AX-CBSSBI-S
+   Your A/C XXXXX622567 has credit for BY SALARY of Rs 38,166.00 on 01/12/26. Avl Bal Rs 1,86,028.10.-SBI
+
+#217 | Last Avl Rs 1,84,315.17 | Peak Rs 8,23,296.02
+   Firebase: https://fir-c2b59-default-rtdb.firebaseio.com
+   Device: fe7eeba8835b6b7c | Phone: — | UPI PIN: NO
+   Last SMS (IST): 07/11/2026, 12:33:35 | AX-CBSSBI-S
+   Your AC XXXXX934911 Debited INR 59.00 on 07/11/26 -EXCESS CR IN SB. Avl Bal INR 1,84,315.17.-SBI
+   Peak SMS: 31/08/2026, 05:30:00
+   Your A/C XXXXX141626 Credited INR 1,100.00 on 31/08/26 -Deposit by transfer from S R HALLIGAYATRI P. Avl Bal INR 8,23,296.02-SBI
+
+#218 | Last Avl Rs 1,81,322.67 | Peak Rs 2,01,322.67
+   Firebase: https://mukesh-admin-pnaan-default-rtdb.firebaseio.com
+   Device: ec7aa235f1260fb4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 03/11/2026, 19:47:59 | JD-ATMSBI-S
+   Dear SBI Customer, Rs.10000 withdrawn at SPB ATM SPBR2701 from A/cX7806 on 03Nov26 Transaction Number 630719879322. Available Balance Rs.181322.67. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 03/11/2026, 19:44:42
+   Dear SBI Customer, Rs.10000 withdrawn at SPB ATM SPBR2701 from A/cX7806 on 03Nov26 Transaction Number 630719873445. Available Balance Rs.201322.67. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#219 | Last Avl Rs 1,80,878.28 | Peak Rs 1,80,878.28
+   Firebase: https://ansh-de0d4-default-rtdb.firebaseio.com
+   Device: aed380f1e44443f5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 21:20:55 | JX-UNIONB-S
+   Your SB A/c *1189 Credited for Rs.103872.13 on 01-12-2026 21:18:00 by NEFT/ WESTERN COALFIELDS L UTR: IN22633543696961 Avl Bal Rs.180878.28 -Union Bank of India
+
+#220 | Last Avl Rs 1,80,346.42 | Peak Rs 1,90,346.42
+   Firebase: https://puja37-default-rtdb.firebaseio.com
+   Device: 09fbfa699db78eb7 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 17:33:50 | BG-PNBSMS-S
+   A/c XX4732 debited with Rs.10000.00,01-12-2026 17:33:23,RRN633517026319  thru card XX4427 . Out of 5 free txn (3 in Metro) on Non-PNB ATM, you utilized 0-Metro and 2-NonMetro. Chrgs applicable as per policy. Bal Rs.180346.42 CR. If not done, fwd SMS to 9264092640 to block card/call 18001800/18002021-PNB
+   Peak SMS: 01/12/2026, 17:32:52
+   A/c XX4732 debited with Rs.10000.00,01-12-2026 17:32:25,RRN633517025548  thru card XX4427 . Out of 5 free txn (3 in Metro) on Non-PNB ATM, you utilized 0-Metro and 1-NonMetro. Chrgs applicable as per policy. Bal Rs.190346.42 CR. If not done, fwd SMS to 9264092640 to block card/call 18001800/18002021-PNB
+
+#221 | Last Avl Rs 1,79,855 | Peak Rs 1,79,855
+   Firebase: https://rakka-48b36-default-rtdb.firebaseio.com
+   Device: c6e143b2a9998073 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 24/11/2026, 15:42:41 | JD-CBSSBI-S
+   Your A/C XXXXX145096 Credited INR 15,000.00 on 24/11/26 -Deposit by transfer from MADINA JIVIKA SHGK. Avl Bal INR 1,79,855.00-SBI
+
+#222 | Last Avl Rs 1,79,705.36 | Peak Rs 1,93,763.45
+   Firebase: https://bhai-ji-56dea-default-rtdb.firebaseio.com
+   Device: 94fc729a17a47db8 | Phone: 917350054617 | UPI PIN: NO
+   Last SMS (IST): 09/11/2026, 15:16:31 | JX-MAHABK-S
+   BOM Acct xx 5721 credited by INR 5,000.00 on 09-NOV-2026. AVL Bal INR 1,79,705.36.  -Bank of Maharashtra
+   Peak SMS: 30/06/2026, 05:30:00
+   Your Ac No. XXXXXXXXXXX3579 has been credited by INR 123750 On 30-JUN-2026 by Transfer. Your net available balance is INR 193763.45 Info- balbhim vikas su. - KOLHAPUR DCCB
+
+#223 | Last Avl Rs 1,79,193.52 | Peak Rs 1,79,193.52
+   Firebase: https://rohitsharma-88209-default-rtdb.firebaseio.com
+   Device: 51044334f7fd4b4c | Phone: — | UPI PIN: NO
+   Last SMS (IST): 17/11/2026, 11:11:21 | AD-CBSSBI-S
+   Your A/C XXXXX755161 Debited INR 25,000.00 on 17/11/26 -Transferred to NICT TECHNOLOGIES PR. Avl Balance INR 1,79,193.52-SBI
+
+#224 | Last Avl Rs 1,78,820.96 | Peak Rs 1,78,820.96
+   Firebase: https://abhay-b8de2-default-rtdb.firebaseio.com
+   Device: 1d4ffe67996adaed | Phone: — | UPI PIN: NO
+   Last SMS (IST): 04/04/2026, 21:54:47 | AD-CBSSBI-S
+   Your A/C XXXXX740093 has credit for UPI/DRC/674771467463/01042026/ of Rs 2,770.00 on 04/04/26. Avl Bal Rs 1,78,820.96.-SBI
+
+#225 | Last Avl Rs 1,77,444.95 | Peak Rs 1,88,516.2
+   Firebase: https://sanjeet-b26e1-default-rtdb.firebaseio.com
+   Device: 35da77b3b4275ff2 | Phone: +919027932278 | UPI PIN: NO
+   Last SMS (IST): 09/04/2026, 05:30:00 | VA-CBSSBI-S
+   Your A/C XXXXX159244 Credited INR 1,87,000.00 on 09/04/26 -Deposited by Cash by SELF. Avl Bal INR 1,77,444.95-SBI
+   Peak SMS: 07/04/2025, 05:30:00
+   Your A/C XXXXX159244 Credited INR 1,85,500.00 on 07/04/25 -Deposited by Cash by SELF. Avl Bal INR 1,88,516.20-SBI
+
+#226 | Last Avl Rs 1,76,984.57 | Peak Rs 4,29,297.99
+   Firebase: https://mexx-f4944-default-rtdb.firebaseio.com
+   Device: a3055704c40d8d3d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 25/11/2026, 16:08:14 | AD-CBSSBI-S
+   Your A/C XXXXX305387 Credited INR 55,460.00 on 25/11/26 -Deposited by Cash by SELF. Avl Bal INR 1,76,984.57-SBI
+   Peak SMS: 29/10/2026, 17:08:04
+   Your A/C XXXXX305387 has credit for UPI/DRC/666895474808/29102026/ of Rs 5,000.00 on 29/10/26. Avl Bal Rs 4,29,297.99.-SBI
+
+#227 | Last Avl Rs 1,76,908.27 | Peak Rs 1,76,908.27
+   Firebase: https://abhay-583d6-default-rtdb.firebaseio.com
+   Device: d3baa049d563611b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 12:48:02 | JX-CBSSBI-S
+   Your AC XXXXX572987 Debited INR 1,50,000.00 on 01/12/26 -Towards cash payment by Cheque No.532682. Avl Bal INR 1,76,908.27-SBI
+
+#228 | Last Avl Rs 1,75,724.16 | Peak Rs 1,75,724.16
+   Firebase: https://pande-new-90-default-rtdb.firebaseio.com
+   Device: f20e52ec49401cbd | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 11:15:22 | VM-BGBSMS-T
+   BGB: Ac XXXXXXXX109876 Debited with Rs.20000.00,30-11-2026 11:15:02. Aval Bal Rs.175724.16 CR. Helpline 18001807777
+
+#229 | Last Avl Rs 1,73,974.52 | Peak Rs 2,36,943.52
+   Firebase: https://suraj-18f60-default-rtdb.firebaseio.com
+   Device: 08457eb399310257 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 28/06/2026, 05:30:00 | JX-ZSBKAN-S
+   Dear Customer, Your A/C 022330 has been credited by Rs. 170000.00 by TX. Available balance in your account is Rs. 173974.52 as on 28/06/2026 18:16. District Cooperative Bank limited Kanpur
+   Peak SMS: 30/03/2026, 05:30:00
+   Dear Customer, Your A/C 022330 has been credited by Rs. 60000.00 by TX. Available balance in your account is Rs. 236943.52 as on 30/03/2026 19:50. District Cooperative Bank limited Kanpur
+
+#230 | Last Avl Rs 1,72,998.78 | Peak Rs 1,72,998.78
+   Firebase: https://laxmi4755-d4c8d-default-rtdb.firebaseio.com
+   Device: 93ad1f76c1b80e0d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 06/11/2026, 05:30:00 | AD-CBSSBI-S
+   Your A/C XXXXX553592 has credit for CKP SERDAARR202607202610 of Rs 2,570.00 on 06/11/26. Avl Bal Rs 1,72,998.78.-SBI
+
+#231 | Last Avl Rs 1,72,586.36 | Peak Rs 2,38,815.16
+   Firebase: https://suraj-bbf30-default-rtdb.firebaseio.com
+   Device: 32c2931e39d9873b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 29/11/2026, 19:18:46 | JK-IDBIBK-S
+   Dear Customer, Acct XX350 is credited with Rs 400.00 on 29-Nov-26 from DIBIKA DAIMARY. UPI:133517630317 Avl Bal Rs 172586.36-IDBI Bank
+   Peak SMS: 17/11/2026, 10:00:37
+   IDBI Bank Acct XX350 debited for Rs 20.00 on 17-Nov-26; Bal Rs 238815.16 TOSHESH DUTT credited. UPI:132965123858. To Block UPI send SMS UPIBLOCK <Mob. No> to 07799726511  or call 18002094324-IDBI Bank
+
+#232 | Last Avl Rs 1,72,347 | Peak Rs 1,72,347
+   Firebase: https://tajkum-3389e-default-rtdb.firebaseio.com
+   Device: e5f34737cd3512e2 | Phone: Unknown | UPI PIN: NO
+   Last SMS (IST): 24/08/2026, 14:19:52 | VM-AGBCBS-S
+   Ac XXXXXXXX10376 Debited with Rs.5000.00,24-08-2026 14:19:44. Aval Bal Rs.172347.00 CR. Helpline 18001807777-AGVB
+
+#233 | Last Avl Rs 1,69,453.92 | Peak Rs 1,69,453.92
+   Firebase: https://kapil-c9eca-default-rtdb.firebaseio.com
+   Device: 94852bb578d9a644 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 12:53:52 | AX-CANBNK-S
+   INR 50,000.00 DEBITED to A/c XXX063 on 01/12/2026 towards Cheque Withdrawal. Total Avail.bal INR 1,69,453.92. - Canara Bank
+
+#234 | Last Avl Rs 1,69,275.9 | Peak Rs 1,97,011.9
+   Firebase: https://mukud-500d8-default-rtdb.firebaseio.com
+   Device: ccfc371d6560cfd3 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 07:30:42 | VM-BGBSMS-T
+   BGB: Ac XXXXXXXX153445 Credited with Rs.2098.00,02-12-2026 07:29:49. Aval Bal Rs.169275.90 CR. Helpline 18001807777
+   Peak SMS: 18/10/2026, 05:30:00
+   Your a/c no. XXXXXXXX3445 is debited for Rs.120.00 on 18-10-26 16:52:20  (UPI Ref no 137431927538). Aval Bal Rs. 1,97,011.90 -BGB
+
+#235 | Last Avl Rs 1,69,161.51 | Peak Rs 7,94,787.73
+   Firebase: https://yellow-c0b2e-default-rtdb.firebaseio.com
+   Device: d875cb5c69ece40a | Phone: +919099387161 | UPI PIN: NO
+   Last SMS (IST): 25/09/2026, 13:27:56 | VM-BOBSMS-S
+   Rs.20000.00 Dr. from A/C XXXXXX1823 and Cr. to 9081105492@ybl. Ref:626835107540. AvlBal:Rs169161.51(2026:09:25 01:27:50). Not you? Call 18005700/5000-BOB
+   Peak SMS: 30/01/2026, 05:30:00
+   Update! INR 1,00,000.00 deposited in HDFC Bank A/c XX7161 on 30-JAN-26 for Cash Deposit by - SELF - OLD CIVIL COURT ROAD BRANCH.Avl bal INR 7,94,787.73. Cheque deposits in A/C are subject to clearing
+
+#236 | Last Avl Rs 1,69,151 | Peak Rs 1,69,151
+   Firebase: https://blessedtomoney-f3940-default-rtdb.firebaseio.com
+   Device: 5f973b08846c50b5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 05/10/2026, 16:42:14 | JX-CBSSBI-S
+   Your A/C XXXXX244615 Credited INR 39,228.00 on 05/10/26 -Deposit by transfer from Mr. JAY SHANTILAL PA. Avl Bal INR 1,69,151.00-SBI
+
+#237 | Last Avl Rs 1,69,045.68 | Peak Rs 2,36,270.99
+   Firebase: https://fir-c62bd-default-rtdb.firebaseio.com
+   Device: 6ed98b39d57a5145 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 04:21:57 | VM-IDBIBK-S
+   IDBI Bank Acct XX371 debited for Rs 503.00 on 30-Nov-26; Bal Rs 169045.68 Bharat Connect  credited. UPI:696375034010. To Block UPI send SMS UPIBLOCK <Mob. No> to 07799726511  or call 18002094324-IDBI Bank
+   Peak SMS: 30/01/2026, 05:30:00
+   IDBI Bank Acct XX371 debited for Rs 270.00 on 30-Jan-26; Bal Rs 236270.99 RANGJI credited. UPI:850102114889. To Block UPI send SMS UPIBLOCK <Mob. No> to 07799000298 or call 18002094324-IDBI Bank
+
+#238 | Last Avl Rs 1,67,390.36 | Peak Rs 15,00,000
+   Firebase: https://baji-8a67b-default-rtdb.firebaseio.com
+   Device: 75ea6e125de64b04 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 28/10/2026, 10:54:26 | AD-CBSSBI-S
+   Your A/C XXXXX743077 has credit for BY PEN OCT,26  TDS000000  PEN of Rs 39,547.00 on 28/10/26. Avl Bal Rs 1,67,390.36.-SBI
+   Peak SMS: 03/11/2025, 05:30:00
+   Your A/C XXXXX668252 Credited INR 15,00,000.00 on 03/11/25 -Deposit by transfer from Mr. BABUSABDALAVAY. Avl Bal INR 15,00,000.00-SBI
+
+#239 | Last Avl Rs 1,66,720.74 | Peak Rs 5,57,487.77
+   Firebase: https://yogeshchor-46474-default-rtdb.firebaseio.com
+   Device: 624b3c8d7b82ba1e | Phone: 919495048425 | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:20:00 | VM-FEDBNK-T
+   Debited Rs 1740.00 from a/c X2137 on 01Dec26 16:19 via UPI to BEJOY V. Ref 633584956880.Bal Rs 166720.74. Not you?Call 18004251199 -Federal Bank
+   Peak SMS: 02/09/2026, 05:30:00
+   Debited Rs 230.00 from a/c X2137 on 02Sep26 18:07 via UPI to PONMANKAL FU. Ref 661197135151.Bal Rs 557487.77. Not you?Call 18004251199 -Federal Bank
+
+#240 | Last Avl Rs 1,66,498.66 | Peak Rs 1,77,035.54
+   Firebase: https://fir-9c04c-default-rtdb.firebaseio.com
+   Device: e49430b911067ed0 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 17:20:45 | BP-ICICIT-S
+   ICICI Bank Account XX068 credited:Rs. 73,002.00 on 30-Nov-26. Info NEFT-HDFCH01436320127-TAFE M. Available Balance is Rs. 1,66,498.66.
+   Peak SMS: 31/10/2026, 18:05:32
+   ICICI Bank Account XX068 credited:Rs. 1,00,610.00 on 31-Oct-26. Info NEFT-HDFCH01368204384-TAFE M. Available Balance is Rs. 1,77,035.54.
+
+#241 | Last Avl Rs 1,66,289.69 | Peak Rs 1,66,289.69
+   Firebase: https://mukesh-da-default-rtdb.firebaseio.com
+   Device: 1d92f481232200e6 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:45:01 | VA-PNBSMS-S
+   A/c X7790 debited INR 300.90 Dt 02-12-26 11:44:43 to Euronet Service thru UPI:633639027821.Bal INR 166289.69 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#242 | Last Avl Rs 1,65,422.55 | Peak Rs 1,65,422.55
+   Firebase: https://pamuuu-1cb45-default-rtdb.firebaseio.com
+   Device: 36d9286427073e5c | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/11/2026, 11:26:06 | AX-CUBANK-S
+   Savings No XXXXXXXX58 debited with INR 1000.00 towards TO ATM WDL:RR NO:633111542788:STS8029 -KONDAPUR DERABAD TGIN on 27-NOV-2026.Avl Bal 165422.55
+
+#243 | Last Avl Rs 1,64,719.1 | Peak Rs 11,19,651.67
+   Firebase: https://mutthebhai-28724-default-rtdb.firebaseio.com
+   Device: tnhd-ydki-smeh-209h | Phone: — | UPI PIN: NO
+   Last SMS (IST): 17/08/2026, 17:20:04 | BT-ICICIT-S
+   ICICI Bank Acc XX060 debited Rs. 5,000.00 on 17-Aug-26 NFS*CASH WDL*. Avb Bal Rs. 1,64,719.10. To dispute Call 18002662 or SMS BLOCK 060 to 9215676766 .
+   Peak SMS: 22/06/2025, 17:46:05
+   ICICI Bank Acc XX478 debited Rs. 3,000.00 on 22-Jun-25 NFS*CASH WDL*. Avb Bal Rs. 11,19,651.67. To dispute Call 18002662 or SMS BLOCK 478 to 9215676766 .
+
+#244 | Last Avl Rs 1,63,727 | Peak Rs 1,63,727
+   Firebase: https://vishnu-cha-174-default-rtdb.firebaseio.com
+   Device: 19eea9d6e740fa1f | Phone: — | UPI PIN: NO
+   Last SMS (IST): 05/11/2026, 10:31:05 | VM-BOINJG-T
+   BOI-MPGB-Rs 2600.00 has been Credited(TRF) in your account XX0025 on 05-11-2026. Avail Bal 163727.00
+
+#245 | Last Avl Rs 1,62,073.69 | Peak Rs 3,92,233.37
+   Firebase: https://good-demo-default-rtdb.firebaseio.com
+   Device: ef3adc84f43d42b2 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:10:08 | VD-UPGBX-T
+   Rs.103000.00 is Debited to A/c ...8623 on 01-12-2026 15:40:56(Clear Bal Rs.162073.69) at AHIMANE Branch-UPGB
+   Peak SMS: 29/11/2026, 12:35:45
+   Rs.101393.20 is Credited to A/c ...0276 on 29-11-2026 12:10:56(Clear Bal Rs.392233.37) at RAEBARELI Branch-UPGB
+
+#246 | Last Avl Rs 1,61,792.16 | Peak Rs 1,61,792.16
+   Firebase: https://realme-admin-bb54a-default-rtdb.firebaseio.com
+   Device: 686766f425b34122 | Phone: +918294298845 | UPI PIN: NO
+   Last SMS (IST): 06/07/2026, 13:05:06 | VK-BOIIND-S
+   BOI -  Rs 850.00 Credited in your Ac XX5467 on 06-07-2026 By NEFTINWARD RBISH00703262131/GOBHSPARSHBR4 .Avl Bal 161792.16
+
+#247 | Last Avl Rs 1,60,943.49 | Peak Rs 2,62,246.72
+   Firebase: https://apk-panel-rto-src-default-rtdb.firebaseio.com
+   Device: a1d184b9e41d3813 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/10/2026, 20:01:53 | JM-HDFCBK-S
+   Update! INR 1,04,083.00 deposited in HDFC Bank A/c XX9674 on 30-OCT-26 for ACH C- Payment from EPFO fo-CMP000000016.Avl bal INR 1,60,943.49. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 07/10/2026, 12:38:52
+   Update! INR 60,020.00 deposited in HDFC Bank A/c XX9674 on 07-OCT-26 for NEFT Cr-ICIC0SF0002-JAI SAI RAM TRADERS-JITENDRAJI-INXXXXXXXXXX7377.Avl bal INR 2,62,246.72. Cheque deposits in A/C are subject to clearing
+
+#248 | Last Avl Rs 1,60,920 | Peak Rs 1,60,920
+   Firebase: https://kumar-a45b1-default-rtdb.firebaseio.com
+   Device: 4d109bf7c500c617 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:00:41 | VM-RCBRNG-S
+   Your A/c No XXXX7419 has been Debited with Rs.  15000.00 on A/C of Cash Withdrawal on 02-12-2026.Avl Balance is Rs. 160920 RCBRNG, RANIGANJ
+
+#249 | Last Avl Rs 1,59,882 | Peak Rs 1,59,882
+   Firebase: https://ek-baar-choro-ke-name-default-rtdb.firebaseio.com
+   Device: 95ca397dd7f922e1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 08/07/2025, 05:30:00 | AX-CANBNK-S
+   An amount of INR 1,60,000.00 has been CREDITED to your account XXX839 on 08/07/2025 towards Fund Transfer. Total Avail.bal INR 1,59,882.00. - Canara Bank
+
+#250 | Last Avl Rs 1,59,467.35 | Peak Rs 1,63,807.35
+   Firebase: https://sandee-d500a-default-rtdb.firebaseio.com
+   Device: 2c87e15c7d6d931f | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 07:55:43 | BX-KAGBNK-T
+   Your Account XX7079 is credited with Rs. 600.00. UPI ref no 769276652335 on 30-11-2026 07:55:09.Total available bal is Rs. 159467.35-KARNATAKA GRAMEENA BANK
+   Peak SMS: 20/11/2026, 17:47:23
+   Your Account XX7079 is credited with Rs. 8500.00. UPI ref no 310102720490 on 20-11-2026 17:47:07.Total available bal is Rs. 163807.35-KARNATAKA GRAMEENA BANK
+
+#251 | Last Avl Rs 1,58,782.32 | Peak Rs 1,60,032.32
+   Firebase: https://amit-f34fe-default-rtdb.firebaseio.com
+   Device: 38dbae6ca4dfb88e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 15:39:57 | VM-PNBSMS-S
+   A/c X6374 debited INR 1000.00 Dt 01-12-26 15:29:48 to GAURI PATRA thru UPI:369275177853.Bal INR 158782.32 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+   Peak SMS: 01/12/2026, 14:12:18
+   A/c X6374 debited INR 5000.00 Dt 01-12-26 13:51:26 to MLB SECURITIES thru UPI:905502144410.Bal INR 160032.32 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#252 | Last Avl Rs 1,58,694.14 | Peak Rs 3,01,397.41
+   Firebase: https://kajal-9500b-default-rtdb.firebaseio.com
+   Device: 85b3baeeeb15a7ee | Phone: — | UPI PIN: NO
+   Last SMS (IST): 26/11/2026, 01:43:02 | VA-MAHABK-T
+   Your A/c No xxxx9660 has been credited by Rs. 9,680.00 on 26-NOV-2026 YESB0000001 NEFT YESBN12026112600292264 PAYTM PAYMENTS SERVICE. A/c Bal is Rs. 1,58,694.14CR and AVL Bal is Rs.1,58,694.14-Bank of Maharashtra
+   Peak SMS: 30/05/2026, 05:30:00
+   Your A/c No xxxx9660 has been credited by Rs. 30.00 on 30-MAY-2026 YESB0000001 NEFT YESBN12026053004211863 RESILIENT INNOVATIONS. A/c Bal is Rs. 3,01,397.41CR and AVL Bal is Rs.3,01,397.41-Bank of Maharashtra
+
+#253 | Last Avl Rs 1,58,353.97 | Peak Rs 8,51,919.28
+   Firebase: https://rahul-dd770-default-rtdb.firebaseio.com
+   Device: 00ee5330e088d31a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 07:02:37 | AX-ICICIT-S
+   ICICI Bank Account XX312 credited:Rs. 16,524.00 on 30-Nov-26. Info INF*INFT*046876613811*832154. Available Balance is Rs. 1,58,353.97.
+   Peak SMS: 26/05/2026, 10:54:10
+   Your SB A/c 1206XXXX9536 has been debited for Rs.100000.00 on 26-05-2026. Available Balance INR 851919.28. Bank Official Toll Free Number 1800-2022-505. OGB
+
+#254 | Last Avl Rs 1,57,100.61 | Peak Rs 1,75,130.56
+   Firebase: https://rameshmalviya-958a6-default-rtdb.firebaseio.com
+   Device: 954547eeb76a6c9b | Phone: 919302051067 | UPI PIN: NO
+   Last SMS (IST): 16/11/2026, 14:56:01 | JX-CENTBK-T
+   A/c 2xxxxx2366debited by Rs. 10000.00 at DEEPA  SHU Anuppur    Avl Bal: 157100.61CR. Call 24x7 at 18003030-CBoI
+   Peak SMS: 07/10/2026, 15:03:24
+   A/c 2xxxxx2366debited by Rs. 5000.00 at RAVI DAS C Anuppur    Avl Bal: 175130.56CR. Call 24x7 at 18003030-CBoI
+
+#255 | Last Avl Rs 1,56,690.47 | Peak Rs 2,40,490.47
+   Firebase: https://momoragdako-default-rtdb.firebaseio.com
+   Device: 7f371aab6361a9fd | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 15:42:50 | AX-CBSSBI-S
+   Dear Customer, Your A/C XXXXX014219 has a withdrawal by Cheque of Rs 80,000.00 on 01/12/26. Avl Bal Rs 1,56,690.47.-SBI
+   Peak SMS: 09/11/2026, 17:25:44
+   Your A/C XXXXX014219 Credited INR 6,000.00 on 09/11/26 -Deposit by transfer from FIA TECHNOLOGY SERVI. Avl Bal INR 2,40,490.47-SBI
+
+#256 | Last Avl Rs 1,55,508.21 | Peak Rs 4,71,649.15
+   Firebase: https://new-project-wix-default-rtdb.firebaseio.com
+   Device: 8ab3c79a82d03792 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 12/09/2026, 10:18:44 | JD-ATMSBI-S
+   Dear SBI Customer, Rs.10000 withdrawn at SBI ATM U1BF000278011 from A/cX8030 on 12Sep26 Transaction Number 3005. Available Balance Rs.155508.21. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 17/06/2026, 05:30:00
+   Dear Customer, Your A/C XXXXX028030 has a credit by Transfer of Rs 4,610.00 on 17/06/26 by Bank. Avl Bal Rs 4,71,649.15.-SBI
+
+#257 | Last Avl Rs 1,55,384.59 | Peak Rs 1,55,384.59
+   Firebase: https://suman-4809f-default-rtdb.firebaseio.com
+   Device: 0b1391bf6780127d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 08/09/2026, 05:30:00 | VM-PNBSMS-S
+   Ac XX4622 Credited with Rs.5000.00 08-09-2026 17:57:05  by SANDIPAN thru UPI . Aval Bal Rs.155384.59 CR. (UPI Ref ID:768415641250) -PNB
+
+#258 | Last Avl Rs 1,54,896.11 | Peak Rs 1,54,896.11
+   Firebase: https://sachin-raz-default-rtdb.firebaseio.com
+   Device: 6e5b55d132a94e5e | Phone: 917000702193 | UPI PIN: NO
+   Last SMS (IST): 11/11/2026, 16:02:22 | JM-CBSSBI-S
+   Your A/C XXXXX340426 Credited INR 50.00 on 11/11/26 -Deposited by Cash by SELF. Avl Bal INR 1,54,896.11-SBI
+
+#259 | Last Avl Rs 1,54,780.51 | Peak Rs 1,54,780.51
+   Firebase: https://shadab-giojfv7-fjo-default-rtdb.firebaseio.com
+   Device: 0a0774607fc4b19d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 14/07/2026, 00:46:50 | JD-HDFCBK-S
+   Received!
+INR 37,766.35 in HDFC Bank A/c xx4783
+On 14-07-26
+For IMPS -TRANSFERTO MOBILE FINANCIAL S- 619556640414
+Avl bal INR 1,54,780.51
+
+#260 | Last Avl Rs 1,54,693.3 | Peak Rs 5,11,858.3
+   Firebase: https://hospital-42no-15sep-default-rtdb.firebaseio.com
+   Device: 68654cf3c1cb6cbb | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 21:12:50 | VD-HDFCBK-S
+   Update! INR 7,409.00 deposited in HDFC Bank A/c XX0308 on 30-NOV-26 for EXC PYMT - 4632 XXXX XXXX 6150.Avl bal INR 1,54,693.30. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 27/11/2026, 12:57:13
+   Update! INR 5,00,000.00 deposited in HDFC Bank A/c XX0308 on 27-NOV-26 for RTGS Cr-BARB0KANPAT-PRADEEP KUMAR SINGH-SHIVAM SINGH-BARBR52026112700804158.Avl bal INR 5,11,858.30. Cheque deposits in A/C are subject to clearing
+
+#261 | Last Avl Rs 1,53,772.85 | Peak Rs 1,53,772.85
+   Firebase: https://nenu-8ab83-default-rtdb.firebaseio.com
+   Device: 291a6a8c3fd1e026 | Phone: 9977742893 | UPI PIN: NO
+   Last SMS (IST): 12/10/2026, 05:30:00 | VM-CBSSBI-S
+   Your A/C XXXXX145223 Debited INR 3,000.00 on 12/10/26 -Transferred to SBI GENERAL INSURANC. Avl Balance INR 1,53,772.85-SBI
+
+#262 | Last Avl Rs 1,52,333.33 | Peak Rs 1,52,333.33
+   Firebase: https://bhjkkj-8a51b-default-rtdb.firebaseio.com
+   Device: d6a13769c36a3559 | Phone: — | UPI PIN: 7152
+   Last SMS (IST): 01/12/2026, 22:09:31 | JK-UNIONB-S
+   Your SB A/c *3268 Credited for Rs.32470.00 on 01-12-2026 22:08:52 by NEFT/ Andhra Pradesh Treas UTR: RBISH01062969480 Avl Bal Rs.152333.33 -Union Bank of India
+
+#263 | Last Avl Rs 1,52,061.44 | Peak Rs 2,54,078.68
+   Firebase: https://fir-9c04c-default-rtdb.firebaseio.com
+   Device: 9bda4bf7a1cb9108 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 05/03/2026, 05:30:00 | AX-MAHABK-S
+   BOM Acct xx 3418 debited by INR 236.00 on 05-MAR-2026. AVL Bal INR1,52,061.44 .  -Bank of Maharashtra
+   Peak SMS: 17/12/2025, 05:30:00
+   Your A/c No xx 3418 has been debited by INR   3,000.00 on  17-DEC-2025 via MPB02559 / 08853XXXXXX4347 /35119563396  . A/c No xx 3418  Bal is INR 2,54,078.68  CR and AVL Bal is INR 2,54,078.68-Bank of Maharashtra
+
+#264 | Last Avl Rs 1,51,689.23 | Peak Rs 1,51,689.23
+   Firebase: https://kartoai-default-rtdb.firebaseio.com
+   Device: c1adb7bddb7b365f | Phone: 9457883439 | UPI PIN: NO
+   Last SMS (IST): 15/09/2026, 05:30:00 | BG-CBSSBI-S
+   Chq 141311 for INR 70,000.00 recd in clearing debited from AC XXXXX672264, Avl bal INR 1,51,689.23 - SBI
+
+#265 | Last Avl Rs 1,51,283.7 | Peak Rs 3,32,429.42
+   Firebase: https://samullli-default-rtdb.firebaseio.com
+   Device: b31cc4fc5b4b37ee | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:36:31 | AD-JKBANK-S
+   A/C XX00716 debited by INR 100 at 11:33 by    DC2334851.Bal INR 151283.7 Cr.To dispute,call 18008902122 or SMS BLOCK 00716 to 8657973208.JK BANK
+   Peak SMS: 13/11/2026, 12:33:23
+   A/C XX00716 Credited by INR 330000 at 12:32 by TRF.A/C Bal is INR 332929.42 Cr, Available Bal is INR 332429.42 Cr JK BANK.
+
+#266 | Last Avl Rs 1,51,250.62 | Peak Rs 1,51,250.62
+   Firebase: https://yeshdhhs-51f37-default-rtdb.firebaseio.com
+   Device: 626d4e69030a504a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 04/08/2026, 07:50:00 | AX-CBSSBI-S
+   Your AC XXXXX209544 Credited INR 3,000.00 on 04/08/26 -REVERSE ATM WDL. Avl Bal INR 1,51,250.62.-SBI
+
+#267 | Last Avl Rs 1,51,097 | Peak Rs 1,65,097
+   Firebase: https://kunal-84995-default-rtdb.firebaseio.com
+   Device: f584e6ee10773bef | Phone: — | UPI PIN: NO
+   Last SMS (IST): 13/11/2026, 14:01:49 | AX-JSKBRN-S
+   Your Account XXXXX91316 debited by Rs 14000.00 DR on 13/11/2026 at 14:01:13.Available balance is Rs. 151097.00 CR JSKBRN
+   Peak SMS: 05/11/2026, 09:55:08
+   Your Account XXXXX91316 credited by Rs 1000.00 CR on 05/11/2026 at 09:54:28.Available balance is Rs. 165097.00 CR JSKBRN
+
+#268 | Last Avl Rs 1,50,933.3 | Peak Rs 1,50,933.3
+   Firebase: https://rajjko-default-rtdb.firebaseio.com
+   Device: a7866716120c329d | Phone: 916260596176 | UPI PIN: NO
+   Last SMS (IST): 20/11/2026, 17:12:14 | VM-CGBNTF-S
+   A/C XXXXX69084 had NEFT I/W TXN of RS. 324.00 CR from GOCGSPARSH-CT263-SNP(3975) on 20/11/2026 at 17:11:47, UTR: RBISH01033796001. IFSC: RBIS0GOCGEP. Curr bal Rs. 150933.30. CGB
+
+#269 | Last Avl Rs 1,50,899.94 | Peak Rs 3,55,820.62
+   Firebase: https://ashish-supply-default-rtdb.firebaseio.com
+   Device: 261ba1de6f6321b9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:49:00 | AD-CANBNK-S
+   Dear Customer, Acct XXXX1472 credited with INR 1,000.00 on 02/12/26 from SONU; UPI:633678528111; Bal INR 1,50,899.94-CanaraBank
+   Peak SMS: 19/11/2026, 18:05:03
+   Dear Customer, Acct XXXX1472 credited with INR 800.00 on 19/11/26 from Dharmendra; UPI:270023573987; Bal INR 3,55,820.62-CanaraBank
+
+#270 | Last Avl Rs 1,50,005.83 | Peak Rs 1,50,005.83
+   Firebase: https://hamming2356-default-rtdb.firebaseio.com
+   Device: e0fae0126c0fb8f3 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 14:28:17 | VD-HDFCBK-S
+   Update! INR 1,50,000.00 deposited in HDFC Bank A/c XX3540 on 01-DEC-26 for INSTA JUMBO LOAN0000000000148988237.Avl bal INR 1,50,005.83. Cheque deposits in A/C are subject to clearing
+
+#271 | Last Avl Rs 1,50,000.29 | Peak Rs 1,50,000.29
+   Firebase: https://mutthebhai-28724-default-rtdb.firebaseio.com
+   Device: 3wpg-zpcp-go20-r0rm | Phone: — | UPI PIN: NO
+   Last SMS (IST): 12/10/2026, 13:33:19 | JX-UCOBNK-S
+   Your UCO Bank A/c XX7720 has been Credited with Rs.1,50,000.00 by Cash.Avl Bal in your A/c is Rs.1,50,000.29.
+
+#272 | Last Avl Rs 1,49,987.71 | Peak Rs 1,86,887.71
+   Firebase: https://test-project-6feac-default-rtdb.firebaseio.com
+   Device: f01ae943c8d55397 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 12:18:24 | CP-AUCBNK-S
+   Debited Clg INR 6045.00 In Ac No. 1014XXXX1176 Chq No. 308657 On 02.12.26(12:14:54).Available Balance INR 149987.71 -AUCB
+   Peak SMS: 01/12/2026, 15:41:13
+   Debited Clg INR 16060.00 In Ac No. 1014XXXX1176 Chq No. 308662 On 01.12.26(15:38:17).Available Balance INR 186887.71 -AUCB
+
+#273 | Last Avl Rs 1,49,868.59 | Peak Rs 26,97,090.8
+   Firebase: https://rto05-f8e82-default-rtdb.firebaseio.com
+   Device: 79e8364d96350eda | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 11:40:17 | JK-CBSSBI-S
+   Your A/C XXXXX312784 Debited INR 5,28,938.00 on 01/12/26 -Transferred to Mr. VIRENDERSINGH. Avl Balance INR 1,49,868.59-SBI
+   Peak SMS: 23/03/2026, 14:03:57
+   Chq 200916 for INR 6,50,000.00 recd in clearing debited from AC XXXXX312784, Avl bal INR 26,97,090.80 - SBI
+
+#274 | Last Avl Rs 1,49,085 | Peak Rs 1,50,000
+   Firebase: https://suraj-76be7-default-rtdb.firebaseio.com
+   Device: e4c6b1e3c83b5ac4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 14/10/2026, 05:30:00 | JX-CANBNK-S
+   INR 1,50,000.00 credited to A/c XXX156 on 14/10/2026 towards Fund transfer from SEEMA SHG BETHNI. Total Avail. Bal. INR 1,49,085.00. -Canara Bank
+   Peak SMS: 18/08/2026, 05:30:00
+   INR 354.00 credited to A/c XXX156 on 18/08/2026 towards Fund transfer from SEEMA SHG BETHNI. Total Avail. Bal. INR 1,50,000.00. -Canara Bank
+
+#275 | Last Avl Rs 1,48,603.27 | Peak Rs 1,48,603.27
+   Firebase: https://hhjhdhdh-default-rtdb.firebaseio.com
+   Device: 64082c41804055e6 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 10:20:36 | JK-PNBSMS-S
+   A/c X4953 credited for INR 2000.00 on 01-12-26 10:20:30 by BABLOO KUMAR GU thru UPI.AvlBal INR 148603.27(UPI:973752532237).-PNB
+
+#276 | Last Avl Rs 1,48,528.63 | Peak Rs 1,48,528.63
+   Firebase: https://kejsjsj-181b9-default-rtdb.firebaseio.com
+   Device: e9319403ee7e41ac | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:44:28 | VM-CENTBK-T
+   A/c XX0036 debited by Rs. 302.00 via UPI with Ref No. 750835041683 Total Bal  Rs. 148528.63 Clr Bal  Rs. 148528.63. -CBoI
+
+#277 | Last Avl Rs 1,47,751.44 | Peak Rs 1,47,751.44
+   Firebase: https://apna-mind-default-rtdb.firebaseio.com
+   Device: 0f3d1185ca291109 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 18:35:42 | JD-CANBNK-S
+   INR 1,50,000.00 credited to A/c XXX200 on 01/12/2026 towards Fund transfer from SHIRDISAIBABA PODUPU KALANIIAM. Total Avail. Bal. INR 1,47,751.44. -Canara Bank
+
+#278 | Last Avl Rs 1,47,602.07 | Peak Rs 1,47,602.07
+   Firebase: https://popot-32f2f-default-rtdb.firebaseio.com
+   Device: 201a088132e2ab6b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 06/10/2026, 11:28:10 | VM-HDFCBK-S
+   Update! INR 44,000.00 deposited in HDFC Bank A/c XX5887 on 06-OCT-26 for A2AINT01 - C11565061026112739 - Fund Transfer - XXXXXXXXXX2499 - ROINET SOLUTION PRIVATE LIMITED.Avl bal INR 1,47,602.07. Cheque deposits in A/C are subject to clearing
+
+#279 | Last Avl Rs 1,47,420.27 | Peak Rs 1,66,348.65
+   Firebase: https://kohli-935a2-default-rtdb.firebaseio.com
+   Device: bdb8411e344e3e34 | Phone: 919131572525 | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:47:23 | JX-BOBSMS-S
+   Dear BOB UPI User: Your account is credited with INR 1.00 on 2026-12-02 11:43:21 AM by UPI Ref No 000888620351; AvlBal: Rs147420.27 - BOB
+   Peak SMS: 22/08/2026, 05:30:00
+   Dear BOB UPI User: Your account is credited with INR 70.00 on 2026-08-22 10:05:35 AM by UPI Ref No 623497891796; AvlBal: Rs166348.65 - BOB
+
+#280 | Last Avl Rs 1,44,660.34 | Peak Rs 1,44,660.34
+   Firebase: https://ankit-f4886-default-rtdb.firebaseio.com
+   Device: 72c1eecd5a8f0936 | Phone: 7073762134 | UPI PIN: 1969
+   Last SMS (IST): 30/08/2025, 05:30:00 | JK-BOBSMS-S
+   Dear BOB UPI User: Your account is credited with INR 3600.00 on 2025-08-30 08:58:19 AM by UPI Ref No 260435626753; AvlBal: Rs144660.34 - BOB
+
+#281 | Last Avl Rs 1,43,811.79 | Peak Rs 1,50,053.5
+   Firebase: https://okkkk-ed484-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 70c4ba2eba6d58c7 | Phone: 918770764841 | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:01:29 | AX-BOINJG-T
+   BOI-MPGB-Rs 20000.00 has been Credited(CASH) in your account XX0435 on 02-12-2026. Avail Bal 143811.79
+   Peak SMS: 29/10/2026, 11:43:41
+   Your A/C XXXXX364725 Credited INR 1,50,000.00 on 29/10/26 -Deposit by transfer from NICT TECHNOLOGIES PR. Avl Bal INR 1,50,053.50-SBI
+
+#282 | Last Avl Rs 1,43,802.94 | Peak Rs 1,43,802.94
+   Firebase: https://fir-9c04c-default-rtdb.firebaseio.com
+   Device: 47f10a47070ac0c7 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 13/04/2025, 05:30:00 | JD-CBSSBI
+   Your A/C XXXXX862721 Credited INR 25,000.00 on 13/04/25 -Deposit of Cash at S5NM007095621 CDM. Avl Bal INR 1,43,802.94-SBI
+
+#283 | Last Avl Rs 1,43,077.12 | Peak Rs 1,43,077.12
+   Firebase: https://mr-amit-a1834-default-rtdb.firebaseio.com
+   Device: 83329acf61d7c8d9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 07/11/2026, 12:35:17 | BG-PNBSMS-S
+   Ac XX6826 Credited with Rs.8300.00,07-11-2026 12:34:42 thru NEFT from YESIG63110082178/JAGRAN PRAKASHAN LIMI. Aval Bal 143077.12 CR Helpline 18001800/18002021-PNB
+
+#284 | Last Avl Rs 1,43,051.88 | Peak Rs 1,43,051.88
+   Firebase: https://mstk-2a8d1-default-rtdb.firebaseio.com
+   Device: d9d0c6724ae6d265 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 09:47:55 | AD-JKBANK-S
+   A/C XX00331 debited by INR 7060 at 09:45 by mTFR/9018050426/HILAL   AH.Bal INR 143051.88 Cr.To dispute,call 18008902122 or SMS BLOCK 00331 to 8657973208.JK BANK
+
+#285 | Last Avl Rs 1,42,208.59 | Peak Rs 1,65,755.29
+   Firebase: https://raju-mistiri-default-rtdb.firebaseio.com
+   Device: 4800c5793df47d13 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 19/04/2026, 05:30:00 | VA-PNBSMS-S
+   A/c XX5923 debited with Rs.10000.00,19-04-2026 07:25:04,RRN610907018059  thru card XX7531 . Out of 5 free txn (3 in Metro) on Non-PNB ATM, you utilized 0-Metro and 4-NonMetro. Chrgs applicable as per policy. Bal Rs.142208.59 CR. If not done, fwd SMS to 9264092640 to block card/call 18001800/18002021-PNB
+   Peak SMS: 04/04/2026, 05:30:00
+   Ac XX5923 Credited with Rs.27000.00,04-04-2026 18:02:37 thru NEFT from TMBLH26094410665/L.V. TEXTILES. Aval Bal 165755.29 CR Helpline 18001800/18002021-PNB
+
+#286 | Last Avl Rs 1,41,095.68 | Peak Rs 1,41,095.68
+   Firebase: https://do-admin-301-default-rtdb.firebaseio.com
+   Device: 909311b38faf2121 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 07:35:21 | JD-CBSSBI-S
+   Your A/C XXXXX303464 has credit for C26104365813ALLOW S112605887 A of Rs 26,324.00 on 30/11/26. Avl Bal Rs 1,41,095.68.-SBI
+
+#287 | Last Avl Rs 1,41,000 | Peak Rs 1,50,000
+   Firebase: https://suman-9b6b4-default-rtdb.firebaseio.com
+   Device: e502120d5633f36b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 26/11/2026, 19:59:56 | VM-PNBSMS-S
+   Ac XX1602 Credited with Rs.1200.00 26-11-2026 19:59:45  by Chhavila thru UPI . Aval Bal Rs.141000.00 CR. (UPI Ref ID:319548460683) -PNB
+   Peak SMS: 14/11/2026, 10:57:20
+   Ac XX1602 Credited with Rs.16760.00 14-11-2026 10:57:07  by BHUPENDR thru UPI . Aval Bal Rs.150000.00 CR. (UPI Ref ID:841069273124) -PNB
+
+#288 | Last Avl Rs 1,40,177.76 | Peak Rs 1,77,867.76
+   Firebase: https://okkkk-ed484-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 7ca7d5666f37de38 | Phone: 919179752712 | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:25:42 | VM-BOIIND-S
+   BOI -  Rs.5000.00 Credited to your Ac XX1849 on 01-12-26 by UPI ref No.633578037578.Avl Bal 140177.76
+   Peak SMS: 09/11/2026, 18:24:06
+   BOI -  Rs.270.00 Credited to your Ac XX1849 on 09-11-26 by UPI ref No.631369123638.Avl Bal 177867.76
+
+#289 | Last Avl Rs 1,40,029 | Peak Rs 1,40,029
+   Firebase: https://rupesh-bcbe8-default-rtdb.firebaseio.com
+   Device: cc44d5581a8d6054 | Phone: — | UPI PIN: 000000
+   Last SMS (IST): 24/09/2026, 17:47:18 | AX-JSKBRS-S
+   Your Account XXXXX34003 debited by Rs 9971.00 DR on 24/09/2026 at 17:46:49.Available balance is Rs. 140029.00 CR JSKBRS 00015
+
+#290 | Last Avl Rs 1,39,410 | Peak Rs 1,39,410
+   Firebase: https://raju-4b6cc-default-rtdb.firebaseio.com
+   Device: 75a1eb1404f7ccd2 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 29/09/2026, 05:30:00 | JM-BDNSMS-S
+   Chq No 000000000006 for INR 3,35,000.00 debited from your account XXXXXXXXXX5878. Available balance is INR 139410.Bandhan Bank
+
+#291 | Last Avl Rs 1,39,271.12 | Peak Rs 1,39,271.12
+   Firebase: https://mm-gcwarld-default-rtdb.firebaseio.com
+   Device: 825b6183567903b1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 10:51:19 | AD-CBSSBI-S
+   Your A/C XXXXX293656 has credit for SBIMF RED20919714- 24G- R1- of Rs 86,000.00 on 02/12/26. Avl Bal Rs 1,39,271.12.-SBI
+
+#292 | Last Avl Rs 1,39,134.4 | Peak Rs 1,98,484.4
+   Firebase: https://ytyy-96f6a-default-rtdb.firebaseio.com
+   Device: 5594aae9d2ecf2e4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 13/11/2026, 15:41:50 | VM-BGBSMS-T
+   BGB: Ac XXXXXXXX30005662 Credited with Rs.9565.00,13-11-2026 13:29:55. Aval Bal Rs.139134.40 CR. Helpline 18001807777
+   Peak SMS: 28/08/2026, 05:30:00
+   BGB: Ac XXXXXXXX30005662 Credited with Rs.28695.00,28-08-2026 15:56:18. Aval Bal Rs.198484.40 CR. Helpline 18001807777
+
+#293 | Last Avl Rs 1,38,454.7 | Peak Rs 1,58,474.7
+   Firebase: https://tajkum-3389e-default-rtdb.firebaseio.com
+   Device: 19fbe2519933b332 | Phone: +919507272501 | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 10:58:03 | VK-BGBSMS-T
+   BGB: Ac XXXXXXXX064248 Debited with Rs.10000.00,02-12-2026 10:54:33. Aval Bal Rs.138454.70 CR. Helpline 18001807777
+   Peak SMS: 25/11/2026, 13:32:58
+   BGB: Ac XXXXXXXX064248 Credited with Rs.30000.00,25-11-2026 13:32:36 . Aval Bal Rs 158474.70 CR
+
+#294 | Last Avl Rs 1,37,541.35 | Peak Rs 1,37,541.35
+   Firebase: https://m-parivahan-9fb49-default-rtdb.firebaseio.com
+   Device: 3844fb0fc8a0380e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 20/11/2026, 13:15:31 | BZ-KAGBNK-S
+   Your A/c XX7712 credited for Rs.1200 available bal after txn Rs 137541.35 Msg Id 2988424455 Time 20-11-2026 13:11:34-KARNATAKA GRAMEENA BANK
+
+#295 | Last Avl Rs 1,37,298.49 | Peak Rs 1,37,298.49
+   Firebase: https://moviemaxx-7ebc9-default-rtdb.firebaseio.com
+   Device: e75da96bb232b9e4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 17:13:59 | TM-MCBBNK-S
+   Your A/C No.XXXXXXXXXXX495348is credited with Amt.Rs.79,595.00.on Dt01/12/2026. Current available balance1,37,298.49. MCBBANK
+
+#296 | Last Avl Rs 1,37,095.6 | Peak Rs 1,76,969.68
+   Firebase: https://rajiv257-7aab6-default-rtdb.firebaseio.com
+   Device: a158ff37a2551b5e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 25/11/2026, 10:10:07 | JM-CBSSBI-S
+   Your A/C XXXXX138448 has credit for SBIMF RED48058072- 652G- R1- of Rs 15,390.60 on 25/11/26. Avl Bal Rs 1,37,095.60.-SBI
+   Peak SMS: 25/11/2026, 10:10:04
+   Your A/C XXXXX138448 has credit for SBIMF RED48058072- 036G- R1- of Rs 14,614.17 on 25/11/26. Avl Bal Rs 1,76,969.68.-SBI
+
+#297 | Last Avl Rs 1,36,866 | Peak Rs 1,37,440.91
+   Firebase: https://baji-8a67b-default-rtdb.firebaseio.com
+   Device: a1266c1919bb4159 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 06/11/2026, 14:32:10 | VM-BOIIND-T
+   BOI -  Rs 107910.00 Credited(TRF)898177610012251 Disbursement C in your Ac XX6989 on 06-11-2026. .Avl BalRs 136866.00.
+   Peak SMS: 10/06/2026, 05:30:00
+   Your A/C XXXXX163510 has credit for UPI/DRC/837260519424/09062026/ of Rs 1.00 on 10/06/26. Avl Bal Rs 1,37,440.91.-SBI
+
+#298 | Last Avl Rs 1,36,753.76 | Peak Rs 1,51,753.76
+   Firebase: https://ysyu-cad20-default-rtdb.firebaseio.com
+   Device: 5cfb5a91284353a0 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 21:01:05 | VM-BGBSMS-T
+   BGB: Ac XXXXXXXX001115 Debited with Rs.5000.00,01-12-2026 21:00:48 thru ATM.Free txn on oth bank ATM-5(incl max 3 in Metro) in SB A/C only. Aval Bal Rs.136753.76 CR. Helpline 18001807777
+   Peak SMS: 01/12/2026, 20:58:40
+   BGB: Ac XXXXXXXX001115 Debited with Rs.10000.00,01-12-2026 20:58:26 thru ATM.Free txn on oth bank ATM-5(incl max 3 in Metro) in SB A/C only. Aval Bal Rs.151753.76 CR. Helpline 18001807777
+
+#299 | Last Avl Rs 1,36,436.7 | Peak Rs 7,71,774.86
+   Firebase: https://spappa-4b60a-default-rtdb.firebaseio.com
+   Device: f06467e6efd35358 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 08/10/2026, 12:50:55 | VM-CBSSBI-S
+   Your A/C XXXXX373437 has credit for BY SALARY of Rs 31,500.00 on 08/10/26. Avl Bal Rs 1,36,436.70.-SBI
+   Peak SMS: 14/01/2026, 06:26:31
+   Ac XX7293 Credited with Rs.38000.00,14-01-2026 06:26:15.Avl Bal Rs.771774.86CR.Helpline 18001800/18002021.Check Cash deposit entry in Passbook/PNBOne-PNB
+
+#300 | Last Avl Rs 1,36,054.47 | Peak Rs 3,62,631
+   Firebase: https://jkkkkmskslsjsm-default-rtdb.firebaseio.com
+   Device: 1a32c587788b908a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 16/11/2026, 11:30:33 | JX-MAHABK-S
+   BOM Acct xx 7927 credited by INR 15,000.00 on 16-NOV-2026. AVL Bal INR 1,36,054.47.  -Bank of Maharashtra
+   Peak SMS: 08/07/2024, 05:30:00
+   Savings No XXXXXXXX26 credited with INR 238000.00 towards BY TRANSFER: LOAN 502112113017498:00497 on 08-JUL-2024.Avl Bal 362631
+
+#301 | Last Avl Rs 1,34,719.4 | Peak Rs 2,60,359.6
+   Firebase: https://ashish-293f7-default-rtdb.firebaseio.com
+   Device: 68ec60488e7c22c5 | Phone: 7828101325 | UPI PIN: NO
+   Last SMS (IST): 24/06/2026, 05:30:00 | JX-CBSSBI-S
+   Your A/C XXXXX606708 Credited INR 29,500.00 on 24/06/26 -Deposit of Cash at S5NW030343623 CDM. Avl Bal INR 1,34,719.40-SBI
+   Peak SMS: 22/05/2026, 05:30:00
+   Your AC XXXXX606708 Debited INR 47.20 on 22/05/26 -CDM CHARGE DR. Avl Bal INR 2,60,359.60.-SBI
+
+#302 | Last Avl Rs 1,34,296.63 | Peak Rs 5,22,314.95
+   Firebase: https://new-m-parivahan-default-rtdb.firebaseio.com
+   Device: 809d2a49020fba2c | Phone: — | UPI PIN: NO
+   Last SMS (IST): 05/11/2026, 17:19:37 | AD-CBSSBI-S
+   Your A/C XXXXX017694 Debited INR 20,727.00 on 05/11/26 -Transferred to Mr. TIRUT SINGH RABH. Avl Balance INR 1,34,296.63-SBI
+   Peak SMS: 28/08/2025, 05:30:00
+   Your A/C XXXXX017694 Credited INR 5,04,710.00 on 28/08/25 -Deposit by transfer from Mr. TIRUT SINGH RABH. Avl Bal INR 5,22,314.95-SBI
+
+#303 | Last Avl Rs 1,33,981.33 | Peak Rs 2,60,460.19
+   Firebase: https://hero-f9557-default-rtdb.firebaseio.com
+   Device: 9363ad52703b658e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 09:11:51 | JX-PNBSMS-S
+   A/c X0736 credited for INR 400.00 on 02-12-26 09:11:39 by Mr MASUD  ALAM thru UPI.AvlBal INR 133981.33(UPI:537888621607).-PNB
+   Peak SMS: 01/07/2026, 05:30:00
+   Update! INR 2,47,000.00 deposited in HDFC Bank A/c XX2021 on 01-JUL-26 for Cash Deposit by - SELF - CHANCHAL MALDAH.Avl bal INR 2,60,460.19. Cheque deposits in A/C are subject to clearing
+
+#304 | Last Avl Rs 1,33,445 | Peak Rs 1,33,445
+   Firebase: https://akadmin1-default-rtdb.firebaseio.com
+   Device: 7d6a82ca1429d601 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 23/08/2026, 05:30:00 | VM-UCOBNK-S
+   Your UCO Bank A/c XX2364 has been Credited with Rs.1,251.00 by Transfer.Avl Bal in your A/c is Rs.1,33,445.00.
+
+#305 | Last Avl Rs 1,33,443.09 | Peak Rs 1,33,443.09
+   Firebase: https://titanium-e7e6d-default-rtdb.firebaseio.com
+   Device: 41535f9ac53e3189 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:52:33 | JK-PNBSMS-S
+   A/c X6615 credited for INR 35.00 on 01-12-26 16:52:26 by KHUSHI KUMARI thru UPI.AvlBal INR 133443.09(UPI:670140232054).-PNB
+
+#306 | Last Avl Rs 1,33,388.7 | Peak Rs 2,40,983.43
+   Firebase: https://mppp-c8db4-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: eee5f419263406f9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 09:47:43 | AX-INDBNK-S
+   Sent Rs.50.00 from A/c *1309 on 02-12-26 to Pharama Jagadish Kumar.RRN 670220799060.Avl Bal Rs.133388.70.Not you?SMS BLOCK to 9289592895-Indian Bank
+   Peak SMS: 19/11/2026, 12:38:44
+   Rs. 909 credited to A/c XX1309 on 19/11/2026 at 11:00:12:/Tfr/Pharama Us/Digital  Avl Bal- Rs. 2,40,983.43 CR -Indian Bank
+
+#307 | Last Avl Rs 1,31,584.32 | Peak Rs 1,31,584.32
+   Firebase: https://tyyu-ed271-default-rtdb.firebaseio.com
+   Device: b1dc75ad132eeb54 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 19:04:39 | VM-UCOBNK-S
+   Your UCO Bank A/c XX4483 has been Credited with Rs.16,031.00 by Transfer.Avl Bal in your A/c is Rs.1,31,584.32.
+
+#308 | Last Avl Rs 1,30,344.13 | Peak Rs 1,30,344.13
+   Firebase: https://rahult-6230c-default-rtdb.firebaseio.com
+   Device: c63195ace618bf1a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 18:58:13 | JK-UNIONB-S
+   Your SB A/c *6551 Credited for Rs.260.00 on 01-12-2026 16:23:16 by NEFT/ PAYTM PAYMENTS SERVI UTR: AXNPM33504529920 Avl Bal Rs.130344.13 -Union Bank of India
+
+#309 | Last Avl Rs 1,30,343.69 | Peak Rs 1,30,343.69
+   Firebase: https://asdf-a5e64-default-rtdb.firebaseio.com
+   Device: 868eaf7ddf7ef8e0 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 12:59:51 | JM-CBSSBI-S
+   Dear Customer, Your A/C XXXXX846560 has a debit by transfer of Rs 49,741.00 on 01/12/26. Avl Bal Rs 1,30,343.69.-SBI
+
+#310 | Last Avl Rs 1,30,000.06 | Peak Rs 2,99,036.5
+   Firebase: https://edaaadqe-default-rtdb.firebaseio.com
+   Device: b2969a61a6a98d67 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 14:14:33 | JX-BOBSMS-S
+   Dear BOB UPI User: Your account is credited with INR 1000.00 on 2026-11-30 02:14:24 PM by UPI Ref No 849281361949; AvlBal: Rs130000.06 - BOB
+   Peak SMS: 09/09/2026, 14:47:44
+   Dear BOB UPI User: Your account is credited with INR 17000.00 on 2026-09-09 02:47:40 PM by UPI Ref No 496381062203; AvlBal: Rs299036.50 - BOB
+
+#311 | Last Avl Rs 1,29,934.1 | Peak Rs 6,24,552.1
+   Firebase: https://amit-aebf5-default-rtdb.firebaseio.com
+   Device: b02b82e6e9c843b1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 12:44:45 | AX-ATMSBI-S
+   Dear SBI Customer, Rs.9500 withdrawn at SBI ATM S1BD002999003 from A/cX7419 on 30Nov26 Transaction Number 6955. Available Balance Rs.129934.10. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 30/11/2026, 12:36:53
+   Your AC XXXXX857419 Credited INR 9,500.00 on 30/11/26 -REVERSE ATM WDL. Avl Bal INR 6,24,552.10.-SBI
+
+#312 | Last Avl Rs 1,28,796.02 | Peak Rs 1,28,796.02
+   Firebase: https://ururur-f6b34-default-rtdb.firebaseio.com
+   Device: fecb82db27a8b4b4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/11/2026, 20:29:09 | BP-ICICIT-S
+   ICICI Bank Account XX083 credited:Rs. 1,05,760.00 on 27-Nov-26. Info NEFT-HDFCH01431455655-MAHIND. Available Balance is Rs. 1,28,796.02.
+
+#313 | Last Avl Rs 1,28,520.88 | Peak Rs 1,28,520.88
+   Firebase: https://maxjoker98-d9bcb-default-rtdb.firebaseio.com
+   Device: 2628783c9d559def | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 11:39:11 | BT-PNBSMS-S
+   A/c X9599 debited INR 1000.00 Dt 01-12-26 11:38:57 to GIAS UDDIN AHME thru UPI:564787944324.Bal INR 128520.88 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#314 | Last Avl Rs 1,28,212 | Peak Rs 1,28,212
+   Firebase: https://rahul-77473-default-rtdb.firebaseio.com
+   Device: a143ddfcd6933e0e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 17:20:32 | JK-CBSSBI-S
+   Your A/C XXXXX056916 has credit for INCENTIVE of Rs 11,270.00 on 30/11/26. Avl Bal Rs 1,28,212.00.-SBI
+
+#315 | Last Avl Rs 1,28,077.21 | Peak Rs 2,61,985.93
+   Firebase: https://ajit-bb067-default-rtdb.firebaseio.com
+   Device: 06dd8b09d39ad54f | Phone: 916202112746 | UPI PIN: NO
+   Last SMS (IST): 30/11/2025, 05:30:00 | JK-ATMSBI-S
+   Dear SBI Customer, Rs.1000 withdrawn at AXS ATM BECN1776 from A/cX4314 on 30Nov25 Transaction Number 533410026043. Available Balance Rs.128077.21. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 20/11/2025, 05:30:00
+   Dear SBI Customer, Rs.10000 withdrawn at SBI ATM S1BW014388510 from A/cX4314 on 20Nov25 Transaction Number 43. Available Balance Rs.261985.93. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#316 | Last Avl Rs 1,28,032.54 | Peak Rs 1,28,032.54
+   Firebase: https://asdf-2e7f3-default-rtdb.firebaseio.com
+   Device: 88ad33249ee43876 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 20/11/2026, 05:30:00 | TX-SUCOBK-S
+   Rs.50.00  has been credited in your A/c XX0053 on 20/11/2026  A/c Bal Rs. 128032.54 DR SUCO BANK  LTD
+
+#317 | Last Avl Rs 1,27,985.25 | Peak Rs 2,73,106.36
+   Firebase: https://rahhah-ad63d-default-rtdb.firebaseio.com
+   Device: 1a2e52672c1e784c | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/11/2026, 15:12:27 | JX-INDBNK-S
+   Your A/c *5076 is credited with Rs.300.00 on 27-11-26 by SITA DEVI. RRN 807780387492. Available balance is Rs. 127985.25 - Indian Bank
+   Peak SMS: 11/05/2026, 05:30:00
+   An amount of INR 10,002.00 has been CREDITED to your account XXX401 on 11/05/2026.Total Avail.bal INR 2,73,106.36.- Canara Bank
+
+#318 | Last Avl Rs 1,27,900 | Peak Rs 1,30,000
+   Firebase: https://rani-9dfbb-default-rtdb.firebaseio.com
+   Device: 6c7520a08bd50dcd | Phone: — | UPI PIN: NO
+   Last SMS (IST): 25/11/2026, 19:22:20 | AD-UCOBNK-S
+   Your UCO Bank A/c XX0876 has been Credited with Rs.2,100.00 by Transfer.Avl Bal in your A/c is Rs.-1,27,900.00.
+   Peak SMS: 25/11/2026, 19:20:32
+   Your UCO Bank A/c XX0876 has been Debited with Rs.1,30,000.00 by Transfer.Avl Bal in your A/c is Rs.-1,30,000.00.
+
+#319 | Last Avl Rs 1,26,896.36 | Peak Rs 1,26,896.36
+   Firebase: https://ashish-9fe23-default-rtdb.firebaseio.com
+   Device: c05efdb5c8c9f45b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 18:20:19 | JX-CHAMBK-S
+   Dear Customer, Your A/C No. ********1353  has been Credited with INR 122870.00 Details :-Haridwar. (CLR BAL 126896.36CR) ( UNCLR BAL  0.00CR ) ( 01-12-2026 18:20:13) CZSB Ltd.
+
+#320 | Last Avl Rs 1,25,709.52 | Peak Rs 1,84,065.5
+   Firebase: https://upkeji-default-rtdb.firebaseio.com
+   Device: 6a83c69d4485252b | Phone: 919825906843 | UPI PIN: NO
+   Last SMS (IST): 26/10/2026, 05:30:00 | JD-ATMSBI-S
+   Dear SBI Customer, Rs.9000 withdrawn at SBI ATM S1BM060188001 from A/cX8245 on 26Oct26 Transaction Number 6838. Available Balance Rs.125709.52. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 06/07/2025, 05:30:00
+   Your A/C XXXXX188245 has credit for ITDTAX REFUND 2025-26 BGHPP117 of Rs 16,850.00 on 06/07/25. Avl Bal Rs 1,84,065.50.-SBI
+
+#321 | Last Avl Rs 1,24,999.48 | Peak Rs 1,40,273.24
+   Firebase: https://puja40-ac594-default-rtdb.firebaseio.com
+   Device: d8f28015b434e766 | Phone: +919103556809 | UPI PIN: NO
+   Last SMS (IST): 31/08/2026, 05:30:00 | AD-JKBANK-S
+   A/C XX09105 debited by INR 3000 at 13:03 by CWDRD/MAIN RAMBAN    /7149.Bal INR 124999.48 Cr.To dispute,call 18008902122 or SMS BLOCK 09105 to 8657973208.JK BANK
+   Peak SMS: 17/07/2026, 05:30:00
+   A/C XX09105 Credited by INR 5000 at 16:11 by By Cash: 35.A/C Bal is INR 140273.24 Cr, Available Bal is INR 140273.24 Cr JK BANK.
+
+#322 | Last Avl Rs 1,24,923.27 | Peak Rs 1,34,268.27
+   Firebase: https://roy14-5934a-default-rtdb.firebaseio.com
+   Device: 34fc2d5bb6f39202 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 25/08/2026, 18:24:36 | AX-ATMSBI-S
+   Dear SBI Customer, Rs.5000 withdrawn at SBI ATM S1BN000197033 from A/cX0338 on 25Aug26 Transaction Number 3185. Available Balance Rs.124923.27. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 23/08/2026, 14:50:06
+   Dear SBI Customer, Rs.3000 withdrawn at SBI ATM S1BN000197033 from A/cX0338 on 23Aug26 Transaction Number 2876. Available Balance Rs.134268.27. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#323 | Last Avl Rs 1,22,954.09 | Peak Rs 1,22,954.09
+   Firebase: https://sahil-b6703-default-rtdb.firebaseio.com
+   Device: 43b406642a6266ba | Phone: +917733843797 | UPI PIN: NO
+   Last SMS (IST): 22/07/2026, 05:30:00 | TX-KOTAKB-T
+   Rs.5000.00 withdrawn via Kotak Debit Card XX4849 on 22/07/2026 at 800025. Avl Bal Rs.122954.09 Not you?Tap https://kotak.com/KBANKT/Fraud
+
+#324 | Last Avl Rs 1,22,947.77 | Peak Rs 4,37,683.48
+   Firebase: https://jiji-2a874-default-rtdb.firebaseio.com
+   Device: f02b229d985a1afd | Phone: — | UPI PIN: NO
+   Last SMS (IST): 16/10/2026, 10:43:33 | JD-BOBSMS-S
+   Dear BOB UPI User: Your account is credited with INR 700.00 on 2026-10-16 10:43:28 AM by UPI Ref No 300036528926; AvlBal: Rs122947.77 - BOB
+   Peak SMS: 15/03/2026, 13:03:01
+   Dear BOB UPI User: Your account is credited with INR 500.00 on 2026-03-15 01:02:56 PM by UPI Ref No 603381289415; AvlBal: Rs437683.48 - BOB
+
+#325 | Last Avl Rs 1,22,688.29 | Peak Rs 1,56,679.55
+   Firebase: https://ranjit-8999f-default-rtdb.firebaseio.com
+   Device: 327efca12d3d0ac9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/06/2026, 05:30:00 | AX-ATMSBI-S
+   Dear SBI Customer, Rs.4000 withdrawn at SBI ATM T1NF000479011 from A/cX6635 on 02Jun26 Transaction Number 8519. Available Balance Rs.122688.29. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 29/04/2026, 05:30:00
+   Your A/C XXXXX056635 Credited INR 49,500.00 on 29/04/26 -Deposited by Cash by SELF. Avl Bal INR 1,56,679.55-SBI
+
+#326 | Last Avl Rs 1,22,672.92 | Peak Rs 1,22,672.92
+   Firebase: https://rohitsharma-88209-default-rtdb.firebaseio.com
+   Device: 02f64dd9ab9ddc8e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 18/03/2026, 05:30:00 | AX-CBSSBI-S
+   Your A/C XXXXX611418 Credited INR 1,500.00 on 18/03/26 -Deposited by Cash by SELF. Avl Bal INR 1,22,672.92-SBI
+
+#327 | Last Avl Rs 1,22,150 | Peak Rs 13,11,200.86
+   Firebase: https://raju-4b6cc-default-rtdb.firebaseio.com
+   Device: 8124c30fcbac15bf | Phone: +918979796809 | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 15:51:48 | VA-UCOBNK-S
+   Your UCO Bank A/c XX3095 has been Credited with Rs.6,000.00 by Transfer.Avl Bal in your A/c is Rs.1,22,150.00.
+   Peak SMS: 18/11/2023, 05:30:00
+   Your UCO Bank A/c XX2290 has been Debited by Rs. 24000 by clearing cheque no 439. Available Balance in your account is 1311200.86
+
+#328 | Last Avl Rs 1,22,110.94 | Peak Rs 1,22,110.94
+   Firebase: https://rkadmin-bac97-default-rtdb.firebaseio.com
+   Device: ad0c882fba885f65 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 16/10/2026, 15:23:00 | VD-CBSSBI-S
+   Your A/C XXXXX200797 Credited INR 29,900.00 on 16/10/26 -Deposit by transfer from SUSRUSHA. Avl Bal INR 1,22,110.94-SBI
+
+#329 | Last Avl Rs 1,22,085.26 | Peak Rs 2,65,358.46
+   Firebase: https://hdhf-80986-default-rtdb.firebaseio.com
+   Device: b2c0352d746516b9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 15:13:21 | AD-JKBANK-S
+   A/C XX00392 Credited by INR 80000 at 14:54 by mTFR/7006354369/SHAFIQ AHM.A/C Bal is INR 122085.26 Cr, Available Bal is INR 122085.26 Cr JK BANK.
+   Peak SMS: 19/11/2026, 13:31:53
+   A/C XX00392 Credited by INR 100000 at 12:36 by mTFR/7006354369/SHAFIQ AHM.A/C Bal is INR 265358.46 Cr, Available Bal is INR 265358.46 Cr JK BANK.
+
+#330 | Last Avl Rs 1,20,897.66 | Peak Rs 1,20,897.66
+   Firebase: https://yaso-60601-default-rtdb.firebaseio.com
+   Device: be30a7dfabae9da3 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 13:28:45 | AX-CANBNK-S
+   An amount of INR 9.44 has been DEBITED to your account XXXX3629 on 01/12/26 towards  service charges. Total Avail. bal INR 1,20,897.66. - Canara Bank
+
+#331 | Last Avl Rs 1,20,810.3 | Peak Rs 1,93,656.1
+   Firebase: https://ro999i13-default-rtdb.firebaseio.com
+   Device: e574574f92093043 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/11/2026, 13:34:16 | VM-PNBSMS-S
+   A/c X7697 debited INR 10.00 Dt 27-11-26 13:34:09 to Mr VIJAY KUMAR thru UPI:669768488502.Bal INR 120810.30 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+   Peak SMS: 19/10/2026, 16:27:40
+   A/c X7697 debited INR 250.00 Dt 19-10-26 16:27:29 to TIKAM RAM SO AM thru UPI:629247375628.Bal INR 193656.10 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#332 | Last Avl Rs 1,20,607.58 | Peak Rs 1,33,092.05
+   Firebase: https://imraj-186f6-default-rtdb.firebaseio.com
+   Device: 606d105a1367a9f2 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 15/11/2026, 15:41:18 | VM-PNBSMS-S
+   A/c X0604 debited INR 800.00 Dt 15-11-26 15:41:15 to CHARAN SINGH SO thru UPI:631942435716.Bal INR 120607.58 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+   Peak SMS: 03/11/2026, 20:04:14
+   A/c X0604 debited INR 5000.00 Dt 03-11-26 20:04:07 to OMPRAKASH SINGH thru UPI:630778456506.Bal INR 133092.05 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#333 | Last Avl Rs 1,18,998 | Peak Rs 1,20,404
+   Firebase: https://diwakarreal-efbe8-default-rtdb.firebaseio.com
+   Device: 4430da0ebb1f9bba | Phone: — | UPI PIN: NO
+   Last SMS (IST): 16/11/2026, 11:11:09 | CP-EQUTAS-S
+   INR 60.00 credited via UPI to Equitas A/c 0844 -Ref:850078361945 on 16-11-26 from Mr SIDDANT NAN. Avl Bal is INR -1,18,998.00.
+   Peak SMS: 23/07/2026, 16:04:39
+   INR 214.00 has been debited from Equitas A/c 0844 towards Renewal_GST_200001990844 on 23-07-26. Avl Bal is INR -1,20,404.00.
+
+#334 | Last Avl Rs 1,18,825.36 | Peak Rs 1,18,825.36
+   Firebase: https://anand10-e1d9d-default-rtdb.firebaseio.com
+   Device: 08afdd2c48d6a47b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 25/09/2026, 16:01:49 | AD-BLDCCB-S
+   Your Account XXXXX56353 debited by Rs 2416.00 DR on 25/09/2026 at 16:01:08.Available balance is Rs. 118825.36 CR BLDCCB
+
+#335 | Last Avl Rs 1,18,745.96 | Peak Rs 1,18,745.96
+   Firebase: https://hospital-42no-15sep-default-rtdb.firebaseio.com
+   Device: 52970f31cd952947 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/11/2026, 20:17:55 | VM-PNBSMS-S
+   A/c X4664 debited INR 900.00 Dt 27-11-26 20:17:48 to MOTI SINGH thru UPI:700259810045.Bal INR 118745.96 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#336 | Last Avl Rs 1,18,262.84 | Peak Rs 1,18,262.84
+   Firebase: https://rhdehnsnm-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: faf5b0e861bcd5aa | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/10/2026, 19:14:38 | JD-CBSSBI-S
+   Your A/C XXXXX245370 has credit for UPI/ONRF/647731661575/280926/2 of Rs 4,262.16 on 30/10/26. Avl Bal Rs 1,18,262.84.-SBI
+
+#337 | Last Avl Rs 1,17,244.33 | Peak Rs 14,18,215.39
+   Firebase: https://pawan-7a5e6-default-rtdb.firebaseio.com
+   Device: de2814ea5f659dfa | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:19:00 | JK-ATMSBI-S
+   Dear Customer, transaction number 007890644808 for Rs.898.77 by SBI Debit Card X3969 done at JK018624 on 02Dec26 at 11:18:44. Your updated available balance is Rs.117244.33. If not done by you, forward this SMS to 7400165218/ call 1800111109/9449112211 to block card. GOI helpline for cyber fraud 1930.
+   Peak SMS: 19/04/2024, 05:30:00
+   Your A/C XXXXX514568 Credited INR 14,16,000.00 on 19/04/24 -Deposit by transfer from Mr. BASANTASABAR. Avl Bal INR 14,18,215.39-SBI
+
+#338 | Last Avl Rs 1,17,092.65 | Peak Rs 2,09,311
+   Firebase: https://ravikishan-49fe4-default-rtdb.firebaseio.com
+   Device: 862bad3c7d6e4f43 | Phone: 9894335791 | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 11:37:56 | AX-INDBNK-S
+   Sent Rs.5000.00 from A/c *3652 on 01-12-26 to vimal31196-1@okaxis.RRN 633563812231.Avl Bal Rs.117092.65.Not you?SMS BLOCK to 9289592895-Indian Bank
+   Peak SMS: 28/09/2026, 05:30:00
+   Sent Rs.30.00 from A/c *3652 on 28-09-26 to Saleem Malik P.RRN 627139104647.Avl Bal Rs.209311.00.Not you?SMS BLOCK to 9289592895-Indian Bank
+
+#339 | Last Avl Rs 1,17,048.9 | Peak Rs 1,42,090.6
+   Firebase: https://cskfan-73250-default-rtdb.firebaseio.com
+   Device: 51efa94416361f43 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 20/06/2026, 05:30:00 | JD-AXISBK-S
+   INR 1000.00 debited from A/c no. XX486263 on AXIS BANK L 20-06-2026 11:40:42 IST. Avl bal: INR 117048.90. Not you? SMS BLOCKCARD XX1798 to +919951860002 - Axis Bank
+   Peak SMS: 16/05/2026, 05:30:00
+   INR 1000.00 debited from A/c no. XX486263 on Mangalmurti 16-05-2026 13:46:00 IST. Avl bal: INR 142090.60. Not you? SMS BLOCKCARD XX1798 to +919951860002 - Axis Bank
+
+#340 | Last Avl Rs 1,16,664.96 | Peak Rs 1,80,323.28
+   Firebase: https://chut-88057-default-rtdb.firebaseio.com
+   Device: 568a49a773213e93 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:04:06 | JD-HDFCBK-S
+   Update! INR 14,000.00 deposited in HDFC Bank A/c XX2394 on 01-DEC-26 for NEFT Cr-IBKL0000998-RADIANT PLACEMENT SERVICES PVT. LTD.-AAKASH KUMAR-ICMS2612014DV4QB.Avl bal INR 1,16,664.96. Cheque deposits in A/C are subject to clearing
+   Peak SMS: 19/11/2026, 16:32:56
+   Update! INR 40,000.00 deposited in HDFC Bank A/c XX2394 on 19-NOV-26 for NEFT Cr-BKID0004486-AASHA DEVI-AKASH KUMAR-BKIDY26323938742.Avl bal INR 1,80,323.28. Cheque deposits in A/C are subject to clearing
+
+#341 | Last Avl Rs 1,16,323.06 | Peak Rs 1,16,323.06
+   Firebase: https://mkdm-3b8d5-default-rtdb.firebaseio.com
+   Device: 827a8941360fb3b9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 17:13:01 | TM-OGBTXN-S
+   Your SB A/c 8248XXXX0098 has been credited with Rs.115000.00 on 01-12-2026. Available Balance INR 116323.06. Bank Official Toll Free Number 1800-2022-505. OGB
+
+#342 | Last Avl Rs 1,15,921.09 | Peak Rs 1,16,186.09
+   Firebase: https://nanuu-2df50-default-rtdb.firebaseio.com
+   Device: 8afa32a00a05261e | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:01:26 | BG-PNBSMS-S
+   A/c X2727 debited INR 265.00 Dt 01-12-26 16:01:12 to Divya Enterpris thru UPI:633587244695.Bal INR 115921.09 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+   Peak SMS: 01/12/2026, 12:02:43
+   Ac XX2727 Credited with Rs.77354.00,01-12-2026 12:02:02 thru NEFT from RBISH01057290197/District Treasury Jab. Aval Bal 116186.09 CR Helpline 18001800/18002021-PNB
+
+#343 | Last Avl Rs 1,15,628.8 | Peak Rs 1,15,628.8
+   Firebase: https://santu-b3ef0-default-rtdb.firebaseio.com
+   Device: d47b8bb1a64a6122 | Phone: 2 | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 13:27:35 | AD-CBSSBI-S
+   Your A/C XXXXX585291 Credited INR 20,000.00 on 01/12/26 -Deposited by Cash by d at GCC. Avl Bal INR 1,15,628.80-SBI
+
+#344 | Last Avl Rs 1,15,416.6 | Peak Rs 1,15,416.6
+   Firebase: https://gita-6b563-default-rtdb.firebaseio.com
+   Device: e1814ce406dce6c5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 09:16:43 | JX-PNBSMS-S
+   A/c X9155 debited INR 10000.00 Dt 02-12-26 09:16:33 to GROWW INVEST TE thru UPI:670221946708.Bal INR 115416.60 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#345 | Last Avl Rs 1,14,946.35 | Peak Rs 1,14,946.35
+   Firebase: https://rajjko-default-rtdb.firebaseio.com
+   Device: dee7c353a321ddd5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 25/06/2026, 21:27:56 | AD-CRGBAD-S
+   A/C XXXXX28863 had NEFT I/W TXN of RS. 300.00 CR from GOCGSPARSH-CT117-PA(3975) on 25/06/2026 at 21:27:22, UTR:RBISH00663647778. IFSC:RBIS0GOCGEP. Curr bal Rs. 114946.35 CRGB
+
+#346 | Last Avl Rs 1,14,800.94 | Peak Rs 1,14,800.94
+   Firebase: https://momoragdako-default-rtdb.firebaseio.com
+   Device: f2acf634ee22622a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 31/10/2026, 13:05:40 | JD-CBSSBI-S
+   Your A/C XXXXX509723 Credited INR 12,590.00 on 31/10/26 -Deposit by transfer from Mr. MANDLILAKSHMI. Avl Bal INR 1,14,800.94-SBI
+
+#347 | Last Avl Rs 1,14,234.91 | Peak Rs 5,83,453
+   Firebase: https://shankar-bf27c-default-rtdb.firebaseio.com
+   Device: 378b59338cd1bfc4 | Phone: 917004707539 | UPI PIN: NO
+   Last SMS (IST): 10/04/2026, 08:41:21 | BG-CBSSBI-S
+   Your A/C XXXXX614011 Debited INR 11,676.00 on 10/04/26 -Transferred to Mr. KALIMAHMAD. Avl Balance INR 1,14,234.91-SBI
+   Peak SMS: 10/03/2026, 08:56:04
+   Your A/C XXXXX846341 Credited INR 500.00 on 10/03/26 -Deposit by transfer from Mr. KALIMAHMAD. Avl Bal INR 5,83,453.00-SBI
+
+#348 | Last Avl Rs 1,14,208.9 | Peak Rs 1,14,208.9
+   Firebase: https://ufyvucyyc-default-rtdb.firebaseio.com
+   Device: 7e5ca8c022e92e4a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 19/02/2026, 05:30:00 | VA-CBSSBI-S
+   Your A/C XXXXX668310 Credited INR 50,000.00 on 19/02/26 -Deposited by Cash by SELF. Avl Bal INR 1,14,208.90-SBI
+
+#349 | Last Avl Rs 1,14,032.96 | Peak Rs 1,70,045.36
+   Firebase: https://money-2109d-default-rtdb.firebaseio.com
+   Device: 4287a564fccb7191 | Phone: +918899228308 | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 09:11:40 | AX-CBSSBI-S
+   Your A/C XXXXX813522 has credit for CORPS OF SIGNALS JABALPUR of Rs 70,348.00 on 30/11/26. Avl Bal Rs 1,14,032.96.-SBI
+   Peak SMS: 15/04/2026, 05:30:00
+   Your A/C XXXXX813522 Debited INR 20,000.00 on 15/04/26 -Transferred to Mr. RAMANADUVVARAP. Avl Balance INR 1,70,045.36-SBI
+
+#350 | Last Avl Rs 1,13,152.1 | Peak Rs 3,01,893.18
+   Firebase: https://vijay132-25035-default-rtdb.firebaseio.com
+   Device: b230178762e53a80 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:23:03 | VM-YESBNK-S
+   YES BANK Ac X0057 debited for INR 10.00 on 02DEC26 11:22. UPI:010153380693/To:ombk.AAHK2714012n6x66u6we@mbk. Bal INR 1,13,152.10. Not U? SMS BLKMB <CustID> to 9840909000
+   Peak SMS: 13/01/2026, 00:49:57
+   YES BANK Ac X0057 debited for INR 600.00 on 13JAN26 12:50. UPI:605491520114/To:timannanayak@ybl. Bal INR 3,01,893.18. Not U? SMS BLKMB <CustID> to 9840909000
+
+#351 | Last Avl Rs 1,13,027.96 | Peak Rs 1,28,871.85
+   Firebase: https://blackdoglover-ca879-default-rtdb.firebaseio.com
+   Device: 3630e24ff0f883fa | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 08:03:00 | JM-UNIONB-S
+   Your SB A/c *7381 Credited for Rs.2437.00 on 30-11-2026 07:33:27 by NEFT/ PHONEPE LIMITED PAYM UTR: AXNPN33496316712 Avl Bal Rs.113027.96 -Union Bank of India
+   Peak SMS: 23/08/2026, 05:30:00
+   Your SB A/c *7381 Credited for Rs.2660.00 on 23-08-2026 05:56:23 by NEFT/ PHONEPE LIMITED PAYM UTR: AXNPN23524391127 Avl Bal Rs.128871.85 -Union Bank of India
+
+#352 | Last Avl Rs 1,12,703.49 | Peak Rs 11,35,899.79
+   Firebase: https://bunny-1979f-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 6f7ae5c84910ae7d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 09:21:05 | AD-CBSSBI-S
+   Your A/C XXXXX105676 has credit for SBIP_H2911260168057-UPI of Rs 2,525.00 on 30/11/26. Avl Bal Rs 1,12,703.49.-SBI
+   Peak SMS: 11/11/2026, 17:26:25
+   Your A/C XXXXX105676 has credit for SBIP_H1111260086027-UPI of Rs 80.00 on 11/11/26. Avl Bal Rs 11,35,899.79.-SBI
+
+#353 | Last Avl Rs 1,12,154.42 | Peak Rs 1,12,154.42
+   Firebase: https://rashi-3c242-default-rtdb.firebaseio.com
+   Device: f9f52ea86932b808 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 13:20:26 | JM-PNBSMS-S
+   A/c X0528 debited INR 400.00 Dt 01-12-26 13:20:17 to DEEPAK KUMAR thru UPI:193307977220.Bal INR 112154.42 Not u?Fwd this SMS to 9264092640 to block UPI.-PNB
+
+#354 | Last Avl Rs 1,11,710.37 | Peak Rs 1,13,810.37
+   Firebase: https://project-8781333889745805144-default-rtdb.firebaseio.com
+   Device: b8afd40c04528c50 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 20:46:13 | VM-BOIIND-S
+   BOI -  Rs.2000.00 Credited to your Ac XX9152 on 30-11-26 by UPI ref No.670098870615.Avl Bal 111710.37
+   Peak SMS: 16/11/2026, 19:20:48
+   BOI -  Rs.5000.00 Credited to your Ac XX9152 on 16-11-26 by UPI ref No.132948333817.Avl Bal 113810.37
+
+#355 | Last Avl Rs 1,11,544.91 | Peak Rs 5,44,126
+   Firebase: https://baji-8a67b-default-rtdb.firebaseio.com
+   Device: f7c23cdc7ad5d2a4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 23/11/2026, 15:07:00 | VA-UNIONB-S
+   Your SB A/c *8541 Credited for Rs.78949.00 on 23-11-2026 15:05:18 by NEFT/ LICSHIMOGA UTIBN6202 UTR: AXISP00861461154 Avl Bal Rs.111544.91 -Union Bank of India
+   Peak SMS: 06/05/2025, 05:30:00
+   Your A/C No. 5/SB/10170 is credited for Rs.31,301.00 towards Fund Transfer on 06/05/2025 , 10:46:46 . Available Bal is Rs.5,44,126.00
+
+#356 | Last Avl Rs 1,11,360.6 | Peak Rs 2,13,163.14
+   Firebase: https://randikabur-43e1b-default-rtdb.firebaseio.com
+   Device: 865aa57260d5f4c0 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 10:29:07 | JD-CANBNK-S
+   Dear Customer, Acct XXX191 Dr. INR 1,00,000.00 on 01/12/26 to AQSA FRUITS; UPI: 670157789645; Bal INR 1,11,360.60.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+   Peak SMS: 04/11/2026, 07:41:38
+   Dear Customer, Acct XXX191 credited with INR 2,600.00 on 04/11/26 from Ms Girija De; UPI:630895493515; Bal INR 2,13,163.14-CanaraBank
+
+#357 | Last Avl Rs 1,10,894.33 | Peak Rs 1,10,894.33
+   Firebase: https://madan-4a37e-default-rtdb.firebaseio.com
+   Device: 29192406cf894900 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 21/09/2026, 05:30:00 | JX-ATMSBI-S
+   Dear SBI Customer, Rs.500 withdrawn at SBI ATM S1BN002878009 from A/cX4902 on 21Sep26 Transaction Number 6219. Available Balance Rs.110894.33. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#358 | Last Avl Rs 1,10,791.08 | Peak Rs 1,10,791.08
+   Firebase: https://modi-43c43-default-rtdb.firebaseio.com
+   Device: 3a7786827fe42e8c | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 16:49:32 | JX-CHAMBK-S
+   Dear Customer, Your A/C No. ********0102  has been Debited with INR 2000.00 Details :-     CM20754. (CLR BAL 110791.08CR) ( UNCLR BAL  0.00CR ) ( 01-12-2026 16:49:25) CZSB Ltd.
+
+#359 | Last Avl Rs 1,10,371.22 | Peak Rs 1,10,371.22
+   Firebase: https://fir-f5596-default-rtdb.firebaseio.com
+   Device: eb6101c2bbbc3ec5 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 01:37:31 | JD-INDBNK-S
+   Rs. 3,11,438 debited from A/c XX1370 on 02/12/2026 at 01:37:26:/Tfr/MS BABOSA / / ONLIN Avl Bal- Rs. 1,10,371.22 CR -Indian Bank
+
+#360 | Last Avl Rs 1,10,311.3 | Peak Rs 1,10,311.3
+   Firebase: https://abhinalla-8338e-default-rtdb.firebaseio.com
+   Device: e83c30e0dfd0accf | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 23:04:00 | JD-UCOBNK-S
+   Your UCO Bank A/c XX2068 has been Credited with Rs.15,000.00 by Transfer.Avl Bal in your A/c is Rs.1,10,311.30.
+
+#361 | Last Avl Rs 1,10,278.9 | Peak Rs 1,10,278.9
+   Firebase: https://my-admin-554-default-rtdb.firebaseio.com
+   Device: 98e74316471a934b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 08:17:21 | VM-BGBSMS-T
+   BGB: Ac XXXXXXXX061383 Credited with Rs.667.00,02-12-2026 08:16:30. Aval Bal Rs.110278.90 CR. Helpline 18001807777
+
+#362 | Last Avl Rs 1,10,261.8 | Peak Rs 1,10,261.8
+   Firebase: https://hdhdjdjdksk-e0de0-default-rtdb.firebaseio.com
+   Device: a88516ad1e3667dc | Phone: — | UPI PIN: NO
+   Last SMS (IST): 13/11/2026, 15:32:53 | AX-AMCGBK-S
+   Your Account XXXXX82584 debited by Rs 49000.00 DR on 13/11/2026 at 15:32:25.Available balance is Rs. 110261.80 CR AMCGBK
+
+#363 | Last Avl Rs 1,10,000 | Peak Rs 1,10,000
+   Firebase: https://tukan-41b98-default-rtdb.firebaseio.com
+   Device: b2f09785c3bb00ba | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 15:40:08 | JD-ASHPAT-S
+   You have deposited Rs.110000 to your account 64 / 202256 on 01-12-2026. Your available balance is Rs110000.00 Credit ASHPAT  .
+
+#364 | Last Avl Rs 1,09,296.07 | Peak Rs 1,09,296.07
+   Firebase: https://jutta-dbb6e-default-rtdb.firebaseio.com
+   Device: 31ef137817bf52f1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 20/11/2026, 13:21:13 | AD-CBSSBI-S
+   Your A/C XXXXX864197 has credit for UPI/REVERSAL/369359302583/1511 of Rs 1,175.82 on 20/11/26. Avl Bal Rs 1,09,296.07.-SBI
+
+#365 | Last Avl Rs 1,08,985.79 | Peak Rs 1,10,485.79
+   Firebase: https://sssssali-default-rtdb.firebaseio.com
+   Device: c16f6346216a9c46 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 10:07:53 | JD-PNBSMS-S
+   A/c XX7528 debited with Rs.1500.00,02-12-2026 10:07:36,RRN633610018925  thru card XX3735 . Out of 5 free txn (3 in Metro) on Non-PNB ATM, you utilized 0-Metro and 3-NonMetro. Chrgs applicable as per policy. Bal Rs.108985.79 CR. If not done, fwd SMS to 9264092640 to block card/call 18001800/18002021-PNB
+   Peak SMS: 01/12/2026, 18:51:43
+   A/c XX7528 debited with Rs.2000.00,01-12-2026 18:38:23,RRN633518021563  thru card XX3735 . Out of 5 free txn (3 in Metro) on Non-PNB ATM, you utilized 0-Metro and 2-NonMetro. Chrgs applicable as per policy. Bal Rs.110485.79 CR. If not done, fwd SMS to 9264092640 to block card/call 18001800/18002021-PNB
+
+#366 | Last Avl Rs 1,08,983.47 | Peak Rs 1,50,040.25
+   Firebase: https://tikwalapagla-default-rtdb.firebaseio.com
+   Device: f18f4e42c6d59bc5 | Phone: +918625876183 | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 10:30:36 | VM-CENTBK-T
+   A/c XX3114 debited by Rs. 2000.00 via UPI with Ref No. 007618504598 Total Bal  Rs. 108983.47 Clr Bal  Rs. 108983.47. -CBoI
+   Peak SMS: 16/10/2026, 05:30:00
+   A/c XX3114 debited by Rs. 100.00 via UPI with Ref No. 005912249069 Total Bal  Rs. 150040.25 Clr Bal  Rs. 150040.25. -CBoI
+
+#367 | Last Avl Rs 1,08,941.37 | Peak Rs 1,65,141.37
+   Firebase: https://akadmin1-default-rtdb.firebaseio.com
+   Device: cf9e94dd50571561 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/11/2026, 11:20:33 | VM-PNBSMS-S
+   Ac XX6156 Debited with Rs.60000.00, 27-11-2026 11:06:00. Aval Bal Rs.108941.37 CR. Helpline 18001800/18002021-PNB
+   Peak SMS: 20/11/2026, 07:52:23
+   A/c X6156 credited for INR 1.00 on 20-11-26 07:52:17 by MOHD  FIROZ thru UPI.AvlBal INR 165141.37(UPI:963182341703).-PNB
+
+#368 | Last Avl Rs 1,08,370.3 | Peak Rs 1,15,915.95
+   Firebase: https://fullpvtstar-default-rtdb.firebaseio.com
+   Device: ed920a9fe08d51aa | Phone: — | UPI PIN: NO
+   Last SMS (IST): 17/09/2026, 05:30:00 | AD-UPGBX-T
+   Rs.1.41 is Debited to A/c ...2253 on 17-09-2026 12:39:49(Clear Bal Rs.108370.3) by UPI Ref:DR/993007814-UPGB
+   Peak SMS: 14/05/2026, 05:30:00
+   Rs.100000.00 is Debited to A/c ...2253 on 14-05-2026 11:43:13(Clear Bal Rs.115915.95) at WARISH GANJ Branch-UPGB
+
+#369 | Last Avl Rs 1,07,881.24 | Peak Rs 1,07,881.24
+   Firebase: https://penal6-default-rtdb.firebaseio.com
+   Device: 5ed1209afc424d47 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 11/11/2026, 13:24:51 | TM-OGBTXN-S
+   Your SB A/c 8190XXXX0224 has been credited with Rs.1000.00 on 11-11-2026. Available Balance INR 107881.24. Bank Official Toll Free Number 1800-2022-505. OGB
+
+#370 | Last Avl Rs 1,07,138 | Peak Rs 1,27,138
+   Firebase: https://vivek-sign-admin-default-rtdb.firebaseio.com
+   Device: a8e087c409c98921 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 23/10/2026, 12:25:37 | VA-CANBNK-T
+   INR 20,000.00 debited from A/c XXX455 on 23/10/26. Avl Bal INR 1,07,138.00.To stop further debit SMS SUSPECT to 56161, Dial 1930 for cyber fraud.-Canara Bank
+   Peak SMS: 22/10/2026, 16:13:47
+   Your a/c XXX455 CREDITED with INR 1,27,000.00 on 22/10/2026. Avail.bal INR 1,27,138.00. - Canara Bank
+
+#371 | Last Avl Rs 1,06,977.77 | Peak Rs 1,06,977.77
+   Firebase: https://lund-penal-default-rtdb.firebaseio.com
+   Device: c7bbad8fcfab9e47 | Phone: 919301962205 | UPI PIN: NO
+   Last SMS (IST): 12/11/2026, 22:33:43 | JK-ATMSBI-S
+   Dear SBI Customer, Rs.5000 withdrawn at SBI ATM S1NN005348002 from A/cX4178 on 12Nov26 Transaction Number 7095. Available Balance Rs.106977.77. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#372 | Last Avl Rs 1,06,833.82 | Peak Rs 1,91,342.38
+   Firebase: https://rajjko-default-rtdb.firebaseio.com
+   Device: 91226d9bad238f6d | Phone: 919098904742 | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 14:36:31 | JK-PNBSMS-S
+   Ac XX8553 Credited with Rs.6135.00,01-12-2026 11:33:09.Avl Bal Rs.106833.82CR.Helpline 18001800/18002021.Check Cash deposit entry in Passbook/PNBOne-PNB
+   Peak SMS: 17/02/2026, 05:30:00
+   Your Account XXXXX09904 credited by Rs 189520.00 CR on 17/02/2026 at 05:11:58.Available balance is Rs. 191342.38 CR AMCGBK 00019
+
+#373 | Last Avl Rs 1,06,821.04 | Peak Rs 1,06,821.04
+   Firebase: https://abhishek-96dd7-default-rtdb.firebaseio.com
+   Device: 70b2d5a8f7657f04 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 07/11/2026, 13:35:09 | JX-CBSSBI-S
+   Your A/C XXXXX296994 Credited INR 5,000.00 on 07/11/26 -Deposit of Cash at S5BL000032623 CDM. Avl Bal INR 1,06,821.04-SBI
+
+#374 | Last Avl Rs 1,06,624.59 | Peak Rs 1,06,624.59
+   Firebase: https://nanduchachu-4de9a-default-rtdb.firebaseio.com
+   Device: 070eb99d9c424a45 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 14:40:25 | VM-SNRDCB-S
+   Your Account XXXXX00762 credited by Rs 1907.66 CR on 01/12/2026 at 14:39:36.Available balance is Rs. 106624.59 CR SNRDCB 00021
+
+#375 | Last Avl Rs 1,06,593.27 | Peak Rs 1,06,593.27
+   Firebase: https://kiran-8f050-default-rtdb.firebaseio.com
+   Device: eef57e15e71345fd | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 22:01:41 | JD-PNBSMS-S
+   Ac XX5299 Credited with Rs.38945.21,01-12-2026 22:01:22 thru NEFT from IN22633543919127/CENTRAL COALFIELDS LI. Aval Bal 106593.27 CR Helpline 18001800/18002021-PNB
+
+#376 | Last Avl Rs 1,06,482.09 | Peak Rs 1,06,482.09
+   Firebase: https://mstk-2a8d1-default-rtdb.firebaseio.com
+   Device: 24d4584ea184b058 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:27:35 | AD-JKBANK-S
+   A/C XX60676 Credited by INR 30 at 11:24 by mTFR/7006558201/ZAHIR ABAS.A/C Bal is INR 106482.09 Cr, Available Bal is INR 106482.09 Cr JK BANK.
+
+#377 | Last Avl Rs 1,06,158.96 | Peak Rs 1,86,456.96
+   Firebase: https://sachin-1362a-default-rtdb.firebaseio.com
+   Device: 01bb2ef582a45fe2 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 24/11/2026, 19:11:20 | AX-CBSSBI-S
+   Your A/C XXXXX342512 Debited INR 50,000.00 on 24/11/26 -Transferred to GANGA DAIRY LIMITED. Avl Balance INR 1,06,158.96-SBI
+   Peak SMS: 29/10/2026, 07:09:39
+   Your A/C XXXXX342512 Debited INR 6,282.00 on 29/10/26 -Transferred to Mr. AJAY KUMAR GUPTA. Avl Balance INR 1,86,456.96-SBI
+
+#378 | Last Avl Rs 1,06,085.89 | Peak Rs 8,38,095
+   Firebase: https://neha-aabf5-default-rtdb.firebaseio.com
+   Device: cf072db80bb8932d | Phone: — | UPI PIN: NO
+   Last SMS (IST): 23/11/2026, 05:30:00 | JK-CANBNK-S
+   A/c XX196 Dr INR 88,200.00 on 23/11/26 to PARTH TRADER; IMPS: 632715135871; Bal INR 1,06,085.89.Not you?SMS SUSPECT to 56161-CanaraBank
+   Peak SMS: 10/06/2026, 05:30:00
+   Your A/C XXXXX980756 Debited INR 50,600.00 on 10/06/26 -Transferred to Mr. Md Abid Hussain. Avl Balance INR 8,38,095.00-SBI
+
+#379 | Last Avl Rs 1,05,514.77 | Peak Rs 1,06,313.06
+   Firebase: https://tuka-b447b-default-rtdb.firebaseio.com
+   Device: 3a5f45e7a11ddef8 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 21/10/2026, 11:31:08 | VM-CBSSBI-S
+   Your A/C XXXXX860613 Credited INR 10,000.00 on 21/10/26 -Deposit of Cash at S5NN005551625 CDM. Avl Bal INR 1,05,514.77-SBI
+   Peak SMS: 22/08/2025, 05:30:00
+   Your a/c xx 8842 has been debited by INR 11,000.00 by Cheque No. 00186640 in favour of self in cash. AVL Bal is INR 1,06,313.06-Bank of Maharashtra
+
+#380 | Last Avl Rs 1,05,252.89 | Peak Rs 1,05,252.89
+   Firebase: https://kdbhai-aed14-default-rtdb.firebaseio.com
+   Device: dcb251c8a16f25b6 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 08/11/2026, 17:28:44 | JD-CENTBK-T
+   A/c XX7486 debited by Rs. 10000.00 via UPI with Ref No. 378886264853 Total Bal  Rs. 105252.89 Clr Bal  Rs. 105252.89. -CBoI
+
+#381 | Last Avl Rs 1,05,069.39 | Peak Rs 1,35,864.22
+   Firebase: https://raju-4b6cc-default-rtdb.firebaseio.com
+   Device: e76e002ee9aa3d5f | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 19:57:32 | AX-ATMSBI-S
+   Dear SBI Customer, Rs.5000 withdrawn at SBI ATM T1NY007090017 from A/cX9832 on 30Nov26 Transaction Number 1848. Available Balance Rs.105069.39. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+   Peak SMS: 01/10/2026, 05:30:00
+   Dear SBI Customer, Rs.5000 withdrawn at SBI ATM T1NY007090017 from A/cX9832 on 01Oct26 Transaction Number 7130. Available Balance Rs.135864.22. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#382 | Last Avl Rs 1,04,965.62 | Peak Rs 1,05,000
+   Firebase: https://taxisarea-default-rtdb.us-central1.firebasedatabase.app
+   Device: fbddba61ce7debc1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 18:05:39 | VD-BOIIND-T
+   BOI -  Rs 103910.00 Credited(TRF)291877610001478 Disbursement C in your Ac XX1097 on 30-11-2026. .Avl BalRs 104965.62.
+   Peak SMS: 30/11/2026, 18:05:39
+   BOI -  Rs 105000.00 Debited(TRF) 291877610001478 Loan Disbursem in your Ac XX1478 on 30-11-2026. .Avl Bal-105000.00.
+
+#383 | Last Avl Rs 1,04,965.62 | Peak Rs 1,05,000
+   Firebase: https://taxisarea-default-rtdb.firebaseio.com
+   Device: fbddba61ce7debc1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 18:05:39 | VD-BOIIND-T
+   BOI -  Rs 103910.00 Credited(TRF)291877610001478 Disbursement C in your Ac XX1097 on 30-11-2026. .Avl BalRs 104965.62.
+   Peak SMS: 30/11/2026, 18:05:39
+   BOI -  Rs 105000.00 Debited(TRF) 291877610001478 Loan Disbursem in your Ac XX1478 on 30-11-2026. .Avl Bal-105000.00.
+
+#384 | Last Avl Rs 1,04,882 | Peak Rs 1,98,000
+   Firebase: https://fir-f5dfb-default-rtdb.firebaseio.com
+   Device: 7283ebad4300b726 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 27/11/2026, 17:54:46 | VA-TGBSMS-S
+   Your a/c no. XXXXXXXX0089 is credited for Rs.1.00 on 27-11-26 17:54:44 (UPI Ref no 104557965113). Aval Bal Rs. 1,04,882.00 -TRIPURA GRAMIN BANK.
+   Peak SMS: 20/09/2026, 05:30:00
+   Ac XXXXXXXX10089 Credited with Rs.6000.00,20-09-2026 11:20:24. Aval Bal Rs.198000.00 CR. Helpline 18001807777 -Tripura Gramin Bank
+
+#385 | Last Avl Rs 1,04,596.4 | Peak Rs 1,08,882.4
+   Firebase: https://kalu-11558-default-rtdb.firebaseio.com
+   Device: 87118d3f8f7ac62b | Phone: — | UPI PIN: NO
+   Last SMS (IST): 12/11/2026, 19:31:36 | JD-BOBSMS-S
+   Rs.41.00 Dr. from A/C XXXXXX8059 and Cr. to gpay-11256477519@okbizaxis. Ref:274903381659. AvlBal:Rs104596.40(2026:11:12 07:31:27). Not you? Call 18005700/5000-BOB
+   Peak SMS: 09/11/2026, 15:08:51
+   Rs.160.00 Dr. from A/C XXXXXX8059 and Cr. to paytmqr2810050501011mz16ei3oq3x@paytm. Ref:038854252530. AvlBal:Rs108882.40(2026:11:09 03:08:40). Not you? Call 18005700/5000-BOB
+
+#386 | Last Avl Rs 1,04,535.14 | Peak Rs 1,05,118.45
+   Firebase: https://dujfysf-default-rtdb.firebaseio.com
+   Device: 82c7232fad2cdb72 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 16:56:36 | VM-BOIIND-T
+   BOI -  Rs 583.31 Credited(TRF)Loan Coll. From949210110001937 in your Ac XX0008 on 30-11-2026. .Avl Bal-104535.14.
+   Peak SMS: 21/11/2026, 14:11:47
+   BOI -  Rs 1500.00 Credited(TRF)Recovery Using NPATM in your Ac XX0008 on 21-11-2026. .Avl Bal-105118.45.
+
+#387 | Last Avl Rs 1,04,520.39 | Peak Rs 3,37,000
+   Firebase: https://rajjko-default-rtdb.firebaseio.com
+   Device: 7e4c3d2c208405b4 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 11:58:28 | JK-PNBSMS-S
+   Ac XX3958 Debited with Rs.5000.00, 30-11-2026 11:58:08. Aval Bal Rs.104520.39 CR. Helpline 18001800/18002021-PNB
+   Peak SMS: 11/02/2025, 05:30:00
+   Ac XX3958 Credited with Rs.196000.00,11-02-2025 10:09:25 thru NEFT from UDYAN SINGH. Aval Bal 337000.00 CR Helpline 18001800/18002021-PNB
+
+#388 | Last Avl Rs 1,04,198.4 | Peak Rs 2,23,908.63
+   Firebase: https://rexxx-89abb-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: a05d097dfd167f68 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 29/11/2026, 02:03:16 | JK-IDBIBK-S
+   Rs. 654.78 has been spent on your IDBI Bank Credit Card XX XX5291 on 29-11-2026 at WWW AIRTEL IN SI 9940144005 IN. AVL bal Rs. 104198.40. Please call 18002094324, if not used.
+   Peak SMS: 18/10/2026, 18:52:20
+   Rs. 100.00 has been spent on your IDBI Bank Credit Card XX XX5291 on 18-10-2026 at Kehar Singh Sons Muktsar IN. AVL bal Rs. 223908.63. Please call 18002094324, if not used.
+
+#389 | Last Avl Rs 1,04,144.95 | Peak Rs 1,04,144.95
+   Firebase: https://sboss-9f2d7-default-rtdb.firebaseio.com
+   Device: be13f976d7234465 | Phone: 9420301032 | UPI PIN: NO
+   Last SMS (IST): 06/05/2026, 14:39:03 | AD-JJSBNK-S
+   A TRAN of Rs. 100000.00 is Credited On 06/05/2026 To Your A/C No. SB/XX6906.  BAl Rs.104144.95Cr Ref: CBINN62026050618116699 SenderName: NEFT JAYDEEP JJSB Bank
+
+#390 | Last Avl Rs 1,04,050.45 | Peak Rs 1,04,050.45
+   Firebase: https://betaamit-1ce49-default-rtdb.firebaseio.com
+   Device: 461015c3ea97379a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 03/11/2026, 10:37:44 | VM-ATMSBI-S
+   Dear SBI Customer, Rs.10000 withdrawn at SBI ATM T1NH000432256 from A/cX2691 on 03Nov26 Transaction Number 4603. Available Balance Rs.104050.45. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#391 | Last Avl Rs 1,03,935.13 | Peak Rs 1,03,935.13
+   Firebase: https://rohit-sharma-26945-default-rtdb.firebaseio.com
+   Device: d44361d94db13aef | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 10:43:28 | AX-IDBIBK-S
+   IDBI Bank A/c NN39826 credited for INR 200.00 thru UPI. Bal INR 103935.13 (incl. of chq in clg) as of 02 DEC 10:43hr. If not used by you, call 18002094324
+
+#392 | Last Avl Rs 1,03,908.55 | Peak Rs 1,03,908.55
+   Firebase: https://bikash-7a5c3-default-rtdb.firebaseio.com
+   Device: 909ea6788363cad9 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 05/11/2026, 12:11:32 | AD-CBSSBI-S
+   Your A/C XXXXX999438 Debited INR 10,000.00 on 05/11/26 -Transferred to SAVE SOLUTIONS PVT L. Avl Balance INR 1,03,908.55-SBI
+
+#393 | Last Avl Rs 1,03,850.26 | Peak Rs 2,01,752.54
+   Firebase: https://kirmasahi-default-rtdb.firebaseio.com
+   Device: b2bf3e726f993982 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 21:50:11 | VM-IDBIBK-S
+   IDBI Bank Acct XX519 debited for Rs 25.00 on 01-Dec-26; Bal Rs 103850.26 SANJAY CHAURASI credited. UPI:204822353225. To Block UPI send SMS UPIBLOCK <Mob. No> to 07799726511  or call 18002094324-IDBI Bank
+   Peak SMS: 18/11/2026, 15:33:33
+   IDBI Bank A/c NN13519 credited for INR 84265.66 through Net Banking. Bal INR 201752.54 (incl. of chq in clg)  as of 18 NOV 15:33 hrs.
+
+#394 | Last Avl Rs 1,03,343.61 | Peak Rs 1,03,343.61
+   Firebase: https://hospital-07no-25july-default-rtdb.firebaseio.com
+   Device: be3702391e47ef95 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 12:09:18 | AD-CANBNK-S
+   An amount of INR 20,577.00 has been credited to XXXX5620 on 02/12/2026 towards NEFT by Sender LHASA ART, IFSC JAKA0PANAJI, Sender A/c XXXX0003, THE JAMMU AND KASHMIR BANK L, , UTR JAKAH26336024216, Total Avail. Bal INR 103343.61- Canara Bank
+
+#395 | Last Avl Rs 1,02,996.28 | Peak Rs 1,02,996.28
+   Firebase: https://ytyy-96f6a-default-rtdb.firebaseio.com
+   Device: b792564ad4b6d781 | Phone: +919060102370 | UPI PIN: NO
+   Last SMS (IST): 07/10/2026, 05:30:00 | AD-CBSSBI-S
+   Your AC XXXXX430263 Debited INR 1,30,000.00 on 07/10/26 -Towards cash payment by Cheque No.751127. Avl Bal INR 1,02,996.28-SBI
+
+#396 | Last Avl Rs 1,02,795.5 | Peak Rs 1,02,795.5
+   Firebase: https://toxic-da24e-default-rtdb.firebaseio.com
+   Device: e4f9c5d3d6ee6d85 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 18/11/2026, 11:27:10 | AD-ATMSBI-S
+   Dear SBI Customer, Rs.10000 withdrawn at SBI ATM U1BA001343020 from A/cX8266 on 18Nov26 Transaction Number 424. Available Balance Rs.102795.50. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+
+#397 | Last Avl Rs 1,02,681.8 | Peak Rs 6,37,995.91
+   Firebase: https://hospital-42no-15sep-default-rtdb.firebaseio.com
+   Device: d930d3d2c329b73f | Phone: — | UPI PIN: NO
+   Last SMS (IST): 23/11/2026, 15:32:39 | JD-DHARCB-S
+   Your Account XXXXX46543 credited by Rs 100000.00 CR on 23/11/2026 at 15:32:01.Available balance is Rs. 102681.80 CR DHARCB 00019
+   Peak SMS: 14/10/2026, 16:29:41
+   INR 5,00,000.00 debited from A/c XXXX3445 on 14/10/2026 by cheque. Avl Bal INR 6,37,995.91. Positive Pay mandatory for high-value cheques from 01/09/25. Visit Canara Bank website. -Canara Bank
+
+#398 | Last Avl Rs 1,02,522.04 | Peak Rs 9,47,326.86
+   Firebase: https://puajsks96-default-rtdb.firebaseio.com
+   Device: 75c66d480bbe346a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 14:10:41 | JD-CBSSBI-S
+   Your A/C XXXXX032390 Credited INR 8,000.00 on 30/11/26 -Deposit of Cash at S5NK030521621 CDM. Avl Bal INR 1,02,522.04-SBI
+   Peak SMS: 21/11/2026, 16:14:07
+   Chq 375298 for INR 4,500.00 recd in clearing debited from AC XXXXX032390, Avl bal INR 9,47,326.86 - SBI
+
+#399 | Last Avl Rs 1,01,943 | Peak Rs 1,01,943
+   Firebase: https://idjdhsisgdvd-default-rtdb.firebaseio.com
+   Device: 68b3699454e11665 | Phone: 918851747630 | UPI PIN: NO
+   Last SMS (IST): 21/09/2026, 05:30:00 | JD-CBSSBI-S
+   Your A/C XXXXX778512 Credited INR 16,320.00 on 21/09/26 -Deposited by Cash by kiran devi. Avl Bal INR 1,01,943.00-SBI
+
+#400 | Last Avl Rs 1,01,702.77 | Peak Rs 1,01,702.77
+   Firebase: https://bhavnagar-530ca-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: d4246272b11c8164 | Phone: +916901956043 | UPI PIN: NO
+   Last SMS (IST): 06/11/2026, 09:59:23 | JX-CBSSBI-S
+   Your A/C XXXXX700621 Credited INR 1,00,000.00 on 06/11/26 -Deposit by transfer from Mr. ABU BOKKAR MONDA. Avl Bal INR 1,01,702.77-SBI
+
+#401 | Last Avl Rs 1,01,680.86 | Peak Rs 1,01,680.86
+   Firebase: https://amsi-8308b-default-rtdb.firebaseio.com
+   Device: 134835fd4c01a04c | Phone: — | UPI PIN: NO
+   Last SMS (IST): 24/06/2024, 05:30:00 | JM-BOIIND
+   BOI -  Rs.4800.00 Credited to your Ac XX4441 on 24-06-24 by UPI ref No.417620190900.Avl Bal 101680.86
+
+#402 | Last Avl Rs 1,01,524.85 | Peak Rs 1,35,652
+   Firebase: https://rupesh-9a0ec-default-rtdb.firebaseio.com
+   Device: bc67c5b3a3f45846 | Phone: 8696769606 | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 11:52:02 | VA-PNBSMS-S
+   A/c XX5099 debited with Rs.2000.00,02-12-2026 11:51:38,RRN633611001802  thru card XX1371 . Out of 5 free txn (3 in Metro) on Non-PNB ATM, you utilized 0-Metro and 1-NonMetro. Chrgs applicable as per policy. Bal Rs.101524.85 CR. If not done, fwd SMS to 9264092640 to block card/call 18001800/18002021-PNB
+   Peak SMS: 16/06/2026, 05:30:00
+   Your A/C XXXXX011633 Credited INR 2,000.00 on 16/06/26 -Deposited by Cash by SELF. Avl Bal INR 1,35,652.00-SBI
+
+#403 | Last Avl Rs 1,01,500 | Peak Rs 1,01,500
+   Firebase: https://amit-fd796-default-rtdb.firebaseio.com
+   Device: 65f7ca5aca5b4d8a | Phone: — | UPI PIN: NO
+   Last SMS (IST): 19/11/2026, 13:43:27 | JD-CANBNK-S
+   INR 1,00,000.00 credited to A/c XXX926 on 19/11/2026 towards Fund transfer from AAVARAMPOOSHG. Total Avail. Bal. INR 1,01,500.00. -Canara Bank
+
+#404 | Last Avl Rs 1,01,339.1 | Peak Rs 1,01,339.1
+   Firebase: https://mirnal-e94af-default-rtdb.firebaseio.com
+   Device: 8841fb337c98af57 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 20/11/2026, 11:40:39 | JK-CBSSBI-S
+   Dear Customer, Your A/C XXXXX598683 has a Cash withdrawal of Rs 1,00,000.00 on 20/11/26 . Avl Bal Rs 1,01,339.10.-SBI
+
+#405 | Last Avl Rs 1,01,326.22 | Peak Rs 6,48,843.53
+   Firebase: https://ytyy-96f6a-default-rtdb.firebaseio.com
+   Device: 7ed268885669f085 | Phone: +919430881622 | UPI PIN: NO
+   Last SMS (IST): 26/11/2026, 16:48:03 | AX-CBSSBI-S
+   Your A/C XXXXX290148 Credited INR 14,000.00 on 26/11/26 -Deposit by transfer from ZERO MASS PRIVATE LI. Avl Bal INR 1,01,326.22-SBI
+   Peak SMS: 02/11/2026, 11:21:11
+   Your A/C XXXXX290148 Debited INR 6,00,759.00 on 02/11/26 -Transferred to SAHARA TRADING. Avl Balance INR 6,48,843.53-SBI
+
+#406 | Last Avl Rs 1,01,284.36 | Peak Rs 1,71,284.36
+   Firebase: https://apna-mind-default-rtdb.firebaseio.com
+   Device: fad0c362a6993cc7 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 02/12/2026, 12:19:10 | JK-INDBNK-S
+   Sent Rs.70000.00 from A/c *3615 on 02-12-26 to SAIS JEWELLERS.RRN 199702832815.Avl Bal Rs.101284.36.Not you?SMS BLOCK to 9289592895-Indian Bank
+   Peak SMS: 02/12/2026, 10:04:18
+   Your A/c *3615 is credited with Rs.3000.00 on 02-12-26 by VIJAYA BHASKAR GANGANAPALLI. RRN 684209062342. Available balance is Rs. 171284.36 - Indian Bank
+
+#407 | Last Avl Rs 1,01,107.02 | Peak Rs 1,59,892.01
+   Firebase: https://dipak-345ad-default-rtdb.firebaseio.com
+   Device: 690f4922b6cc1a35 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 16/10/2026, 16:43:55 | VM-BOBSMS-S
+   Rs.9500.00 Dr. from A/C XXXXXX5427 and Cr. to MAB0450110A0278939@Yesbank. Ref:124720192225. AvlBal:Rs101107.02(2026:10:16 04:43:50). Not you? Call 18005700/5000-BOB
+   Peak SMS: 22/09/2026, 05:30:00
+   Rs.202.00 Dr. from A/C XXXXXX5427 and Cr. to VIINAPPUPE@ybl. Ref:696589827282. AvlBal:Rs159892.01(2026:09:22 04:27:37). Not you? Call 18005700/5000-BOB
+
+#408 | Last Avl Rs 1,00,930.45 | Peak Rs 3,49,500.63
+   Firebase: https://raju-bda90-default-rtdb.firebaseio.com
+   Device: 5810f7549f413661 | Phone: +916006566474 | UPI PIN: NO
+   Last SMS (IST): 30/11/2026, 19:55:57 | AD-JKBANK-S
+   A/C XX01401 Credited by INR 15100 at 19:53 by mTFR/7889379994/HILAL AHMA.A/C Bal is INR 100930.45 Cr, Available Bal is INR 100930.45 Cr JK BANK.
+   Peak SMS: 26/05/2026, 05:30:00
+   A/C XX01401 debited by INR 2000 at 15:52 by mTFR/6006566474/SUMI JAN.Bal INR 349500.63 Cr.To dispute,call 18008902122 or SMS BLOCK 01401 to 8657973208.JK BANK
+
+#409 | Last Avl Rs 1,00,252.11 | Peak Rs 1,00,252.11
+   Firebase: https://parmod-2752c-default-rtdb.firebaseio.com
+   Device: de792fdbf57d2a28 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 18/11/2026, 13:16:20 | AX-BLDCCB-S
+   Your Account XXXXX63204 debited by Rs 30000.00 DR on 18/11/2026 at 13:15:47.Available balance is Rs. 100252.11 CR BLDCCB
+
+#410 | Last Avl Rs 1,00,226.64 | Peak Rs 1,00,226.64
+   Firebase: https://rani15-default-rtdb.firebaseio.com
+   Device: ae64742b4eb645b1 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 14:39:50 | JD-BOIIND-S
+   BOI -  Rs 100,000.00 Credited in your Ac XX3612 on 01-12-2026 By NEFTINWARD HDFCH01439829658/VARIOFIL INDU .Avl Bal 100226.64
+
+#411 | Last Avl Rs 1,00,064 | Peak Rs 3,31,332
+   Firebase: https://jiji-2a874-default-rtdb.firebaseio.com
+   Device: 8198dc06e8fede80 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 10/11/2026, 15:02:21 | JK-CBSSBI-S
+   Your AC XXXXX744288 Debited INR 2,50,000.00 on 10/11/26 -Towards cash payment by Cheque No.016587. Avl Bal INR 1,00,064.00-SBI
+   Peak SMS: 11/08/2026, 18:00:38
+   Your A/C XXXXX744288 Credited INR 25,500.00 on 11/08/26 -Deposit by transfer from MB UNIT OF SOCIO EQU. Avl Bal INR 3,31,332.00-SBI
+
+#412 | Last Avl Rs 1,00,000 | Peak Rs 5,00,000
+   Firebase: https://ufyvucyyc-default-rtdb.firebaseio.com
+   Device: 5ea30dbe8613a359 | Phone: — | UPI PIN: NO
+   Last SMS (IST): 01/12/2026, 14:23:39 | JD-SIDSRI-S
+   You have deposited Rs.100000.00 to your account 34 / 17400217 on 01/12/2026 Your available balance is Rs100000.00  -Siddhasiri
+   Peak SMS: 01/08/2025, 05:30:00
+   You have withdrawn Rs.4671.00 from your account 34 / 13302820 on 01/08/2025 By Transfer Your available balance is Rs 500000.00 Credit -Siddhasiri
+
+#413 | Last Avl Rs 1,00,000 | Peak Rs 1,00,000
+   Firebase: https://mukesh1-bbd2b-default-rtdb.firebaseio.com
+   Device: 72c7d084c3e75edc | Phone: +917093171349 | UPI PIN: NO
+   Last SMS (IST): 20/11/2026, 13:20:24 | JK-CBSSBI-S
+   Dear Customer, Your A/C XXXXX155002 has a credit by Cheque of Rs 1,00,000.00 on 20/11/26. Avl Bal Rs 1,00,000.00.-SBI
+
+#414 | Last Avl Rs 1,00,000 | Peak Rs 1,00,000
+   Firebase: https://chanddj-80787-default-rtdb.firebaseio.com
+   Device: 7afb3e10b732a46b | Phone: 918260608781 | UPI PIN: NO
+   Last SMS (IST): 20/10/2026, 17:54:55 | JX-ATMSBI-S
+   Dear SBI Customer, Rs.19000 withdrawn at SBI ATM S1BN000169073 from A/cX8595 on 20Oct26 Transaction Number 9470. Available Balance Rs.100000.00. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
