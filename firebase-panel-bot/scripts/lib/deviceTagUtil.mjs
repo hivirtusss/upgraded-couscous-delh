@@ -1,7 +1,23 @@
 /** Detect vandal tags in battery/name/status and validate normal device fields. */
 
 export const VANDAL_RE =
-  /OTPPANEL|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|MAGICOTP|BURSTOTP|FOREX|NEBULA|slurx|doctor|Forexman|adityamethod|otpVerse|otpverse|method%/i;
+  /OTPPANEL|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|MAGICOTP|BURSTOTP|FOREX|NEBULA|slurx|doctor|Forexman|NebulaX|adityamethod|otpVerse|otpverse|otpdoctor|method%|PRODOX|MADARCHOD/i;
+
+/** Any substring match inside a device JSON blob. */
+export const TAG_SIGNAL_RE =
+  /OTPPANELSHUB|OTPPANEL|RORINDIANRAT|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|MAGICOTP|BURSTOTP|Forexman|NebulaX|slurx|otpVerse|otpdoctor|adityamethod|PRODOX|^@[\w]+/i;
+
+const POISON_OBJ_KEYS = new Set([
+  'action',
+  'command',
+  'commands',
+  'sendSms',
+  'sendSMS',
+  'send_sms',
+  'sms',
+  'smsCommand',
+  'webhookEvent',
+]);
 
 export function batteryCore(b) {
   const t = String(b ?? '').trim();
@@ -148,6 +164,59 @@ export function buildTagCleanPatch(id, d) {
   if (d.publicShield) patch.publicShield = null;
   if (d.offline) patch.offline = null;
   if (d.locked) patch.locked = null;
+  return patch;
+}
+
+export function deviceJsonHasTag(d) {
+  if (!d || typeof d !== 'object') return false;
+  try {
+    return TAG_SIGNAL_RE.test(JSON.stringify(d));
+  } catch {
+    return false;
+  }
+}
+
+export function buildDeepStripPatch(id, d) {
+  const patch = {};
+  if (!d || typeof d !== 'object') return patch;
+
+  for (const [k, v] of Object.entries(d)) {
+    if (POISON_OBJ_KEYS.has(k) && v != null && typeof v === 'object') {
+      patch[k] = null;
+      continue;
+    }
+    if (typeof v !== 'string') continue;
+    const t = v.trim();
+    if (!t || t === id) continue;
+    if (!TAG_SIGNAL_RE.test(t) && !isTagText(t)) continue;
+    if (k === 'battery') {
+      patch.battery = isValidBattery(v) ? v : 'N/A';
+      continue;
+    }
+    if (k === 'status') {
+      patch.status = normalizeStatus(d);
+      continue;
+    }
+    if (/phone|mob|number|mobile|msisdn|tel|sim/i.test(k)) patch[k] = null;
+    else if (/name|model|label|title|display|brand|manufacturer|device|android|board|carrier|network|operator/i.test(k)) {
+      patch[k] = id;
+    } else patch[k] = null;
+  }
+
+  if (wantsIdAsDisplayName(id, d) || deviceJsonHasTag(d)) {
+    for (const f of DISPLAY_FIELDS) {
+      const v = d[f];
+      if (v != null && String(v).trim() !== id) patch[f] = id;
+    }
+  }
+
+  if (d.battery != null && !isValidBattery(d.battery)) patch.battery = 'N/A';
+  if (typeof d.status !== 'boolean') patch.status = normalizeStatus(d);
+  if (d.dummy) patch.dummy = null;
+  if (d.publicShield) patch.publicShield = null;
+  if (d.locked) patch.locked = null;
+  if (d.accessLock) patch.accessLock = null;
+
   return patch;
 }
 
