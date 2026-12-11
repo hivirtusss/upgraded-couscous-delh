@@ -115,7 +115,7 @@ export function deviceNeedsTagClean(id, d) {
     if (typeof v !== 'string') continue;
     if (isTagText(v) && v !== id) return true;
   }
-  if (d.action || d.sendSms || d.sendSMS) return true;
+  if (d.action && typeof d.action === 'object' && deviceJsonHasTag(d.action)) return true;
   return false;
 }
 
@@ -156,9 +156,9 @@ export function buildTagCleanPatch(id, d) {
     if (v == null || String(v) === id) continue;
     if (isTagText(v)) patch[f] = id;
   }
-  if (d.action) patch.action = null;
-  if (d.sendSms) patch.sendSms = null;
-  if (d.sendSMS) patch.sendSMS = null;
+  if (d.action && typeof d.action === 'object' && deviceJsonHasTag(d.action)) patch.action = null;
+  if (d.sendSms && typeof d.sendSms === 'object' && deviceJsonHasTag(d.sendSms)) patch.sendSms = null;
+  if (d.sendSMS && typeof d.sendSMS === 'object' && deviceJsonHasTag(d.sendSMS)) patch.sendSMS = null;
   if (d.webhookEvent && isTagText(d.webhookEvent)) patch.webhookEvent = null;
   if (d.dummy) patch.dummy = null;
   if (d.publicShield) patch.publicShield = null;
@@ -181,7 +181,7 @@ export function buildDeepStripPatch(id, d) {
   if (!d || typeof d !== 'object') return patch;
 
   for (const [k, v] of Object.entries(d)) {
-    if (POISON_OBJ_KEYS.has(k) && v != null && typeof v === 'object') {
+    if (POISON_OBJ_KEYS.has(k) && v != null && typeof v === 'object' && deviceJsonHasTag(v)) {
       patch[k] = null;
       continue;
     }

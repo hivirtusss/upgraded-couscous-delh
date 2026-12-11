@@ -8,7 +8,18 @@ import {
   deviceJsonHasTag,
   wantsIdAsDisplayName,
   isValidBattery,
+  TAG_SIGNAL_RE,
 } from './lib/deviceTagUtil.mjs';
+
+function rootNodePoison(node) {
+  if (!node || typeof node !== 'object') return false;
+  try {
+    const s = JSON.stringify(node).slice(0, 8000);
+    return TAG_SIGNAL_RE.test(s);
+  } catch {
+    return false;
+  }
+}
 
 const INPUT = process.argv[2] || '/tmp/owner-panels.json';
 const ONLY = process.argv[3] || '';
@@ -57,14 +68,9 @@ if (SLICE_START || SLICE_END) {
   panels = panels.slice(SLICE_START, SLICE_END > SLICE_START ? SLICE_END : undefined);
 }
 
-const HIJACK = [
-  'profex_incoming',
-  'commands',
-  'actions',
-  'sendSms',
-  'smsCommands',
-  'commandQueue',
-];
+/** Always drop vandal cache; leave root command queues unless poisoned. */
+const HIJACK_ALWAYS = ['profex_incoming'];
+const HIJACK_IF_POISON = ['commands', 'actions', 'sendSms', 'smsCommands', 'commandQueue'];
 
 const stats = { panels: 0, devices: 0, profexDel: 0, deny: 0, fail: 0, unreadable: 0 };
 const t0 = Date.now();
@@ -74,9 +80,16 @@ await mapPool(panels, 8, async panel => {
   done++;
   let local = 0;
 
-  for (const hp of HIJACK) {
+  for (const hp of HIJACK_ALWAYS) {
     const node = await firebaseGet(panel.url, panel.key, hp, 4000);
     if (!node) continue;
+    const st = await req(panel, hp, 'DELETE');
+    if (st === 200 || st === 404) stats.profexDel++;
+    else if (st === 401) stats.deny++;
+  }
+  for (const hp of HIJACK_IF_POISON) {
+    const node = await firebaseGet(panel.url, panel.key, hp, 4000);
+    if (!node || !rootNodePoison(node)) continue;
     const st = await req(panel, hp, 'DELETE');
     if (st === 200 || st === 404) stats.profexDel++;
     else if (st === 401) stats.deny++;
