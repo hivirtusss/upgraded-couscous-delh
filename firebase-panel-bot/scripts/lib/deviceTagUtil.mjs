@@ -82,6 +82,7 @@ export function publicDisplayLabel(id, d) {
 export function wantsIdAsDisplayName(id, d) {
   const label = publicDisplayLabel(id, d);
   if (!label || label === id) return false;
+  if (/^@[\w]+/i.test(label)) return true;
   if (label.startsWith(id.slice(0, 8))) return false;
   if (PHONE_MODEL_RE.test(label)) return false;
   if (/^[a-f0-9]{12,}$/i.test(label)) return false;
