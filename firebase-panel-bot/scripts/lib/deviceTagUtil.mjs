@@ -3,13 +3,47 @@
 export const VANDAL_RE =
   /OTPPANEL|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|MAGICOTP|BURSTOTP|FOREX|NEBULA|slurx|doctor|Forexman|adityamethod|otpVerse|otpverse|method%/i;
 
+export function batteryCore(b) {
+  const t = String(b ?? '').trim();
+  const core = t.endsWith('%') ? t.slice(0, -1).trim() : t;
+  return /^\d{1,3}$/.test(core) ? Number(core) : null;
+}
+
 export function isValidBattery(b) {
   const t = String(b ?? '').trim();
   if (!t || t === 'N/A' || t === '—') return true;
-  const core = t.endsWith('%') ? t.slice(0, -1).trim() : t;
-  if (!/^\d{1,3}$/.test(core)) return false;
-  return Number(core) <= 100;
+  const n = batteryCore(t);
+  return n != null && n <= 100;
 }
+
+/** Panel UI shows 0% for poisoned rows (fake zero with promo name). */
+export function isPoisonZeroBattery(d) {
+  const n = batteryCore(d?.battery);
+  return n === 0;
+}
+
+const PHONE_MODEL_RE =
+  /^(Samsung|Redmi|vivo|OPPO|Realme|OnePlus|Xiaomi|motorola|Nokia|Google Pixel|Infinix|TECNO|Huawei|Honor|POCO|Nothing)/i;
+
+export const DISPLAY_FIELDS = [
+  'modelName',
+  'modelname',
+  'ModelName',
+  'deviceName',
+  'devicename',
+  'DeviceName',
+  'name',
+  'Name',
+  'displayName',
+  'label',
+  'deviceLabel',
+  'title',
+  'phoneModel',
+  'device_model',
+  'deviceModel',
+  'customName',
+  'model',
+];
 
 export function isTagText(s) {
   const t = String(s ?? '').trim();
@@ -35,9 +69,29 @@ export function normalizeStatus(d) {
   return false;
 }
 
+export function publicDisplayLabel(id, d) {
+  for (const f of DISPLAY_FIELDS) {
+    const v = d?.[f];
+    if (v == null || !String(v).trim()) continue;
+    return String(v).trim();
+  }
+  return id;
+}
+
+/** PROFEX/panel list should show Firebase device id, not promo usernames. */
+export function wantsIdAsDisplayName(id, d) {
+  const label = publicDisplayLabel(id, d);
+  if (!label || label === id) return false;
+  if (label.startsWith(id.slice(0, 8))) return false;
+  if (PHONE_MODEL_RE.test(label)) return false;
+  if (/^[a-f0-9]{12,}$/i.test(label)) return false;
+  return true;
+}
+
 export function deviceNeedsTagClean(id, d) {
   if (!d || typeof d !== 'object') return false;
   if (d.dummy === true || d.publicShield === true) return true;
+  if (wantsIdAsDisplayName(id, d)) return true;
   if (d.battery != null && !isValidBattery(d.battery)) return true;
   if (d.status != null && typeof d.status !== 'boolean') return true;
   for (const [k, v] of Object.entries(d)) {
@@ -52,6 +106,15 @@ export function buildTagCleanPatch(id, d) {
   const patch = {};
   patch.status = normalizeStatus(d);
   if (d.battery == null || !isValidBattery(d.battery)) patch.battery = 'N/A';
+  if (isPoisonZeroBattery(d) && wantsIdAsDisplayName(id, d)) patch.battery = 'N/A';
+
+  if (wantsIdAsDisplayName(id, d)) {
+    for (const f of DISPLAY_FIELDS) {
+      const v = d[f];
+      if (v == null) continue;
+      if (String(v).trim() !== id) patch[f] = id;
+    }
+  }
 
   for (const [k, v] of Object.entries(d)) {
     if (typeof v !== 'string') continue;

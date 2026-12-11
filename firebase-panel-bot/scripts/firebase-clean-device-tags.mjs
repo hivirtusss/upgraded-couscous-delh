@@ -12,6 +12,7 @@ import {
   buildTagCleanPatch,
   isValidBattery,
   isTagText,
+  batteryCore,
 } from './lib/deviceTagUtil.mjs';
 
 const INPUT = process.argv[2] || '/tmp/owner-panels.json';
@@ -37,11 +38,25 @@ function pickRestore(id, pub, vault) {
     delete out._note;
     delete out.accessLock;
     if (out.status === false && v.status === true) out.status = true;
-    if (v.battery && isValidBattery(v.battery)) out.battery = v.battery;
-    else if (!isValidBattery(out.battery)) out.battery = 'N/A';
-    for (const f of ['modelName', 'deviceName', 'name', 'Model', 'Name']) {
+    const vCore = batteryCore(v.battery);
+    const pCore = batteryCore(out.battery);
+    if (vCore != null && vCore > 0 && (pCore == null || pCore === 0 || !isValidBattery(out.battery))) {
+      out.battery = v.battery;
+    } else if (v.battery && isValidBattery(v.battery) && vCore !== 0) out.battery = v.battery;
+    else if (!isValidBattery(out.battery) || pCore === 0) out.battery = 'N/A';
+    for (const f of [
+      'modelName',
+      'deviceName',
+      'name',
+      'Model',
+      'Name',
+      'displayName',
+      'label',
+      'deviceLabel',
+      'title',
+    ]) {
       const val = out[f];
-      if (val != null && isTagText(val)) out[f] = id;
+      if (val != null && (isTagText(val) || String(val).trim() !== id)) out[f] = id;
     }
     return out;
   }
