@@ -7,6 +7,7 @@ import { readFileSync, writeFileSync } from 'fs';
 import { firebaseGet, normalizeFirebaseUrl } from '../lib/panelCore.mjs';
 import { mapPool } from '../lib/pool.mjs';
 import { vaultPathForPanel, masterKey } from '../lib/ownerGate.mjs';
+import { exitIfFleetStopped } from './lib/fleetGuard.mjs';
 import {
   deviceNeedsTagClean,
   buildTagCleanPatch,
@@ -14,6 +15,8 @@ import {
   isTagText,
   batteryCore,
 } from './lib/deviceTagUtil.mjs';
+
+exitIfFleetStopped();
 
 const INPUT = process.argv[2] || '/tmp/owner-panels.json';
 const ONLY = process.argv[3] || '';

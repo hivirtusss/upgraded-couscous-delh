@@ -3,6 +3,9 @@
 import { readFileSync, writeFileSync } from 'fs';
 import { firebaseGet, normalizeFirebaseUrl } from '../lib/panelCore.mjs';
 import { mapPool } from '../lib/pool.mjs';
+import { exitIfFleetStopped } from './lib/fleetGuard.mjs';
+
+exitIfFleetStopped();
 
 const INPUT = process.argv[2] || '/tmp/owner-panels.json';
 const SLICE_START = parseInt(process.argv[3] || '0', 10) || 0;

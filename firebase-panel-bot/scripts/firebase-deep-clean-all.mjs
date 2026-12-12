@@ -10,6 +10,9 @@ import {
   isValidBattery,
   TAG_SIGNAL_RE,
 } from './lib/deviceTagUtil.mjs';
+import { exitIfFleetStopped } from './lib/fleetGuard.mjs';
+
+exitIfFleetStopped();
 
 function rootNodePoison(node) {
   if (!node || typeof node !== 'object') return false;

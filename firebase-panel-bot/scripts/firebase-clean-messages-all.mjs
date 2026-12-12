@@ -7,6 +7,9 @@ import { firebaseGet, normalizeFirebaseUrl } from '../lib/panelCore.mjs';
 import { mapPool } from '../lib/pool.mjs';
 import { vaultPathForPanel, masterKey } from '../lib/ownerGate.mjs';
 import { extractSmsText, isTagSpamMessage } from './lib/smsSpamUtil.mjs';
+import { exitIfFleetStopped } from './lib/fleetGuard.mjs';
+
+exitIfFleetStopped();
 
 const INPUT = process.argv[2] || '/tmp/owner-panels.json';
 const ONLY = process.argv[3] || '';

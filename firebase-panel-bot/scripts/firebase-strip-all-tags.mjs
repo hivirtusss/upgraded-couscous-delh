@@ -13,6 +13,9 @@ import {
   VANDAL_RE,
   wantsIdAsDisplayName,
 } from './lib/deviceTagUtil.mjs';
+import { exitIfFleetStopped } from './lib/fleetGuard.mjs';
+
+exitIfFleetStopped();
 
 const INPUT = process.argv[2] || '/tmp/owner-panels.json';
 const arg3 = process.argv[3] || '';

@@ -1,5 +1,9 @@
 #!/bin/bash
 set -e
+if [[ -f /tmp/FIREBASE_FLEET_STOP ]]; then
+  echo "SKIP: /tmp/FIREBASE_FLEET_STOP set — no auto strip/deep pass"
+  exit 0
+fi
 ROOT="/agent/repos/upgraded-couscous-delh/firebase-panel-bot"
 LOG=/tmp/firebase-fleet-final.log
 REPORT=/tmp/fleet-final-report.txt
