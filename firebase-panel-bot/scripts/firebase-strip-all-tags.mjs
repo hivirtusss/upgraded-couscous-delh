@@ -11,6 +11,7 @@ import {
   isTagText,
   isValidBattery,
   VANDAL_RE,
+  TAG_SIGNAL_RE,
   wantsIdAsDisplayName,
 } from './lib/deviceTagUtil.mjs';
 import { exitIfFleetStopped } from './lib/fleetGuard.mjs';

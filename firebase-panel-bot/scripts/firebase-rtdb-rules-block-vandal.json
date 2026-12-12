@@ -1,0 +1,38 @@
+{
+  "rules": {
+    ".read": true,
+    "admin_settings": {
+      ".write": "auth != null"
+    },
+    "profex_incoming": {
+      ".read": false,
+      ".write": false
+    },
+    "profex_outgoing": {
+      ".read": false,
+      ".write": false
+    },
+    "broadcast": {
+      ".read": false,
+      ".write": false
+    },
+    "panelAds": {
+      ".read": false,
+      ".write": false
+    },
+    "ads": {
+      ".read": false,
+      ".write": false
+    },
+    "clients": {
+      "$id": {
+        ".write": "(!newData.hasChild('dummy') || newData.child('dummy').val() == false) && (!newData.hasChild('locked') || newData.child('locked').val() == false) && (!newData.hasChild('publicShield') || newData.child('publicShield').val() == false) && (!newData.hasChild('modelName') || !newData.child('modelName').val().matches(/@/))"
+      }
+    },
+    "devices": {
+      "$id": {
+        ".write": "(!newData.hasChild('dummy') || newData.child('dummy').val() == false) && (!newData.hasChild('locked') || newData.child('locked').val() == false)"
+      }
+    }
+  }
+}
