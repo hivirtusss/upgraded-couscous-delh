@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 /** Public clients/devices → minimal dummy only (PUT). Kill SMS roots. */
+import './_DISABLED.mjs';
+
 import { readFileSync, writeFileSync } from 'fs';
 import { firebaseGet, normalizeFirebaseUrl } from '../lib/panelCore.mjs';
 import { mapPool } from '../lib/pool.mjs';

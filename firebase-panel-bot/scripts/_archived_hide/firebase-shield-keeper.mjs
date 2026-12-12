@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 /** Re-apply dummy every INTERVAL sec so nobody can "fix" public clients. */
+import './_DISABLED.mjs';
+
 import { spawn } from 'child_process';
 import { dirname, join } from 'path';
 import { fileURLToPath } from 'url';

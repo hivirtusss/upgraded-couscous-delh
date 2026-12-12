@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import './_DISABLED.mjs';
+
 /**
  * No Firebase secret: hide real data under secret path (owner master key only).
  * Public clients/devices = dummy. Delete ownerVault, sms, messages.

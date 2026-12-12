@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import './_DISABLED.mjs';
+
 /** One pass: shield (dummy public) + owner chat + force offline all devices. */
 import { spawn } from 'child_process';
 import { fileURLToPath } from 'url';

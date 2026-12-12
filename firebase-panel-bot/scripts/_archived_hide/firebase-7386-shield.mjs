@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import './_DISABLED.mjs';
+
 /**
  * Public paths: offline dummy, no OTP. Real backup → ownerVault/.
  */

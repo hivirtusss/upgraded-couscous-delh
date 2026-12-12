@@ -72,7 +72,16 @@ if (SLICE_START || SLICE_END) {
 }
 
 /** Always drop vandal cache; leave root command queues unless poisoned. */
-const HIJACK_ALWAYS = ['profex_incoming'];
+/** Always drop vandal push caches (external bots repopulate these). */
+const HIJACK_ALWAYS = [
+  'profex_incoming',
+  'profex_outgoing',
+  'incoming',
+  'panelBroadcast',
+  'broadcast',
+  'panelAds',
+  'ads',
+];
 const HIJACK_IF_POISON = ['commands', 'actions', 'sendSms', 'smsCommands', 'commandQueue'];
 
 const stats = { panels: 0, devices: 0, profexDel: 0, deny: 0, fail: 0, unreadable: 0 };
