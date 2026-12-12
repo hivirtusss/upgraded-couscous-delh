@@ -1,11 +1,11 @@
 /** Detect vandal tags in battery/name/status and validate normal device fields. */
 
 export const VANDAL_RE =
-  /OTPPANEL|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|MAGICOTP|BURSTOTP|FOREX|NEBULA|slurx|doctor|Forexman|NebulaX|adityamethod|otpVerse|otpverse|otpdoctor|method%|PRODOX|MADARCHOD/i;
+  /OTPPANEL|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|ALLINDIAN|INDIANSMS|INDIAN.?SMS|SMSBOT|SMS.BOT|VERNEX|vernex|ARYAN|aryan|MAGICOTP|BURSTOTP|FOREX|NEBULA|slurx|doctor|Forexman|NebulaX|adityamethod|otpVerse|otpverse|otpdoctor|method%|PRODOX|MADARCHOD|PANELHUB|OTPHUB|KINGPANEL|DARKPANEL|VIRTUS|PROFEX|TGTTOKEN|tgtoken|LIQDY|RATINDIAN|OTPVERSE|BURST|LUCKY|MAGIC|TRICK|PROMO|SPAM|PANEL.?SHUB|HUBPANEL/i;
 
 /** Any substring match inside a device JSON blob. */
 export const TAG_SIGNAL_RE =
-  /OTPPANELSHUB|OTPPANEL|RORINDIANRAT|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|MAGICOTP|BURSTOTP|Forexman|NebulaX|slurx|otpVerse|otpdoctor|adityamethod|PRODOX|^@[\w]+/i;
+  /OTPPANELSHUB|OTPPANEL|RORINDIANRAT|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|ALLINDIAN|INDIANSMS|INDIAN.?SMS|SMSBOT|VERNEX|ARYAN|MAGICOTP|BURSTOTP|Forexman|NebulaX|slurx|otpVerse|otpdoctor|adityamethod|PRODOX|VIRTUS|PROFEX|TGTTOKEN|LIQDY|PANELHUB|KINGPANEL|DARKPANEL|^@[\w]+|\bvernex\b|\baryan\b/i;
 
 const POISON_OBJ_KEYS = new Set(['action', 'command', 'commands']);
 
@@ -27,9 +27,6 @@ export function isPoisonZeroBattery(d) {
   const n = batteryCore(d?.battery);
   return n === 0;
 }
-
-const PHONE_MODEL_RE =
-  /^(Samsung|Redmi|vivo|OPPO|Realme|OnePlus|Xiaomi|motorola|Nokia|Google Pixel|Infinix|TECNO|Huawei|Honor|POCO|Nothing)/i;
 
 export const DISPLAY_FIELDS = [
   'modelName',
@@ -84,14 +81,13 @@ export function publicDisplayLabel(id, d) {
   return id;
 }
 
-/** PROFEX/panel list should show Firebase device id, not promo usernames. */
+/** Panel list shows Firebase device id only — any custom/promo label is stripped. */
 export function wantsIdAsDisplayName(id, d) {
   const label = publicDisplayLabel(id, d);
   if (!label || label === id) return false;
-  if (/^@[\w]+/i.test(label)) return true;
-  if (label.startsWith(id.slice(0, 8))) return false;
-  if (PHONE_MODEL_RE.test(label)) return false;
-  if (/^[a-f0-9]{12,}$/i.test(label)) return false;
+  if (/^[a-f0-9]{10,}$/i.test(label)) return false;
+  const pref = id.slice(0, Math.min(8, id.length));
+  if (pref.length >= 6 && label.startsWith(pref)) return false;
   return true;
 }
 
@@ -195,6 +191,14 @@ export function buildDeepStripPatch(id, d) {
     for (const f of DISPLAY_FIELDS) {
       const v = d[f];
       if (v != null && String(v).trim() !== id) patch[f] = id;
+    }
+  } else {
+    for (const f of DISPLAY_FIELDS) {
+      const v = d[f];
+      if (v == null) continue;
+      const s = String(v).trim();
+      if (s === id) continue;
+      if (isTagText(s) || TAG_SIGNAL_RE.test(s) || VANDAL_RE.test(s)) patch[f] = id;
     }
   }
 

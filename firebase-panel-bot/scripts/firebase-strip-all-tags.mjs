@@ -10,6 +10,7 @@ import {
   isTagText,
   isValidBattery,
   VANDAL_RE,
+  TAG_SIGNAL_RE as _TS,
   wantsIdAsDisplayName,
   buildDeepStripPatch,
   deviceJsonHasTag,
@@ -38,7 +39,7 @@ function needsStrip(id, d) {
   if (d.dummy || d.publicShield || d.locked || d.accessLock) return true;
   if (deviceJsonHasTag(d)) return true;
   const lab = publicDisplayLabel(id, d);
-  if (TAG_SIGNAL_RE.test(lab) || /^@/i.test(lab)) return true;
+  if (TAG_SIGNAL_RE.test(lab) || VANDAL_RE.test(lab) || /^@/i.test(lab) || isTagText(lab)) return true;
   if (wantsIdAsDisplayName(id, d)) return true;
   if (d.battery != null && !isValidBattery(d.battery)) return true;
   if (batteryCore(d.battery) === 0 && wantsIdAsDisplayName(id, d)) return true;
