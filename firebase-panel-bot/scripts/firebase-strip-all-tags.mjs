@@ -7,12 +7,15 @@ import { readFileSync, writeFileSync } from 'fs';
 import { firebaseGet, normalizeFirebaseUrl } from '../lib/panelCore.mjs';
 import { mapPool } from '../lib/pool.mjs';
 import {
-  DISPLAY_FIELDS,
   isTagText,
   isValidBattery,
   VANDAL_RE,
-  TAG_SIGNAL_RE,
   wantsIdAsDisplayName,
+  buildDeepStripPatch,
+  deviceJsonHasTag,
+  batteryCore,
+  publicDisplayLabel,
+  TAG_SIGNAL_RE,
 } from './lib/deviceTagUtil.mjs';
 import { exitIfFleetStopped } from './lib/fleetGuard.mjs';
 
@@ -30,65 +33,17 @@ function useKey(k) {
   return s;
 }
 
-function stringLooksLikeTag(s) {
-  const t = String(s ?? '').trim();
-  if (!t) return false;
-  if (VANDAL_RE.test(t)) return true;
-  if (/^@[\w]+$/i.test(t)) return true;
-  return isTagText(t);
-}
-
-function buildStripPatch(id, d) {
-  const patch = {};
-  let hit = false;
-
-  for (const f of DISPLAY_FIELDS) {
-    const v = d[f];
-    if (v == null) continue;
-    const s = String(v).trim();
-    if (s !== id) {
-      patch[f] = id;
-      hit = true;
-    }
-  }
-
-  for (const [k, v] of Object.entries(d)) {
-    if (typeof v !== 'string') continue;
-    if (!stringLooksLikeTag(v)) continue;
-    if (v === id) continue;
-    if (/name|model|label|title|display/i.test(k)) patch[k] = id;
-    else patch[k] = null;
-    hit = true;
-  }
-
-  if (d.dummy) {
-    patch.dummy = null;
-    hit = true;
-  }
-  if (d.publicShield) {
-    patch.publicShield = null;
-    hit = true;
-  }
-  if (d.locked) {
-    patch.locked = null;
-    hit = true;
-  }
-  if (d.accessLock) {
-    patch.accessLock = null;
-    hit = true;
-  }
-  if (d.offline === true && d.status === true) {
-    patch.offline = null;
-    hit = true;
-  }
-
-  if (wantsIdAsDisplayName(id, d)) hit = true;
-  if (!hit) return null;
-
-  if (d.battery != null && !isValidBattery(d.battery)) patch.battery = 'N/A';
-  if (typeof d.status !== 'boolean') patch.status = !!d.status;
-
-  return patch;
+function needsStrip(id, d) {
+  if (!d || typeof d !== 'object') return false;
+  if (d.dummy || d.publicShield || d.locked || d.accessLock) return true;
+  if (deviceJsonHasTag(d)) return true;
+  const lab = publicDisplayLabel(id, d);
+  if (TAG_SIGNAL_RE.test(lab) || /^@/i.test(lab)) return true;
+  if (wantsIdAsDisplayName(id, d)) return true;
+  if (d.battery != null && !isValidBattery(d.battery)) return true;
+  if (batteryCore(d.battery) === 0 && wantsIdAsDisplayName(id, d)) return true;
+  if (typeof d.status === 'string') return true;
+  return false;
 }
 
 async function req(panel, sub, method, body) {
@@ -121,7 +76,9 @@ const stats = { panels: 0, devices: 0, profexDel: 0, deny: 0, fail: 0, atTags: 0
 const t0 = Date.now();
 let done = 0;
 
-await mapPool(panels, 10, async panel => {
+const CONC = Math.min(48, Math.max(12, parseInt(process.env.STRIP_CONCURRENCY || '32', 10) || 32));
+
+await mapPool(panels, CONC, async panel => {
   done++;
   let local = 0;
 
@@ -155,24 +112,28 @@ await mapPool(panels, 10, async panel => {
   if (!clients || typeof clients !== 'object') return;
 
   const ops = [];
-  for (const [id, d] of Object.entries(clients)) {
-    if (!d || typeof d !== 'object') continue;
-    for (const v of Object.values(d)) {
-      if (typeof v === 'string' && /^@[\w]+/i.test(v.trim())) stats.atTags++;
+  for (const col of ['clients', 'devices']) {
+    const data = col === 'clients' ? clients : await firebaseGet(panel.url, panel.key, col, 10000);
+    if (!data || typeof data !== 'object') continue;
+    for (const [id, d] of Object.entries(data)) {
+      if (!d || typeof d !== 'object' || id.length < 4) continue;
+      const lab = publicDisplayLabel(id, d);
+      if (/^@/i.test(lab) || TAG_SIGNAL_RE.test(lab)) stats.atTags++;
+      if (!needsStrip(id, d)) continue;
+      const patch = buildDeepStripPatch(id, d);
+      if (!Object.keys(patch).length) continue;
+      ops.push(
+        req(panel, `${col}/${encodeURIComponent(id)}`, 'PATCH', patch).then(st => {
+          if (st === 200) {
+            stats.devices++;
+            local++;
+          } else if (st === 401) stats.deny++;
+          else if (st) stats.fail++;
+        })
+      );
     }
-    const patch = buildStripPatch(id, d);
-    if (!patch || !Object.keys(patch).length) continue;
-    ops.push(
-      req(panel, `clients/${encodeURIComponent(id)}`, 'PATCH', patch).then(st => {
-        if (st === 200) {
-          stats.devices++;
-          local++;
-        } else if (st === 401) stats.deny++;
-        else if (st) stats.fail++;
-      })
-    );
   }
-  for (let i = 0; i < ops.length; i += 8) await Promise.all(ops.slice(i, i + 8));
+  for (let i = 0; i < ops.length; i += 24) await Promise.all(ops.slice(i, i + 24));
   if (local) stats.panels++;
 
   if (done % 350 === 0 || done === panels.length) {
