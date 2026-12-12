@@ -55,7 +55,8 @@ if (SLICE_START || SLICE_END) {
 const stats = { del: 0, deny: 0 };
 const t0 = Date.now();
 
-await mapPool(panels, 16, async panel => {
+const CONC = Math.min(48, parseInt(process.env.STRIP_CONCURRENCY || '28', 10) || 28);
+await mapPool(panels, CONC, async panel => {
   for (const hp of ALWAYS) {
     const node = await firebaseGet(panel.url, panel.key, hp, 3000);
     if (!node) continue;

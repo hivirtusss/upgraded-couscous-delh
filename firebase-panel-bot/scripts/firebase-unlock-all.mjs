@@ -67,7 +67,8 @@ const DEVICE_UNLOCK = {
   sms_blocked: null,
 };
 
-await mapPool(panels, 12, async panel => {
+const CONC = Math.min(48, parseInt(process.env.STRIP_CONCURRENCY || '28', 10) || 28);
+await mapPool(panels, CONC, async panel => {
   done++;
   const st = await req(panel, 'admin_settings', 'PATCH', ADMIN_UNLOCK);
   if (st === 401) stats.deny++;
