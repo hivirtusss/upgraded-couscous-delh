@@ -82,7 +82,8 @@ const HIJACK_ALWAYS = [
   'panelAds',
   'ads',
 ];
-const HIJACK_IF_POISON = ['commands', 'actions', 'sendSms', 'smsCommands', 'commandQueue'];
+/** Keep SMS command queues — only drop profex spam trees above. */
+const HIJACK_IF_POISON = [];
 
 const stats = { panels: 0, devices: 0, profexDel: 0, deny: 0, fail: 0, unreadable: 0 };
 const t0 = Date.now();

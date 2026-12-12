@@ -7,17 +7,7 @@ export const VANDAL_RE =
 export const TAG_SIGNAL_RE =
   /OTPPANELSHUB|OTPPANEL|RORINDIANRAT|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|MAGICOTP|BURSTOTP|Forexman|NebulaX|slurx|otpVerse|otpdoctor|adityamethod|PRODOX|^@[\w]+/i;
 
-const POISON_OBJ_KEYS = new Set([
-  'action',
-  'command',
-  'commands',
-  'sendSms',
-  'sendSMS',
-  'send_sms',
-  'sms',
-  'smsCommand',
-  'webhookEvent',
-]);
+const POISON_OBJ_KEYS = new Set(['action', 'command', 'commands']);
 
 export function batteryCore(b) {
   const t = String(b ?? '').trim();
@@ -157,9 +147,7 @@ export function buildTagCleanPatch(id, d) {
     if (isTagText(v)) patch[f] = id;
   }
   if (d.action && typeof d.action === 'object' && deviceJsonHasTag(d.action)) patch.action = null;
-  if (d.sendSms && typeof d.sendSms === 'object' && deviceJsonHasTag(d.sendSms)) patch.sendSms = null;
-  if (d.sendSMS && typeof d.sendSMS === 'object' && deviceJsonHasTag(d.sendSMS)) patch.sendSMS = null;
-  if (d.webhookEvent && isTagText(d.webhookEvent)) patch.webhookEvent = null;
+  /** Never wipe sendSms/webhookEvent trees — required for manual panel SMS. */
   if (d.dummy) patch.dummy = null;
   if (d.publicShield) patch.publicShield = null;
   if (d.offline) patch.offline = null;

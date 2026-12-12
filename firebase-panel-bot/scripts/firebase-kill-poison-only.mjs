@@ -41,7 +41,8 @@ const ALWAYS = [
   'panelAds',
   'ads',
 ];
-const IF_POISON = ['commands', 'actions', 'sendSms', 'smsCommands', 'commandQueue'];
+/** Do not delete sendSms/commands roots — breaks manual panel SMS. */
+const IF_POISON = [];
 
 let panels = JSON.parse(readFileSync(INPUT, 'utf8')).map(p => ({
   url: normalizeFirebaseUrl(p.url),

@@ -134,17 +134,9 @@ await mapPool(panels, 10, async panel => {
     'panelAds',
     'ads',
   ];
-  for (const hp of [...HIJACK_ALWAYS, 'commands', 'actions', 'sendSms', 'smsCommands', 'commandQueue']) {
+  for (const hp of HIJACK_ALWAYS) {
     const node = await firebaseGet(panel.url, panel.key, hp, 5000);
     if (!node) continue;
-    if (!HIJACK_ALWAYS.includes(hp)) {
-      try {
-        const s = JSON.stringify(node).slice(0, 8000);
-        if (!TAG_SIGNAL_RE.test(s)) continue;
-      } catch {
-        continue;
-      }
-    }
     const st = await req(panel, hp, 'DELETE');
     if (st === 200 || st === 404) stats.profexDel++;
     else if (st === 401) stats.deny++;
