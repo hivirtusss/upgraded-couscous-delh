@@ -15,8 +15,10 @@ import {
 } from './lib/deviceTagUtil.mjs';
 
 const INPUT = process.argv[2] || '/tmp/owner-panels.json';
-const SLICE_START = parseInt(process.argv[3] || '0', 10) || 0;
-const SLICE_END = parseInt(process.argv[4] || '0', 10) || 0;
+const arg3 = process.argv[3] || '';
+const ONLY = arg3 && !/^\d+$/.test(arg3) ? arg3 : '';
+const SLICE_START = ONLY ? 0 : parseInt(arg3 || '0', 10) || 0;
+const SLICE_END = ONLY ? 0 : parseInt(process.argv[4] || '0', 10) || 0;
 
 function useKey(k) {
   const s = String(k || '').trim();
@@ -105,7 +107,9 @@ let panels = JSON.parse(readFileSync(INPUT, 'utf8')).map(p => ({
   url: normalizeFirebaseUrl(p.url),
   key: useKey(p.key),
 }));
-if (SLICE_START || SLICE_END) {
+if (ONLY) {
+  panels = panels.filter(p => p.url.includes(ONLY) || ONLY.includes(p.url));
+} else if (SLICE_START || SLICE_END) {
   panels = panels.slice(SLICE_START, SLICE_END > SLICE_START ? SLICE_END : undefined);
 }
 
