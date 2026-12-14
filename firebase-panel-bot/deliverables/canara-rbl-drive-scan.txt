@@ -1,0 +1,1119 @@
+Scan: 4176 panels | online SMS devices: 15875 | time 150s
+Filter Canara peak Rs 50,000 – 1,00,00,000
+Canara bank matches: 179
+RBL credit card AVAIL LIMIT 30,000–1,00,00,000: 5
+
+========== CANARA BANK (bada→chota) ==========
+#1 | Peak Rs 18,99,176.72 | https://rani-4e630-default-rtdb.firebaseio.com
+   Device: c5a4920ef6e24931 | Phone: +919976812160 | UPI PIN: NO
+   SMS Date (IST): 25/09/2026, 05:30:00
+   Sender: BT-CANBNK-S
+   SMS: Advance amount of Rs.INR 1,00,000.00 credited to Loan A/c XXXXXX863 on 25-SEP-26. Total outstanding Rs.INR 18,99,176.72. -Canara Bank
+
+#2 | Peak Rs 15,05,484.62 | https://ranj-16674-default-rtdb.firebaseio.com
+   Device: 3b7366d7b240a0b2 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/08/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 3,354.00 has been DEBITED to your account XXX545 on 01/08/2026 towards interest. Total Avail.bal INR 15,05,484.62. - Canara Bank
+
+#3 | Peak Rs 14,96,000 | https://vivek-sign-admin-default-rtdb.firebaseio.com
+   Device: a8e087c409c98921 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 15/10/2026, 17:35:53
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 14,96,000.00 has been DEBITED to your account XXX565 on 15/10/2026 towards Fund Transfer. Total Avail.bal INR 460.00. - Canara Bank
+
+#4 | Peak Rs 13,19,141.93 | https://mohan-15459-default-rtdb.firebaseio.com
+   Device: 7fdaab8f36631b27 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 22:16:33
+   Sender: JX-CANBNK-S
+   SMS: A/c XX025 Dr INR 20,000.00 on 01/12/26 to Kalam  ali; IMPS: 633522081858; Bal INR 13,19,141.93.Not you?SMS SUSPECT to 56161-CanaraBank
+
+#5 | Peak Rs 12,00,000 | https://peri-4c0db-default-rtdb.firebaseio.com
+   Device: f697b286a2c1274a | Phone: +916366080439 | UPI PIN: NO
+   SMS Date (IST): 15/10/2026, 05:30:00
+   Sender: BG-CANBNK-S
+   SMS: INR 2,832.00 credited to A/c XXX695 on 15/10/2026 towards Fund transfer from VEDAVATHIMAHILA SELFHELP GROUP. Total Avail. Bal. INR 12,00,000.00. -Canara Bank
+
+#6 | Peak Rs 11,86,350 | https://admin-panel-83472-default-rtdb.firebaseio.com
+   Device: 858c706b57169257 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 03/07/2026, 16:59:55
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 14,069.00 has been CREDITED to your account XXX315 on 03/07/2026.Total Avail.bal INR 11,86,350.00.- Canara Bank
+
+#7 | Peak Rs 10,72,945.87 | https://vivek-sign-admin-default-rtdb.firebaseio.com
+   Device: 726f4c291a1088a8 | Phone: 919844827615 | UPI PIN: NO
+   SMS Date (IST): 01/10/2026, 10:15:08
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 148.00 has been DEBITED to your account XXX712 on 01/10/2026 towards Folio amt Fixed FOR OD service charges. Total Avail. bal INR 10,72,945.87. - Canara Bank
+
+#8 | Peak Rs 10,10,464.33 | https://sachin-2-76705-default-rtdb.firebaseio.com
+   Device: badf4a5e39e4a5fa | Phone: +919822549595 | UPI PIN: NO
+   SMS Date (IST): 03/01/2026, 05:30:00
+   Sender: VM-CANBNK-S
+   SMS: DEAR VIGHNAHARTA MOTORS,Your Loan Account number XXXXXXXXXX1542 having an outstanding balance of Rs.1010464.33 is showing an overdue of Rs.10464.33 as on 02.01.2026.We request you to remit the overdue amount and regularize the account without fail. Kindly ignore the message if payment already done. Please contact Branch for further Details-CANARA BANK
+
+#9 | Peak Rs 9,05,363.51 | https://jajbxbba-default-rtdb.firebaseio.com
+   Device: 28ee7f2bc160255a | Phone: — | UPI PIN: NO
+   SMS Date (IST): 29/09/2026, 21:57:13
+   Sender: JK-CANBNK-S
+   SMS: Dear Customer, Acct XXX734 credited with INR 50,000.00 on 29/09/26 from RAJESH KUMAR; UPI:653030136862; Bal INR 9,05,363.51-CanaraBank
+
+#10 | Peak Rs 9,00,518.14 | https://rahul-new-97-default-rtdb.firebaseio.com
+   Device: 6e34770ba38a003a | Phone: — | UPI PIN: NO
+   SMS Date (IST): 17/02/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 9,00,000.00 has been CREDITED to your account XXX566 on 17/02/2026 towards Fund Transfer. Total Avail.bal INR 9,00,518.14. - Canara Bank
+
+#11 | Peak Rs 8,35,580.12 | https://tawar2ka2-default-rtdb.firebaseio.com
+   Device: 64277b93b10582c3 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 06:00:11
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 8,687.00 has been DEBITED to your account XXX524 on 01/12/2026 towards interest. Total Avail.bal INR 8,35,580.12. - Canara Bank
+
+#12 | Peak Rs 7,10,104 | https://masuri-661a2-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 5336c6dac2d6ff50 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 28/08/2026, 05:30:00
+   Sender: VA-CANBNK-S
+   SMS: INR 3,10,000.00 credited to A/c XXXXX29625 on 28/08/2026 towards Fund transfer from . Total Avail. Bal. INR 7,10,104.00. -Canara Bank
+
+#13 | Peak Rs 7,00,000 | https://mkd-pikachu-admin-default-rtdb.firebaseio.com
+   Device: 747dd065d28056dd | Phone: — | UPI PIN: NO
+   SMS Date (IST): 09/07/2026, 12:25:24
+   Sender: JM-CANBNK-S
+   SMS: Dear Customer,An advance amount of Rs.INR 2,00,000.00 credited to your Loan Account No.XXXXXX850 on 09-JUL-26.Total Outstanding bal Rs.INR 7,00,000.00 - Canara Bank
+
+#14 | Peak Rs 6,92,270.05 | https://jiji-2a874-default-rtdb.firebaseio.com
+   Device: e9ffe2e8e0971e10 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/11/2026, 05:13:09
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 4,734.00 has been DEBITED to your account XXX313 on 01/11/2026 towards interest. Total Avail.bal INR 6,92,270.05. - Canara Bank
+
+#15 | Peak Rs 6,10,061.6 | https://jai-shree-ram-5cf6f-default-rtdb.firebaseio.com
+   Device: 1afb4fa9cbd6191c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 12/01/2026, 05:30:00
+   Sender: VK-CANBNK-S
+   SMS: An amount of INR 600.00 has been credited to XXXXX07788 on 12/01/2026 towards NEFT by Sender PHONEPE LIMITED-PAYMENT AGGREG, IFSC UTIB0001506, Sender A/c XXXX8715, AXIS BANK LTD, UTIB0001506, UTR AXNPN01221129178, Total Avail. Bal INR 610061.6- Canara Bank
+
+#16 | Peak Rs 6,00,802.31 | https://vishal-mc-1deb9-default-rtdb.firebaseio.com
+   Device: 13836b5258aa34d5 | Phone: — | UPI PIN: 2580
+   SMS Date (IST): 12/11/2026, 15:30:59
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXX301 credited with INR 15,000.00 on 12/11/26 from KANCHI  SUJA; UPI:631694746683; Bal INR 6,00,802.31-CanaraBank
+
+#17 | Peak Rs 5,98,494.16 | https://ankit-c38e5-default-rtdb.firebaseio.com
+   Device: dea559e7a81878ae | Phone: — | UPI PIN: NO
+   SMS Date (IST): 29/11/2026, 13:10:54
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXX0144 credited with INR 5,000.00 on 29/11/26 from PRASHANT SRI; UPI:633313794133; Bal INR 5,98,494.16-CanaraBank
+
+#18 | Peak Rs 5,93,000 | https://dipa-5d864-default-rtdb.firebaseio.com
+   Device: 8eb3ccf9b7787f84 | Phone: 919848223276 | UPI PIN: NO
+   SMS Date (IST): 18/08/2025, 05:30:00
+   Sender: JX-CANBNK-S
+   SMS: An amount of INR 5,93,000.00 has been debited to XXX059 on 18/08/2025 towards RTGS fvg Benf VADDEPALLAPU SRINU, IFSC SBIN0021948, Benf A/c XXXX6229, STATE BANK OF INDIA, CHOWDARIG, UTR CNRBR52025081863527847. Total Avail. Bal INR 2782 - Canara Bank
+
+#19 | Peak Rs 5,74,472.64 | https://muke-b8c1e-default-rtdb.firebaseio.com
+   Device: 138a7e68a57370c5 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 09/07/2026, 11:31:20
+   Sender: AX-CANBNK-S
+   SMS: DEAR KHYAM BAHADUR D KHATRI,Your Loan Account number XXXXXXXXXX0266 having an outstanding balance of Rs.574472.64 is showing an overdue of Rs.34510.86 as on 08.07.2026.We request you to remit the overdue amount and regularize the account without fail. Kindly ignore the message if payment already done. Please contact Branch for further Details-CANARA BANK
+
+#20 | Peak Rs 5,50,398.3 | https://mutthebhai-28724-default-rtdb.firebaseio.com
+   Device: 4mjn-rm5x-92nb-wba1 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 29/03/2026, 20:19:53
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 45.00 has been DEBITED to your account XXX204 on 29/03/2026. Total Avail.bal INR 5,50,398.30.Dial 1930 to report cyber fraud - Canara Bank
+
+#21 | Peak Rs 5,46,942.58 | https://admin-b8e79-default-rtdb.firebaseio.com
+   Device: e2eaa9ae41142354 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 14/08/2026, 15:14:21
+   Sender: JX-CANBNK-S
+   SMS: INR 5,45,000.00 credited to A/c XXXX4837 on 14/08/2026 towards Fund transfer from . Total Avail. Bal. INR 5,46,942.58. -Canara Bank
+
+#22 | Peak Rs 4,84,847 | https://admin-panel-794df-default-rtdb.firebaseio.com
+   Device: 2e3d1f31d660585e | Phone: — | UPI PIN: NO
+   SMS Date (IST): 11/11/2026, 15:21:49
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 4,84,000.00 has been credited to XXX008 on 11/11/2026 towards RTGS by Sender TOTA UTPANNAGALA MARATA SAHAKA, IFSC ICIC0000104, Sender A/c XXXX6190, ICICI BANK LIMITED, CMS, UTR ICICR22026111120007954, Total Avail. Bal INR 484847- Canara Bank
+
+#23 | Peak Rs 4,65,517.9 | https://rahul-new-97-default-rtdb.firebaseio.com
+   Device: c52d66e121c92282 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 22/08/2026, 12:43:06
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXXX14230 Dr. INR 524.42 on 22/08/26 to Jio Mobile B; UPI: 213812523762; Bal INR 4,65,517.90.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#24 | Peak Rs 4,50,823.57 | https://rajkumar-a07dd-default-rtdb.firebaseio.com
+   Device: 328af89172596afe | Phone: — | UPI PIN: NO
+   SMS Date (IST): 07/05/2026, 05:30:00
+   Sender: JM-CANBNK-S
+   SMS: An amount of INR 4,15,000.00 has been CREDITED to your account XXXXX00454 on 07/05/2026 towards Fund Transfer. Total Avail.bal INR 4,50,823.57. - Canara Bank
+
+#25 | Peak Rs 4,50,000 | https://baji-8a67b-default-rtdb.firebaseio.com
+   Device: 99d2e1c5e5c021be | Phone: — | UPI PIN: NO
+   SMS Date (IST): 08/10/2026, 05:30:00
+   Sender: AD-HARASN-S
+   SMS: Society Ac No. 001003001009  Credit-ed On 08-OCT-26 With Rs. 450000.(INFO : BY DOD/CANARA BK CHQ/LBC63  ) New Balance is Rs. 450000 CR  - HARA SOUHARDA DVG
+
+#26 | Peak Rs 4,17,393.86 | https://gas-mitr1-default-rtdb.firebaseio.com
+   Device: 8c75e0c940bb1ce3 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 05/10/2026, 03:15:22
+   Sender: AX-CANBNK-S
+   SMS: Rs.INR 15,000.00 credited to Loan A/c XXXXXX835 on 05-OCT-26. Total outstanding Rs.INR 4,17,393.86. -Canara Bank
+
+#27 | Peak Rs 4,12,843 | https://prana-d1356-default-rtdb.firebaseio.com
+   Device: 24955d84da7d4cd3 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 10/11/2026, 11:36:49
+   Sender: AX-CANBNK-S
+   SMS: Rs.INR 4,12,843.00 credited to Loan A/c XXXXXX702. Loan A/c successfully closed on 10-NOV-26. -Canara Bank
+
+#28 | Peak Rs 4,05,020 | https://abill04-default-rtdb.firebaseio.com
+   Device: 9d2056c8a8187378 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 25/01/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Your term Deposit XXX048/1 of INR 4,05,020.00 in Branch DAVANGERE VINOBA NAGAR is maturing on 27-JAN-26. We are offering best deposit rates. Kindly visit your branch to renew your deposit. Assuring you best of our services. -Canara Bank
+
+#29 | Peak Rs 4,02,927.28 | https://gvyp-17416-default-rtdb.firebaseio.com
+   Device: e0ae47f17c8f9985 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 25/11/2026, 18:48:03
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 4,00,000.00 has been credited to XXXX6412 on 25/11/2026 towards NEFT by Sender MUKAN SINGH, IFSC PUNB0015910, Sender A/c XXXX7913, PUNJAB NATIONAL BANK, SITAPU, UTR PUNBS26329221907, Total Avail. Bal INR 402927.28- Canara Bank
+
+#30 | Peak Rs 4,00,576.42 | https://vatmdj-default-rtdb.firebaseio.com
+   Device: 43301b5a26c3520e | Phone: — | UPI PIN: NO
+   SMS Date (IST): 13/11/2026, 15:52:45
+   Sender: VA-CANBNK-S
+   SMS: A/c XXXXX00948 linked to card  debited Rs.INR 400.00 on 13/11/26 ATM txn Seq 2757. Avl Bal Rs.INR 4,00,576.42. Use Canara Bank ATM to avoid charges. Report fraud SMS SUSPECT to 56161. Dial 1930 to report cyber fraud. -Canara Bank
+
+#31 | Peak Rs 3,99,575 | https://rajubaba-230ca-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: ff9bb043dbc2aa28 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 07/10/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: INR 1,00,000.00 credited to A/c XXX415 on 07/10/2026 towards Fund transfer from HIREGOUDAR COMPANY. Total Avail. Bal. INR 3,99,575.00. -Canara Bank
+
+#32 | Peak Rs 3,95,000 | https://rajadm-77797-default-rtdb.firebaseio.com
+   Device: 499c1cd0f3da87ff | Phone: — | UPI PIN: NO
+   SMS Date (IST): 07/10/2026, 14:15:04
+   Sender: AD-CANBNK-S
+   SMS: Gold Loan 164099750223 for Rs.395000 is overdue tomorrow. Pay now to avoid penal charges and auto debit to your SB/CA/OD a/c. Ignore if paid. Canara Bank
+
+#33 | Peak Rs 3,92,691.91 | https://vijjjj-9557a-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: f0d4030cba08e8c5 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 07/10/2026, 12:44:01
+   Sender: JM-CANBNK-S
+   SMS: An amount of INR 5.00 has been DEBITED to your account XXX020 on 07/10/2026 towards issuance of cash withdrawal slip service charges. Total Avail. bal INR 3,92,691.91. - Canara Bank
+
+#34 | Peak Rs 3,85,000 | https://kajaldidi-6abd0-default-rtdb.firebaseio.com
+   Device: 8260cef79d584ee5 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 29/05/2026, 13:52:47
+   Sender: JK-CANBNK-S
+   SMS: An amount of INR 3,85,000.00 has been DEBITED to your account XXXX4987 on 29/05/2026 towards Cheque Withdrawal. Total Avail.bal INR 113.53. - Canara Bank
+
+#35 | Peak Rs 3,69,000 | https://blackdoglover-ca879-default-rtdb.firebaseio.com
+   Device: e0f875f9d7a961a5 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 09/06/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: CLG Chq No.445812 for INR 3,69,000.00 to debit of A/cXXX601 favouring KMBL SEC 138 RECEIPTS AC recd today.For any queries please contact Branch - Canara Bank
+
+#36 | Peak Rs 3,64,975 | https://surajkumarcourierservice-default-rtdb.firebaseio.com
+   Device: d89319a4c891a780 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 05/09/2026, 05:30:00
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 3,10,000.00 has been credited to XXX808 on 05/09/2026 towards RTGS by Sender Mr. SANDIP BABAN GHADAGE, IFSC MAHB0000414, Sender A/c XXXX6541, BANK OF MAHARASHTRA, NARAYANGA, UTR MAHBR52026090524974530, Total Avail. Bal INR 364975- Canara Bank
+
+#37 | Peak Rs 3,59,683.16 | https://rahul-new-97-default-rtdb.firebaseio.com
+   Device: eedd9609caa68930 | Phone: +919926845464 | UPI PIN: NO
+   SMS Date (IST): 17/11/2026, 16:27:14
+   Sender: VK-CANBNK-S
+   SMS: An amount of INR 3,51,000.00 has been CREDITED to your account XXX404 on 17/11/2026.Total Avail.bal INR 3,59,683.16.- Canara Bank
+
+#38 | Peak Rs 3,55,820.62 | https://ashish-supply-default-rtdb.firebaseio.com
+   Device: 261ba1de6f6321b9 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 19/11/2026, 18:05:03
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXXX1472 credited with INR 800.00 on 19/11/26 from Dharmendra; UPI:270023573987; Bal INR 3,55,820.62-CanaraBank
+
+#39 | Peak Rs 3,50,000 | https://ashish-supply-default-rtdb.firebaseio.com
+   Device: a6a651b3f974eafc | Phone: — | UPI PIN: NO
+   SMS Date (IST): 06/03/2026, 05:30:00
+   Sender: JM-CANBNK-S
+   SMS: An amount of INR 3,50,000.00 has been DEBITED to your account XXXXX44810 on 06/03/2026 towards Cheque Withdrawal. Total Avail.bal INR 0.00. - Canara Bank
+
+#40 | Peak Rs 3,43,307.94 | https://jddxbhdvshjvfd-default-rtdb.firebaseio.com
+   Device: 5c1d26f74b01274d | Phone: — | UPI PIN: NO
+   SMS Date (IST): 29/04/2026, 05:30:00
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 2,00,000.00 has been DEBITED to your account XXX116 on 29/04/2026 towards Cheque Withdrawal. Total Avail.bal INR 3,43,307.94. - Canara Bank
+
+#41 | Peak Rs 3,27,293 | https://rajesh-90349-default-rtdb.firebaseio.com
+   Device: 22a4ae9b64c2e906 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/06/2026, 05:30:00
+   Sender: JM-CANBNK-S
+   SMS: Dear Customer,An amount of Rs.INR 3,27,293.00 credited to your Loan Account No.XXXXXX020 and Loan Account is successfully closed on 02-JUN-26 - Canara Bank
+
+#42 | Peak Rs 3,22,113.84 | https://bk-randi-default-rtdb.firebaseio.com
+   Device: f62fb1d74758eac8 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 05/12/2024, 05:30:00
+   Sender: VM-CANBNK
+   SMS: An amount of INR 3,00,000.00 has been CREDITED to your account XXXX1708 on 05/12/2024 towards Fund Transfer. Total Avail.bal INR 3,22,113.84. - Canara Bank
+
+#43 | Peak Rs 3,03,654.62 | https://ranj-16674-default-rtdb.firebaseio.com
+   Device: 13c47b5fdcf7a748 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 22/10/2026, 15:58:39
+   Sender: JX-CANBNK-S
+   SMS: INR 2,98,532.00 has been Reversed to XXXXX61420 on 22/10/2026 towards RTGS ,UTR No: CNRBR52026102250146932 (Rejected/Returned), Total Avail, Bal INR 303654.62 - Canara Bank
+
+#44 | Peak Rs 3,00,806.24 | https://vatmdj-default-rtdb.firebaseio.com
+   Device: bd22d52863f423d4 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 28/11/2025, 05:30:00
+   Sender: BT-CANBNK-S
+   SMS: An amount of INR 461.76 has been DEBITED to your account XXXXX24348 on 28/11/2025 towards services charges. Total Avail.bal INR 3,00,806.24. - Canara Bank
+
+#45 | Peak Rs 3,00,155.36 | https://aashishyadav-4a380-default-rtdb.firebaseio.com
+   Device: f4738e0401d9806a | Phone: — | UPI PIN: NO
+   SMS Date (IST): 19/11/2026, 14:55:52
+   Sender: VA-CANBNK-S
+   SMS: INR 1,00,000.00 DEBITED to A/c XXX576 on 19/11/2026 towards Cheque Withdrawal. Total Avail.bal INR 3,00,155.36. - Canara Bank
+
+#46 | Peak Rs 3,00,001.43 | https://maaa-bae42-default-rtdb.firebaseio.com
+   Device: e99f968a54e66e7d | Phone: — | UPI PIN: NO
+   SMS Date (IST): 19/11/2026, 10:32:03
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXX800 Dr. INR 1.00 on 19/11/26 to Bank Account; UPI: 000436237602; Bal INR 3,00,001.43.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#47 | Peak Rs 3,00,000 | https://neha-aabf5-default-rtdb.firebaseio.com
+   Device: cf072db80bb8932d | Phone: — | UPI PIN: NO
+   SMS Date (IST): 10/06/2026, 05:30:00
+   Sender: VM-CANBNK-S
+   SMS: SUCCESS: IMPS from A/c XX0196 to XX0756 for Rs 300000.00 on 10-06-26 17:48:14 Ref 616117405346. If not you, call helpline 18001030 - Canara Bank
+
+#48 | Peak Rs 2,90,000 | https://sunil-1a406-default-rtdb.firebaseio.com
+   Device: 05d58989093fa46c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 30/11/2026, 16:24:22
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 2,90,000.00 has been DEBITED to your account XXX108 on 30/11/2026 towards Fund Transfer. Total Avail.bal INR 7,497.57. - Canara Bank
+
+#49 | Peak Rs 2,82,857 | https://project-8781333889745805144-default-rtdb.firebaseio.com
+   Device: 5e22de1dabc704ac | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/06/2026, 05:30:00
+   Sender: JK-CANBNK-S
+   SMS: Dear Customer,An amount of Rs.INR 2,82,857.00 credited to your Loan Account No.XXXXXX096 and Loan account is successfully closed on 02-JUN-26 - Canara Bank
+
+#50 | Peak Rs 2,73,106.36 | https://rahhah-ad63d-default-rtdb.firebaseio.com
+   Device: 1a2e52672c1e784c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 11/05/2026, 05:30:00
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 10,002.00 has been CREDITED to your account XXX401 on 11/05/2026.Total Avail.bal INR 2,73,106.36.- Canara Bank
+
+#51 | Peak Rs 2,73,000 | https://ghost-3a8c6-default-rtdb.firebaseio.com
+   Device: f698dda17b38787a | Phone: +917981903811 | UPI PIN: 798190
+   SMS Date (IST): 20/08/2026, 16:16:43
+   Sender: AX-CANBNK-S
+   SMS: INR 2,50,000.00 credited to A/c XXX456 on 20/08/2026 towards Fund transfer from . Total Avail. Bal. INR 2,73,000.00. -Canara Bank
+
+#52 | Peak Rs 2,47,465.25 | https://gas-mitr1-default-rtdb.firebaseio.com
+   Device: 1a65f361a039bf9c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 27/10/2026, 05:30:00
+   Sender: JM-CANBNK-S
+   SMS: Advance payment of Rs.INR 7,500.00 credited to Loan A/c XXXXXX398 on 27-OCT-26. Total outstanding Rs.INR 2,47,465.25. -Canara Bank
+
+#53 | Peak Rs 2,45,000 | https://sanjeet-b26e1-default-rtdb.firebaseio.com
+   Device: efdb42d64873b666 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 18/11/2026, 16:00:37
+   Sender: JK-CANBNK-S
+   SMS: An amount of INR 2,45,000.00 has been CREDITED to your account XXX271 on 18/11/2026.Total Avail.bal INR 2,43,543.00.- Canara Bank
+
+#54 | Peak Rs 2,44,339.58 | https://pm17-b35f0-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 8deb260f155d572f | Phone: — | UPI PIN: NO
+   SMS Date (IST): 04/09/2026, 05:30:00
+   Sender: BT-CANBNK-S
+   SMS: INR 2,42,000.00 credited to A/c XXXXX92400 on 04/09/2026 towards Fund transfer from . Total Avail. Bal. INR 2,44,339.58. -Canara Bank
+
+#55 | Peak Rs 2,36,569.78 | https://sahu-5efc6-default-rtdb.firebaseio.com
+   Device: 7b60037c600dbc57 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 14/10/2026, 14:45:48
+   Sender: JM-CANBNK-S
+   SMS: Dear Customer, Acct XXXX1386 credited with INR 170.00 on 14/10/26 from Kalakesha; UPI:665341824877; Bal INR 2,36,569.78-CanaraBank
+
+#56 | Peak Rs 2,35,393 | https://babitaji-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 7f5e5da369fda9da | Phone: — | UPI PIN: NO
+   SMS Date (IST): 03/05/2026, 05:30:00
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer,
+Your term Deposit 140133507679/2 of INR 2,35,393.00 in Branch  has matured today.
+We are offering best deposit rate. Kindly visit your branch to renew the deposit.
+Assuring you best of our services. -Canara Bank
+
+#57 | Peak Rs 2,31,008.08 | https://baji-8a67b-default-rtdb.firebaseio.com
+   Device: 164e8af159757cfe | Phone: — | UPI PIN: NO
+   SMS Date (IST): 07/11/2024, 05:30:00
+   Sender: AD-CANBNK
+   SMS: An amount of INR 2,31,000.00 has been credited to XXXX6161 on 07/11/2024 towards RTGS by Sender FOUNDATION NEXT, IFSC HDFC0006212, Sender A/c XXXX9018, HDFC BANK, DAVANGERE, UTR HDFCR52024110759216209, Total Avail. Bal INR 231008.08- Canara Bank
+
+#58 | Peak Rs 2,26,079.14 | https://raj-kumar-b478a-default-rtdb.firebaseio.com
+   Device: c54b3fc329723143 | Phone: 918374461055 | UPI PIN: NO
+   SMS Date (IST): 28/11/2026, 12:23:07
+   Sender: VM-CANBNK-S
+   SMS: Bill payment of INR 226079.14 for SIB One Credit Card via Canara Bank BBPS is successful. The BBPS reference no. is CA116332122303HsvFRx.
+
+#59 | Peak Rs 2,23,532.59 | https://pm-kishan-abbb-hai-default-rtdb.firebaseio.com
+   Device: 597fd20e52a95934 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 20/10/2026, 19:33:26
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXXXX01901 credited with INR 3,000.00 on 20/10/26 from SACHIN; UPI:301103077892; Bal INR 2,23,532.59-CanaraBank
+
+#60 | Peak Rs 2,23,529.7 | https://caldo-23325-default-rtdb.firebaseio.com
+   Device: ed05b4f928d9c11e | Phone: — | UPI PIN: NO
+   SMS Date (IST): 08/10/2026, 05:53:37
+   Sender: AD-CANBNK-S
+   SMS: Rs.INR 3,000.00 credited to Loan A/c XXXXXXX3693 on 08-OCT-26. Total outstanding Rs.INR 2,23,529.70. -Canara Bank
+
+#61 | Peak Rs 2,19,217.99 | https://ramesh-af1c4-default-rtdb.firebaseio.com
+   Device: 7c1fec2bc9191da4 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/11/2024, 05:30:00
+   Sender: AD-CANBNK
+   SMS: An amount of INR 1,000.00 has been DEBITED to your account XXXXX79740 on 01/11/2024. Total Avail.bal INR 2,19,217.99.Dial 1930 to report cyber fraud - Canara Bank
+
+#62 | Peak Rs 2,15,572.74 | https://rajadm-77797-default-rtdb.firebaseio.com
+   Device: f874e6aa468af0e1 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/09/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXXX0507 credited with INR 14,600.00 on 02/09/26 from RAMMURTI  KU; UPI:897356244019; Bal INR 2,15,572.74-CanaraBank
+
+#63 | Peak Rs 2,13,163.14 | https://randikabur-43e1b-default-rtdb.firebaseio.com
+   Device: 865aa57260d5f4c0 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 04/11/2026, 07:41:38
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXX191 credited with INR 2,600.00 on 04/11/26 from Ms Girija De; UPI:630895493515; Bal INR 2,13,163.14-CanaraBank
+
+#64 | Peak Rs 2,09,089.59 | https://roy21-9ce80-default-rtdb.firebaseio.com
+   Device: 6319f1c5fbb2d232 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 08/09/2026, 12:32:44
+   Sender: AX-CANBNK-S
+   SMS: INR 2,06,000.00 credited to A/c XXXXX15303 on 08/09/2026 towards Fund transfer from . Total Avail. Bal. INR 2,09,089.59. -Canara Bank
+
+#65 | Peak Rs 2,04,600 | https://james-8ca82-default-rtdb.firebaseio.com
+   Device: e172a17bad9892db | Phone: — | UPI PIN: NO
+   SMS Date (IST): 07/02/2026, 05:30:00
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 2,04,600.00 has been DEBITED to your account XXXXX06830 on 07/02/2026 towards Loan Instalment. Total Avail.bal INR 296.79. - Canara Bank
+
+#66 | Peak Rs 2,01,119.47 | https://oppo-f477f-default-rtdb.firebaseio.com
+   Device: 8591a62ac6c5f90b | Phone: — | UPI PIN: NO
+   SMS Date (IST): 13/02/2026, 05:30:00
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 2,00,000.00 has been CREDITED to your account XXXX8263 on 13/02/2026.Total Avail.bal INR 2,01,119.47.- Canara Bank
+
+#67 | Peak Rs 2,00,103 | https://rahuketu-df5ef-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 6a917f1785fbe837 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 09/09/2026, 10:31:46
+   Sender: VA-CANBNK-S
+   SMS: Your a/c XXX130 CREDITED with INR 2,00,000.00 on 09/09/2026. Avail.bal INR 2,00,103.00. - Canara Bank
+
+#68 | Peak Rs 1,98,245.38 | https://sahu-5efc6-default-rtdb.firebaseio.com
+   Device: d2fe92fcd58f159a | Phone: — | UPI PIN: NO
+   SMS Date (IST): 28/03/2025, 05:30:00
+   Sender: VA-CANBNK
+   SMS: An amount of INR 1,98,000.00 has been CREDITED to your account XXXX3811 on 28/03/2025 towards Fund Transfer. Total Avail.bal INR 1,98,245.38. - Canara Bank
+
+#69 | Peak Rs 1,86,000 | https://wibika-default-rtdb.firebaseio.com
+   Device: cbedd40b57a1b4b8 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 24/09/2026, 14:35:37
+   Sender: AD-CANBNK-S
+   SMS: Gold Loan 180434808674 for Rs.186000 is overdue tomorrow. Pay now to avoid penal charges and auto debit to your SB/CA/OD a/c. Ignore if paid. Canara Bank
+
+#70 | Peak Rs 1,84,475.02 | https://conect-1003f-default-rtdb.firebaseio.com
+   Device: 2d2f3ea232c83cfb | Phone: 9989847243 | UPI PIN: NO
+   SMS Date (IST): 18/08/2026, 05:30:00
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXX572 Dr. INR 230.00 on 18/08/26 to Mrs BONU RAM; UPI: 549817868280; Bal INR 1,84,475.02.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#71 | Peak Rs 1,79,024 | https://rajmehra-f4c1d-default-rtdb.firebaseio.com
+   Device: 20c34f76f3c1479a | Phone: — | UPI PIN: NO
+   SMS Date (IST): 11/06/2026, 05:30:00
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 79,373.00 has been CREDITED to your account XXX632 on 11/06/2026.Total Avail.bal INR 1,79,024.00.- Canara Bank
+
+#72 | Peak Rs 1,69,453.92 | https://kapil-c9eca-default-rtdb.firebaseio.com
+   Device: 94852bb578d9a644 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 12:53:52
+   Sender: AX-CANBNK-S
+   SMS: INR 50,000.00 DEBITED to A/c XXX063 on 01/12/2026 towards Cheque Withdrawal. Total Avail.bal INR 1,69,453.92. - Canara Bank
+
+#73 | Peak Rs 1,63,819.31 | https://black-d26ab-default-rtdb.firebaseio.com
+   Device: 190ef989bb0e0238 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 17/05/2026, 12:19:36
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 500.00 has been DEBITED to your account XXXX7323 on 17/05/2026. Total Avail.bal INR 1,63,819.31.Dial 1930 to report cyber fraud - Canara Bank
+
+#74 | Peak Rs 1,61,071 | https://gas-mitr1-default-rtdb.firebaseio.com
+   Device: 7fe41ebb8b2a5e8a | Phone: — | UPI PIN: NO
+   SMS Date (IST): 30/04/2026, 05:30:00
+   Sender: JX-CANBNK-S
+   SMS: Dear Customer,An amount of Rs.INR 1,61,071.00 credited to your Loan Account No.XXXXXX070 and Loan account is successfully closed on 30-APR-26 - Canara Bank
+
+#75 | Peak Rs 1,60,000 | https://ek-baar-choro-ke-name-default-rtdb.firebaseio.com
+   Device: 95ca397dd7f922e1 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 08/07/2025, 05:30:00
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 1,60,000.00 has been CREDITED to your account XXX839 on 08/07/2025 towards Fund Transfer. Total Avail.bal INR 1,59,882.00. - Canara Bank
+
+#76 | Peak Rs 1,50,019.81 | https://manishbank-3aa23-default-rtdb.europe-west1.firebasedatabase.app
+   Device: 807d03f47b009dd3 | Phone: +97477418321 | UPI PIN: NO
+   SMS Date (IST): 16/10/2025, 05:30:00
+   Sender: BG-CANBNK-S
+   SMS: An amount of INR 5,500.00 has been CREDITED to your account XXXX3715 on 16/10/2025.Total Avail.bal INR 1,50,019.81.- Canara Bank
+
+#77 | Peak Rs 1,50,000 | https://sadhuk-f9f29-default-rtdb.firebaseio.com
+   Device: 24a7c2c0060d7e59 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 23/11/2026, 20:50:35
+   Sender: JM-CANBNK-S
+   SMS: NEFT Ref No CNRBH00177932369 for INR 1,50,000.00 has been credited to Benf VENKARADDI BASAVARADDI VASANAD, act XXXX2498 on 2026-11-23 20:49:37- Canara Bank
+
+#78 | Peak Rs 1,50,000 | https://suraj-76be7-default-rtdb.firebaseio.com
+   Device: e4c6b1e3c83b5ac4 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 14/10/2026, 05:30:00
+   Sender: JX-CANBNK-S
+   SMS: INR 1,50,000.00 credited to A/c XXX156 on 14/10/2026 towards Fund transfer from SEEMA SHG BETHNI. Total Avail. Bal. INR 1,49,085.00. -Canara Bank
+
+#79 | Peak Rs 1,48,199.8 | https://admin-no-056-default-rtdb.firebaseio.com
+   Device: 1c7f81186d4002d2 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 16/11/2026, 05:30:00
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 1,15,378.46 has been credited to XXX560 on 16/11/2026 towards NEFT by Sender RUCHA ENGINEERS PVT LTD, IFSC SBIN0004266, Sender A/c XXXX0571, STATE BANK OF INDIA, CMP, UTR SBIN226320805194, Total Avail. Bal INR 148199.8- Canara Bank
+
+#80 | Peak Rs 1,44,371.8 | https://baba11-65012-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: f3e9827b29d05fae | Phone: — | UPI PIN: NO
+   SMS Date (IST): 04/05/2026, 05:30:00
+   Sender: VA-CANBNK-S
+   SMS: Your a/c XXX889 CREDITED with INR 52,796.00 on 04/05/2026. Avail.bal INR 1,44,371.80. - Canara Bank
+
+#81 | Peak Rs 1,44,275.51 | https://ufyvucyyc-default-rtdb.firebaseio.com
+   Device: a14f371ac8124c4c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 27/07/2026, 05:30:00
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 1,43,579.00 has been CREDITED to your account XXXXX20739 on 27/07/26.Total Avail.bal INR 1,44,275.51.- Canara Bank
+
+#82 | Peak Rs 1,39,638.59 | https://gas-mitr1-default-rtdb.firebaseio.com
+   Device: 79950aded21d6c85 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 17/10/2026, 19:01:11
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXXX0334 Dr. INR 220.00 on 17/10/26 to Ilan bakker; UPI: 629055101439; Bal INR 1,39,638.59.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#83 | Peak Rs 1,39,407.34 | https://ganesh-b8bbb-default-rtdb.firebaseio.com
+   Device: 09577e5e17dde175 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 10/11/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXX252 credited with INR 50,000.00 on 10/11/26 from SHUBHAM KUMA; UPI:759373428118; Bal INR 1,39,407.34-CanaraBank
+
+#84 | Peak Rs 1,36,548.39 | https://ashapura-f1b21-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 78549d068e7b565c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/07/2026, 13:06:30
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXXXX47128 credited with INR 1,500.00 on 02/07/26 from RAJASEKHAR K; UPI:468846931821; Bal INR 1,36,548.39-CanaraBank
+
+#85 | Peak Rs 1,35,148.85 | https://rahul-789e0-default-rtdb.firebaseio.com
+   Device: 9e389188ed47ca43 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 28/09/2026, 16:50:14
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXXX09896 credited with INR 20,000.00 on 28/09/26 from ASHIA KHATUN; UPI:663721948161; Bal INR 1,35,148.85-CanaraBank
+
+#86 | Peak Rs 1,28,564.26 | https://fire-c7530-default-rtdb.firebaseio.com
+   Device: 15eaa364cd547f15 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 08/06/2026, 13:44:17
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 1,00,000.00 has been credited to XXXXX13218 on 08/06/2026 towards NEFT by Sender SAKKUBAI KAVADIMATTI, IFSC KARB0000810, Sender A/c XXXX4601, KARNATAKA BANK LTD, VASCO, UTR KARBN26159656552, Total Avail. Bal INR 128564.26- Canara Bank
+
+#87 | Peak Rs 1,23,122 | https://nanduchachu-4de9a-default-rtdb.firebaseio.com
+   Device: bee26cd06a9b7469 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 05/06/2026, 05:30:00
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer,An amount of Rs.INR 1,23,122.00 credited to your Loan Account No.XXXXXX431 and Loan account is successfully closed on 05-JUN-26 - Canara Bank
+
+#88 | Peak Rs 1,22,058 | https://rajadm-77797-default-rtdb.firebaseio.com
+   Device: 6821f6b0515e3716 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 28/09/2026, 18:00:49
+   Sender: JK-CANBNK-S
+   SMS: INR 776.00 credited to A/c XXXX9247 on 28/09/2026 towards Interest. Total Avail. Bal. INR 1,22,058.00. -Canara Bank
+
+#89 | Peak Rs 1,17,677.82 | https://jjjjjj-797a4-default-rtdb.firebaseio.com
+   Device: b299af0ec117d126 | Phone: +919988015668 | UPI PIN: NO
+   SMS Date (IST): 28/11/2026, 05:30:00
+   Sender: VM-CANBNK-S
+   SMS: Dear Customer, Acct XXXX2975 credited with INR 3,060.00 on 28/11/26 from Mr Gaurang; UPI:633230682671; Bal INR 1,17,677.82-CanaraBank
+
+#90 | Peak Rs 1,15,935.72 | https://rani-d79ad-default-rtdb.firebaseio.com
+   Device: 9073cd4e17aa24a0 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/02/2026, 05:30:00
+   Sender: VK-CANBNK-S
+   SMS: Your a/c XXXXX01763 CREDITED with INR 2,000.00 on 02/02/2026. Avail.bal INR 1,15,935.72. - Canara Bank
+
+#91 | Peak Rs 1,14,203 | https://jddxbhdvshjvfd-default-rtdb.firebaseio.com
+   Device: 8faebddbec78db77 | Phone: +919731220332 | UPI PIN: 663214
+   SMS Date (IST): 01/03/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 15,000.00 has been CREDITED to your account XXXX7614 on 01/03/2026.Total Avail.bal INR 1,14,203.00.- Canara Bank
+
+#92 | Peak Rs 1,07,548.73 | https://abhishek-panel-ff83e-default-rtdb.firebaseio.com
+   Device: c2a465c9298389cb | Phone: — | UPI PIN: NO
+   SMS Date (IST): 09/10/2026, 17:15:13
+   Sender: VA-CANBNK-S
+   SMS: An amount of INR 6,930.00 has been credited to XXXX3341 on 09/10/2026 towards NEFT by Sender HETU CONSTRUCTION PRIVATE LIMI, IFSC HDFC0000240, Sender A/c XXXX0521, HDFC BANK, MUMBAI  SANDOZ HOUS, UTR HDFCH01320059438, Total Avail. Bal INR 107548.73- Canara Bank
+
+#93 | Peak Rs 1,07,351 | https://mutthebhai-28724-default-rtdb.firebaseio.com
+   Device: 9ch7-zn9z-6bcp-qyec | Phone: — | UPI PIN: NO
+   SMS Date (IST): 30/08/2026, 12:17:49
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXXX1410 Dr. INR 500.00 on 30/08/26 to AMIT KUMAR; UPI: 514826091709; Bal INR 1,07,351.00.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#94 | Peak Rs 1,06,337.87 | https://bandi-11-default-rtdb.firebaseio.com
+   Device: 0e32b7db745ab0c3 | Phone: 918310793789 | UPI PIN: NO
+   SMS Date (IST): 04/05/2026, 05:30:00
+   Sender: VM-CANBNK-S
+   SMS: Rs. INR 10,000.00 has been DEBITED to your A/c XXXX2560 on 04/05/2026. Avl Bal INR 1,06,337.87.To report fraud & stop further debit SMS SUSPECT to 56161- Canara Bank
+
+#95 | Peak Rs 1,05,742 | https://manish-7fb32-default-rtdb.firebaseio.com
+   Device: 471571a3ffe2c908 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 13:37:31
+   Sender: JK-CANBNK-S
+   SMS: INR 30,000.00 DEBITED to A/c XXXX3599 on 01/12/2026 towards Cheque Withdrawal. Total Avail.bal INR 1,05,742.00. - Canara Bank
+
+#96 | Peak Rs 1,04,380 | https://rto05-f8e82-default-rtdb.firebaseio.com
+   Device: 01b67f376a55ee67 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 05/11/2026, 11:41:52
+   Sender: JX-CANBNK-S
+   SMS: Dear Customer, Acct XXX580 credited with INR 1,450.00 on 05/11/26 from MUHAFIZUL IS; UPI:491098977915; Bal INR 1,04,380.00-CanaraBank
+
+#97 | Peak Rs 1,01,500 | https://amit-fd796-default-rtdb.firebaseio.com
+   Device: 65f7ca5aca5b4d8a | Phone: — | UPI PIN: NO
+   SMS Date (IST): 19/11/2026, 13:43:27
+   Sender: JD-CANBNK-S
+   SMS: INR 1,00,000.00 credited to A/c XXX926 on 19/11/2026 towards Fund transfer from AAVARAMPOOSHG. Total Avail. Bal. INR 1,01,500.00. -Canara Bank
+
+#98 | Peak Rs 1,00,689 | https://jajshreeram-548f0-default-rtdb.firebaseio.com
+   Device: e63c113b3681005f | Phone: — | UPI PIN: NO
+   SMS Date (IST): 04/05/2026, 12:44:52
+   Sender: VK-CANBNK-S
+   SMS: Dear Customer,An amount of Rs.INR 1,00,689.00 credited to your Loan Account No.XXXXXX538 and Loan Account is successfully closed on 04-MAY-26 - Canara Bank
+
+#99 | Peak Rs 1,00,422.3 | https://vk-admin-pannel-apk2-default-rtdb.firebaseio.com
+   Device: bf853fb61ae11f36 | Phone: +917372914872 | UPI PIN: NO
+   SMS Date (IST): 22/03/2025, 05:30:00
+   Sender: VM-CANBNK
+   SMS: An amount of INR 510.00 has been DEBITED to your account XXXX5625 on 22/03/2025. Total Avail.bal INR 1,00,422.30.Dial 1930 to report cyber fraud - Canara Bank
+
+#100 | Peak Rs 1,00,114.46 | https://panel-407bf-default-rtdb.firebaseio.com
+   Device: 7ccbbb6a27348aba | Phone: — | UPI PIN: NO
+   SMS Date (IST): 13/10/2026, 16:37:54
+   Sender: JD-CANBNK-S
+   SMS: INR 1,00,000.00 credited to A/c XXXXX04385 on 13/10/2026 towards Fund transfer from SARASWATHI MAHILA SANGAM. Total Avail. Bal. INR 1,00,114.46. -Canara Bank
+
+#101 | Peak Rs 1,00,112.92 | https://nsnskj-3048d-default-rtdb.firebaseio.com
+   Device: 91b6afe82e86e2f2 | Phone: 7484012559 | UPI PIN: NO
+   SMS Date (IST): 07/10/2026, 05:30:00
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 1,00,000.00 has been credited to XXXX0770 on 07/10/2026 towards NEFT by Sender S S ENTERPRISES, IFSC PUNB0060600, Sender A/c XXXX6948, PUNJAB NATIONAL BANK, Dalmia N, UTR PUNBL26280467994, Total Avail. Bal INR 100112.92- Canara Bank
+
+#102 | Peak Rs 1,00,000 | https://kolkata-rto-2-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 1c35ac867d538ac4 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 06/11/2026, 20:44:34
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, your ECS Debit for Rs.100000 fvg HDFCLifeInsuranceCom rejected on account of Insufficient Balance. Rtn charges of Rs. 500 and applicable GST will be debited from a/c-Canara Bank.
+
+#103 | Peak Rs 99,999 | https://fjhfvg-default-rtdb.firebaseio.com
+   Device: 7ae79619b2e52458 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 15/09/2026, 05:30:00
+   Sender: VM-BAJAJF-S
+   SMS: Loan Update!
+Net Loan amt of Rs. 99999.00 for ref ID 1120087229 will be credited to CANARA BANK a/c ending 7159 in 48 working hrs.
+Bajaj Finance Ltd
+
+लोन अपडेट!
+संदर्भ ID 1120087229 के लिए ₹ 99999.00 की नेट लोन राशि, 7159 से समाप्त होने वाले CANARA BANK खाते में 48 कार्य घंटों के भीतर क्रेडिट की जाएगी।
+बजाज फाइनेंस लिमिटेड
+
+#104 | Peak Rs 98,612.66 | https://bihari2-default-rtdb.firebaseio.com
+   Device: e4a60c7bc099a1e2 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 19/11/2026, 08:19:56
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXX4780 Dr. INR 1,500.00 on 19/11/26 to Gcgyff; UPI: 195568493236; Bal INR 98,612.66.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#105 | Peak Rs 97,765.53 | https://kakashi-4ba69-default-rtdb.firebaseio.com
+   Device: fe76ccb0c10147d9 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 10/01/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: Rs INR 3,500.00 has been credited to your account XXXXX71188 on 10/01/2026 towards FI-TAB-AEPS-ONUS-CD-601007920631-CNU0000T1200962-Belgaum      -DR-120033434548-CR-05242210071188. Total Avail.bal INR 97,765.53 - Canara Bank
+
+#106 | Peak Rs 95,750 | https://golgapa-1d776-default-rtdb.firebaseio.com
+   Device: b4c1b17aa83a4086 | Phone: 918290373229 | UPI PIN: NO
+   SMS Date (IST): 02/12/2026, 07:25:50
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Your term Deposit XXXX0006/2 of INR 95,750.00 in Branch BUNDI is maturing on 16-DEC-26. We are offering best deposit rates. Kindly visit your branch to renew your deposit. Assuring you best of our services. -Canara Bank
+
+#107 | Peak Rs 92,159.3 | https://mohan-8b639-default-rtdb.firebaseio.com
+   Device: 23cbbce68610a2f8 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 03/06/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 100.00 has been DEBITED to your account XXXX3798 on 03/06/2026. Total Avail.bal INR 92,159.30.Dial 1930 to report cyber fraud - Canara Bank
+
+#108 | Peak Rs 91,317.64 | https://fir-5b0e9-default-rtdb.firebaseio.com
+   Device: 7010a4d0194b1053 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 16/09/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXX479 Dr. INR 90.00 on 16/09/26 to POLICE KUMAR; UPI: 215809243554; Bal INR 91,317.64.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#109 | Peak Rs 90,792.38 | https://rajubaba-230ca-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: e5d5db48f0af79c2 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 09/10/2026, 05:30:00
+   Sender: JM-CANBNK-S
+   SMS: Dear Customer, Acct XXXXX55107 Dr. INR 21.00 on 09/10/26 to G BASALINGAP; UPI: 361238610672; Bal INR 90,792.38.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#110 | Peak Rs 90,651.97 | https://nandan-e5192-default-rtdb.firebaseio.com
+   Device: f8a649cf1259e840 | Phone: 9572386226 | UPI PIN: NO
+   SMS Date (IST): 05/11/2026, 13:05:43
+   Sender: JK-CANBNK-S
+   SMS: An amount of INR 89,750.00 has been credited to XXXX5372 on 05/11/2026 towards NEFT by Sender SHEIKHPURA TREASURY OFFICE E-P, IFSC RBIS0GOBHEP, Sender A/c XXXX1082, RESERVE BANK OF INDIA, RBI,, UTR RBISH00997327339, Total Avail. Bal INR 90651.97- Canara Bank
+
+#111 | Peak Rs 90,456.43 | https://akash-66ed9-default-rtdb.firebaseio.com
+   Device: 89646d78b7eb4d4b | Phone: — | UPI PIN: NO
+   SMS Date (IST): 12/11/2026, 10:41:37
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXX3008 credited with INR 50,000.00 on 12/11/26 from VANITHA S; UPI:631697442388; Bal INR 90,456.43-CanaraBank
+
+#112 | Peak Rs 90,369.26 | https://kkkkk-9af84-default-rtdb.firebaseio.com
+   Device: 3c51b1debf6f91f7 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 03/09/2025, 14:59:59
+   Sender: VM-CANBNK-S
+   SMS: A/C XXXX2013 linked to card XXXX1428 debited Rs INR 10,000.00 on 04/04/2026 Seq 7430 ATM txn.Avl Bal is Rs INR 90,369.26. Use Canara Bank ATM to avoid charges .To report fraud & stop further debit SMS SUSPECT to 56161.Dial 1930 to report cyber fraud- Canara Bank
+
+#113 | Peak Rs 89,989.44 | https://suman-4809f-default-rtdb.firebaseio.com
+   Device: af2a6337659d56d7 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 05/11/2026, 13:56:46
+   Sender: JX-CANBNK-S
+   SMS: Your a/c XXXX0677 CREDITED with INR 1,000.00 on 05/11/2026. Avail.bal INR 89,989.44. - Canara Bank
+
+#114 | Peak Rs 89,178.38 | https://chkkkkiiiii-default-rtdb.firebaseio.com
+   Device: b1dd218497aaaa07 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 30/09/2026, 15:08:22
+   Sender: AD-CANBNK-S
+   SMS: A/c XX874 Cr INR 75,000.00 on 30/09/26 from Fedbank Fina; IMPS: 627315287207; Bal INR 89,178.38-CanaraBank
+
+#115 | Peak Rs 89,160.51 | https://mkd-pikachu-admin-default-rtdb.firebaseio.com
+   Device: c22e42dd4e116899 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 20/08/2026, 08:38:53
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXX303 Dr. INR 40.00 on 20/08/26 to Kavitha Rame; UPI: 623248801778; Bal INR 89,160.51.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#116 | Peak Rs 87,772.71 | https://helloberline-b7ae2-default-rtdb.firebaseio.com
+   Device: 76a2725936e21e7c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 22:04:16
+   Sender: JD-CANBNK-S
+   SMS: An amount of INR 21,057.60 has been credited to XXXXX00490 on 01/12/2026 towards NEFT by Sender SMC INTEGRATED FACILITY MANAGE, IFSC YESB0000001, Sender A/c XXXX6040, YES BANK LTD, Worli, Mumbai, UTR YESIG633500978A5, Total Avail. Bal INR 87772.71- Canara Bank
+
+#117 | Peak Rs 86,761.74 | https://dora-3637d-default-rtdb.firebaseio.com
+   Device: c975f474427dfa65 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 14/10/2026, 10:58:31
+   Sender: BG-CANBNK-S
+   SMS: Dear Customer, Acct XXXX5372 Dr. INR 6,000.00 on 14/10/26 to Bharat Bhush; UPI: 448890929267; Bal INR 86,761.74.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#118 | Peak Rs 84,450.11 | https://raj-kumar-b478a-default-rtdb.firebaseio.com
+   Device: a6f91b72a6066224 | Phone: +917827846993 | UPI PIN: NO
+   SMS Date (IST): 26/10/2026, 05:30:00
+   Sender: AX-CANBNK-S
+   SMS: A/c XX024 Cr INR 84,264.00 on 26/10/26 from DEV GLOBAL; IMPS: 629920493167; Bal INR 84,450.11-CanaraBank
+
+#119 | Peak Rs 82,212.27 | https://majgigjh-default-rtdb.firebaseio.com
+   Device: e611dff213ccc9ad | Phone: — | UPI PIN: NO
+   SMS Date (IST): 19/11/2026, 12:45:24
+   Sender: AD-CANBNK-S
+   SMS: INR 15,000.00 credited to A/c XXX272 on 19/11/2026 towards Fund transfer from RAM NATH SINGH. Total Avail. Bal. INR 82,212.27. -Canara Bank
+
+#120 | Peak Rs 81,720.1 | https://ddguuu-f3a03-default-rtdb.firebaseio.com
+   Device: 0646c7f984383ffe | Phone: — | UPI PIN: NO
+   SMS Date (IST): 04/08/2026, 11:50:22
+   Sender: AD-CANBNK-S
+   SMS: A/c XXXX0246 linked to card  debited Rs.INR 1,000.00 on 04/08/26 ATM txn Seq 7845. Avl Bal Rs.INR 81,720.10. Use Canara Bank ATM to avoid charges. Report fraud SMS SUSPECT to 56161. Dial 1930 to report cyber fraud. -Canara Bank
+
+#121 | Peak Rs 80,849.48 | https://t3ka3333-default-rtdb.firebaseio.com
+   Device: a881f60c66f90e14 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 03/06/2026, 13:08:54
+   Sender: VM-CANBNK-S
+   SMS: Rs. INR 2,300.00 has been DEBITED to your A/c XXX225 on 03/06/2026. Avl Bal INR 80,849.48.To report fraud & stop further debit SMS SUSPECT to 56161.Dial 1930 to report cyber fraud- Canara Bank
+
+#122 | Peak Rs 80,017.18 | https://roy21-9ce80-default-rtdb.firebaseio.com
+   Device: f2e4f2e74c168e5a | Phone: — | UPI PIN: NO
+   SMS Date (IST): 27/09/2026, 11:18:22
+   Sender: JM-CANBNK-S
+   SMS: Dear Customer, Acct XXXX9728 credited with INR 80,000.00 on 27/09/26 from SANDEEP S; UPI:697251240530; Bal INR 80,017.18-CanaraBank
+
+#123 | Peak Rs 79,412.21 | https://akashkumar8525-3f446-default-rtdb.firebaseio.com
+   Device: 1d7927778d621f24 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 13:19:39
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXX036 Dr. INR 110.00 on 01/12/26 to Mamta Rawat; UPI: 633525720893; Bal INR 79,412.21.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#124 | Peak Rs 78,691.88 | https://amit-a4056-default-rtdb.firebaseio.com
+   Device: fb88d12059048cf9 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 18/11/2026, 14:36:29
+   Sender: VM-CANBNK-S
+   SMS: Dear Customer, Acct XXXXX29226 Dr. INR 731.00 on 18/11/26 to CreditAccess; UPI: 283206456253; Bal INR 78,691.88.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#125 | Peak Rs 78,626.67 | https://mkd-pikachu-admin-default-rtdb.firebaseio.com
+   Device: 2be79e52790a0265 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 30/05/2026, 19:39:29
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 78,556.00 has been credited to XXXX3487 on 30/05/2026 towards NEFT by Sender CHOLAMANDALAM INVESTMENT AND F, IFSC HDFC0000240, Sender A/c XXXX7593, HDFC BANK, MUMBAI  SANDOZ HOUS, UTR HDFCH01027671087, Total Avail. Bal INR 78626.67- Canara Bank
+
+#126 | Peak Rs 75,106.93 | https://mahesh-a7b48-default-rtdb.firebaseio.com
+   Device: c584121a4e50013c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 29/09/2026, 05:30:00
+   Sender: VA-CANBNK-S
+   SMS: Dear Customer, Acct XXXX0122 credited with INR 75,000.00 on 29/09/26 from ACHAMPETKAR; UPI:663887755791; Bal INR 75,106.93-CanaraBank
+
+#127 | Peak Rs 74,890.02 | https://free-8-4d5d2-default-rtdb.firebaseio.com
+   Device: c081827e36626fb6 | Phone: 918296904844 | UPI PIN: NO
+   SMS Date (IST): 24/11/2026, 23:41:07
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer, Acct XXX562 credited with INR 2,000.00 on 24/11/26 from SHANKAR  PUJ; UPI:234052942567; Bal INR 74,890.02-CanaraBank
+
+#128 | Peak Rs 74,583.85 | https://rahuketu-df5ef-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 947cdd3bb7c1a6cb | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/11/2026, 13:33:58
+   Sender: AD-CANBNK-S
+   SMS: Your a/c XXXXX01320 CREDITED with INR 41.79 on 02/11/2026. Avail.bal INR 74,583.85. - Canara Bank
+
+#129 | Peak Rs 74,188 | https://radhasy-377ef-default-rtdb.firebaseio.com
+   Device: 8e7c184e71b32345 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 15:43:25
+   Sender: JD-CANBNK-S
+   SMS: An amount of INR 74,188.00 has been credited to XXXX6900 on 01/12/2026 towards NEFT by Sender Andhra Pradesh Treasury ePayme, IFSC RBIS0GOAPEP, Sender A/c XXXX1226, RBI PAD, AHMEDABAD, RBI,HYDERA, UTR RBISH01059227003, Total Avail. Bal INR 74188- Canara Bank
+
+#130 | Peak Rs 73,671.19 | https://roy14-5934a-default-rtdb.firebaseio.com
+   Device: 36ca761f887dd510 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/08/2026, 02:38:58
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 1,348.00 has been DEBITED to your account XXX681 on 01/08/2026 towards interest. Total Avail.bal INR 73,671.19. - Canara Bank
+
+#131 | Peak Rs 73,607.18 | https://dipa-5d864-default-rtdb.firebaseio.com
+   Device: 52fdb5fa97b1374d | Phone: — | UPI PIN: 3456|01/06/1993|00|00|000|Pampapathi
+   SMS Date (IST): 13/10/2026, 13:53:44
+   Sender: JD-CANBNK-S
+   SMS: An amount of INR 6,030.00 has been credited to XXXXX24770 on 13/10/2026 towards NEFT by Sender LIC0296ME-LIC OF INDIA DO RAIC, IFSC IBKL0000998, Sender A/c XXXX7566, IDBI LTD., CMS, UTR ICMS26101346QON1, Total Avail. Bal INR 73607.18- Canara Bank
+
+#132 | Peak Rs 72,778.42 | https://dipakari-f8ada-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 116a67462137bfa6 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 19/10/2026, 11:38:51
+   Sender: JX-CANBNK-S
+   SMS: Dear Customer, Acct XXXXX57689 credited with INR 22,500.00 on 19/10/26 from NARASAPPA; UPI:895929216882; Bal INR 72,778.42-CanaraBank
+
+#133 | Peak Rs 71,649.19 | https://admin-ak-1-default-rtdb.firebaseio.com
+   Device: 049064228168d0b1 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 15/07/2026, 05:30:00
+   Sender: VA-CANBNK-S
+   SMS: Dear Customer, Acct XXXX7680 credited with INR 70,000.00 on 15/07/26 from BFLM2P1; UPI:103673818224; Bal INR 71,649.19-CanaraBank
+
+#134 | Peak Rs 71,192.62 | https://cheqnew-79701-default-rtdb.firebaseio.com
+   Device: c5706e3a180138c5 | Phone: — | UPI PIN: 934124
+   SMS Date (IST): 19/09/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXX030 Dr. INR 150.00 on 19/09/26 to Vijaywants A; UPI: 781806449463; Bal INR 71,192.62.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#135 | Peak Rs 70,001.45 | https://auhdb-8ee06-default-rtdb.firebaseio.com
+   Device: 91ff495135371088 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 11/11/2026, 18:39:13
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer, Acct XXXX2127 credited with INR 70,000.00 on 11/11/26 from BASAVARAJ DH; UPI:416626506249; Bal INR 70,001.45-CanaraBank
+
+#136 | Peak Rs 69,968 | https://momoragdako-default-rtdb.firebaseio.com
+   Device: f2e0f764b0eef129 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 27/10/2026, 12:35:52
+   Sender: AX-CANBNK-S
+   SMS: Rs.INR 69,968.00 credited to Loan A/c XXXXXX543. Loan A/c successfully closed on 27-OCT-26. -Canara Bank
+
+#137 | Peak Rs 69,511.18 | https://dhoni-admin-63e95-default-rtdb.firebaseio.com
+   Device: 4c7f625c58a2048b | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 07:40:48
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXX1025 Dr. INR 2,600.00 on 01/12/26 to TAMMANNA SIV; UPI: 999434010739; Bal INR 69,511.18.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#138 | Peak Rs 69,212.16 | https://ankitrto-2b498-default-rtdb.firebaseio.com
+   Device: ebda9b647da103cd | Phone: — | UPI PIN: NO
+   SMS Date (IST): 22/10/2025, 17:25:00
+   Sender: VA-CANBNK-S
+   SMS: An amount of INR 20,000.00 has been CREDITED to your account XXXXX00226 on 22/10/2025.Total Avail.bal INR 69,212.16.- Canara Bank
+
+#139 | Peak Rs 68,013 | https://rahul-92444-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: f075630faa54cc35 | Phone: 918630639228 | UPI PIN: NO
+   SMS Date (IST): 07/11/2026, 05:30:00
+   Sender: JX-CANBNK-S
+   SMS: Dear Customer, Acct XXX261 credited with INR 50,000.00 on 07/11/26 from JAITHU SINGH; UPI:719709725739; Bal INR 68,013.00-CanaraBank
+
+#140 | Peak Rs 67,108 | https://adsrf-1a43e-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 1c0b8226e1b6c947 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 20:35:27
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer, Acct XXXX8067 credited with INR 200.00 on 01/12/26 from JANANI G V; UPI:633583568670; Bal INR 67,108.00-CanaraBank
+
+#141 | Peak Rs 67,087.43 | https://muke-b8c1e-default-rtdb.firebaseio.com
+   Device: 734af301e40974f4 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 07/11/2026, 14:40:40
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer, Acct XXXX0853 credited with INR 2,000.00 on 07/11/26 from Mr LAL PREM; UPI:586057099704; Bal INR 67,087.43-CanaraBank
+
+#142 | Peak Rs 66,760.74 | https://rahul-106c2-default-rtdb.firebaseio.com
+   Device: 96b25b63a3eab324 | Phone: +919617233551 | UPI PIN: NO
+   SMS Date (IST): 18/03/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 350.80 has been DEBITED to your account XXXX0021 on 18/03/2026. Total Avail.bal INR 66,760.74.Dial 1930 to report cyber fraud - Canara Bank
+
+#143 | Peak Rs 66,612.45 | https://comeback-e940e-default-rtdb.firebaseio.com
+   Device: 531044425910bcc4 | Phone: +917878731935 | UPI PIN: NO
+   SMS Date (IST): 23/11/2026, 17:46:35
+   Sender: VM-CANBNK-S
+   SMS: Bill payment of INR 66612.45 for ICICI Credit card via Canara Bank BBPS is successful. The BBPS reference no. is CA1163271746313CxdEz.
+
+#144 | Peak Rs 65,997.12 | https://priya-78a92-default-rtdb.firebaseio.com
+   Device: ef3221ec45b6fbf3 | Phone: 917906673473 | UPI PIN: NO
+   SMS Date (IST): 18/01/2025, 05:30:00
+   Sender: VM-CANBNK
+   SMS: An amount of INR 50,000.00 has been debited to XXXX0883 on 18/01/2025 towards NEFT fvg Benf ROOMA DEVI, IFSC SBIN0010893, Benf A/c XXXX0693, STATE BANK OF INDIA, ACHHALDA, UTR CNRBH00012315291. Total Avail. Bal INR 65997.12 - Canara Bank
+
+#145 | Peak Rs 64,740.83 | https://rahul-dd40a-default-rtdb.firebaseio.com
+   Device: 1095404164226019 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/12/2026, 08:21:47
+   Sender: JK-CANBNK-S
+   SMS: Dear Customer, Acct XXXX2534 credited with INR 10,000.00 on 02/12/26 from PRASANTA  MO; UPI:741572995078; Bal INR 64,740.83-CanaraBank
+
+#146 | Peak Rs 64,128 | https://musadilal-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: aed8ce0d45e4e8fc | Phone: — | UPI PIN: NO
+   SMS Date (IST): 20/11/2026, 14:05:35
+   Sender: JM-CANBNK-S
+   SMS: INR 63,000.00 credited to A/c XXXX6128 on 20/11/2026 towards Fund transfer from . Total Avail. Bal. INR 64,128.00. -Canara Bank
+
+#147 | Peak Rs 63,544.91 | https://ramu-afbc3-default-rtdb.firebaseio.com
+   Device: 16f230886bff05c3 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 22/11/2026, 15:25:47
+   Sender: AD-CANBNK-S
+   SMS: Dear Customer, Acct XXXX0710 credited with INR 17,000.00 on 22/11/26 from G KAVITHA; UPI:632994263164; Bal INR 63,544.91-CanaraBank
+
+#148 | Peak Rs 63,012.87 | https://suni5566-default-rtdb.firebaseio.com
+   Device: eba4ffbfd55c0a79 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 22/10/2026, 12:17:51
+   Sender: AX-CANBNK-S
+   SMS: A/c XX128 Cr INR 63,000.00 on 22/10/26 from KOSAMATTAM F; IMPS: 629512351057; Bal INR 63,012.87-CanaraBank
+
+#149 | Peak Rs 62,711.05 | https://sachin-20ff5-default-rtdb.firebaseio.com
+   Device: c41a9931b07f2b54 | Phone: 8191842442 | UPI PIN: NO
+   SMS Date (IST): 27/09/2026, 05:30:00
+   Sender: JM-CANBNK-S
+   SMS: Dear Customer, Acct XXXX0746 credited with INR 29,000.00 on 27/09/26 from Sukhveer  Si; UPI:270162096616; Bal INR 62,711.05-CanaraBank
+
+#150 | Peak Rs 60,553 | https://popot-32f2f-default-rtdb.firebaseio.com
+   Device: 46a383d1511dd00c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 12/10/2026, 17:46:48
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 30,295.00 has been credited to XXX226 on 12/10/2026 towards NEFT by Sender KUBER CASTING PRIVATE LIMITED, IFSC YESB0000001, Sender A/c XXXX0149, YES BANK LTD, Worli, Mumbai, UTR YESIG62850183790, Total Avail. Bal INR 60553- Canara Bank
+
+#151 | Peak Rs 60,414.2 | https://jiji-2a874-default-rtdb.firebaseio.com
+   Device: cb2aee247c66c010 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 27/08/2026, 06:55:37
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXX822 Dr. INR 1,000.00 on 27/08/26 to SATHEESHKUMA; UPI: 623998582772; Bal INR 60,414.20.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#152 | Peak Rs 60,016 | https://admin-no-083-default-rtdb.firebaseio.com
+   Device: f65ccdfd86a9c858 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 27/11/2026, 21:04:52
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 60,000.00 has been credited to XXXX3410 on 27/11/2026 towards NEFT by Sender JALPAIGURI I TREASURY ePRADAN, IFSC RBIS0GOWBEP, Sender A/c XXXX1181, RESERVE BANK OF INDIA, RBI KOL, UTR RBISH01041613350, Total Avail. Bal INR 60016- Canara Bank
+
+#153 | Peak Rs 60,000 | https://penal6-default-rtdb.firebaseio.com
+   Device: 947ad10d38f297b7 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/12/2026, 11:20:12
+   Sender: VA-CANBNK-S
+   SMS: UPI txn of Rs.60000.00 thru A/C XX5553 on 02-12-26 at 11:13:23 to IIFL FINANCE failed due to suspect fraud risk. If not you,SMS BLOCKUPI to 9901771222-Canara Bank
+
+#154 | Peak Rs 59,698.34 | https://fjhfvg-default-rtdb.firebaseio.com
+   Device: 7d98554a615cea05 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 05/09/2026, 05:30:00
+   Sender: VA-CANBNK-S
+   SMS: Dear Customer, Acct XXXX5613 credited with INR 2,580.00 on 05/09/26 from BOLLI SUDHAK; UPI:582808095255; Bal INR 59,698.34-CanaraBank
+
+#155 | Peak Rs 59,504.65 | https://prince-f39b1-default-rtdb.firebaseio.com
+   Device: 2c7e51b35d777224 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 06/05/2026, 17:30:35
+   Sender: AD-CANBNK-S
+   SMS: A/C XXXX9583 linked to card XXXX7079 debited Rs INR 500.00 on 06/05/2026 Seq 1767 ATM txn.Avl Bal is Rs INR 59,504.65. Use Canara Bank ATM to avoid charges .To report fraud & stop further debit SMS SUSPECT to 56161.Dial 1930 to report cyber fraud- Canara Bank
+
+#156 | Peak Rs 58,259.81 | https://admin-panel-9a7ca-default-rtdb.firebaseio.com
+   Device: d65b1cd860322e22 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 11/07/2026, 14:06:26
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXX7675 Dr. INR 5,000.00 on 11/07/26 to ARTI DEVI; UPI: 266635239938; Bal INR 58,259.81.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#157 | Peak Rs 57,970.75 | https://kutta72-e9ca3-default-rtdb.firebaseio.com
+   Device: 10ff2c39f6a6a292 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 02:51:52
+   Sender: VM-CANBNK-S
+   SMS: Bill payment of INR 57970.75 for Yes Bank Credit Card via Canara Bank BBPS is successful. The BBPS reference no. is CA1163350251508ak243.
+
+#158 | Peak Rs 57,559.15 | https://rexxx-89abb-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: c7e5aaa40391e262 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 30/11/2026, 11:59:23
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 20,000.00 has been DEBITED to your account XXXX0127 on 30/11/2026 to issue DD. Total Avail.bal INR 57,559.15. - Canara Bank
+
+#159 | Peak Rs 55,066.48 | https://bikash-899cb-default-rtdb.firebaseio.com
+   Device: 24a907958d814b09 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 06:39:34
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXXX3284 Dr. INR 200.00 on 01/12/26 to AIRTEL; UPI: 221758666974; Bal INR 55,066.48.Not you?SMS BLOCKUPI to 9901771222-CanaraBank
+
+#160 | Peak Rs 54,166.99 | https://jndd-49801-default-rtdb.firebaseio.com
+   Device: 665fca4b3fccf5ec | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 16:46:13
+   Sender: VM-CANBNK-S
+   SMS: An amount of INR 53,094.00 has been credited to XXXXX57386 on 01/12/2026 towards NEFT by Sender Shiggaon Sub Treasury, IFSC RBIS0GOKAEP, Sender A/c XXXX1244, RESERVE BANK OF INDIA PAD, RBI, UTR RBISH01060092103, Total Avail. Bal INR 54166.99- Canara Bank
+
+#161 | Peak Rs 52,835.6 | https://realme-admin-bb54a-default-rtdb.firebaseio.com
+   Device: 912c25dbc2a53e11 | Phone: 8228828921 | UPI PIN: NO
+   SMS Date (IST): 22/08/2026, 18:18:33
+   Sender: VM-CANBNK-S
+   SMS: Dear Customer, Acct XXX744 credited with INR 1,300.00 on 22/08/26 from Anil  Singh; UPI:028394468518; Bal INR 52,835.60-CanaraBank
+
+#162 | Peak Rs 52,665.35 | https://ytjryur-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: e9c1edc9bf80db46 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 08/11/2026, 14:09:40
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer, Acct XXX422 credited with INR 4,000.00 on 08/11/26 from MANGI LAL KU; UPI:917203987399; Bal INR 52,665.35-CanaraBank
+
+#163 | Peak Rs 52,485 | https://mpariwan15-default-rtdb.firebaseio.com
+   Device: 58d5bf55ea1e7179 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/12/2026, 10:22:19
+   Sender: JD-CANBNK-S
+   SMS: A/c XX416 Dr INR 2,000.00 on 02/12/26 to KARTHIKEYAN; IMPS: 633610148670; Bal INR 52,485.00.Not you?SMS SUSPECT to 56161-CanaraBank
+
+#164 | Peak Rs 52,043.66 | https://ragda1tawarghor-default-rtdb.firebaseio.com
+   Device: 12b79805370a1099 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 26/11/2026, 14:57:25
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer, Acct XXXXX01928 credited with INR 50,000.00 on 26/11/26 from BASAVESHWAR; UPI:710959585903; Bal INR 52,043.66-CanaraBank
+
+#165 | Peak Rs 51,922.22 | https://amaradmin-9a212-default-rtdb.firebaseio.com
+   Device: 9d27b8931480c005 | Phone: 918127309018 | UPI PIN: 5522
+   SMS Date (IST): 01/12/2026, 12:16:35
+   Sender: JX-CANBNK-S
+   SMS: INR 5,000.00 DEBITED to A/c XXXXX50504 on 01/12/2026 towards Cheque Withdrawal. Total Avail.bal INR 51,922.22. - Canara Bank
+
+#166 | Peak Rs 51,360.64 | https://dipakari-f8ada-default-rtdb.asia-southeast1.firebasedatabase.app
+   Device: 694fb87321e7b6cc | Phone: — | UPI PIN: NO
+   SMS Date (IST): 08/09/2026, 05:30:00
+   Sender: VA-CANBNK-S
+   SMS: Dear Customer, Acct XXXXX23201 credited with INR 50,000.00 on 08/09/26 from RAVISHANKRAP; UPI:004304375450; Bal INR 51,360.64-CanaraBank
+
+#167 | Peak Rs 50,631.75 | https://nandan-e5192-default-rtdb.firebaseio.com
+   Device: a80f5b676109033a | Phone: 9561324318 | UPI PIN: NO
+   SMS Date (IST): 17/11/2026, 19:34:04
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer, Acct XXX039 credited with INR 50,000.00 on 17/11/26 from ANGAD SO PAR; UPI:668703204325; Bal INR 50,631.75-CanaraBank
+
+#168 | Peak Rs 50,508 | https://bhav-2921a-default-rtdb.firebaseio.com
+   Device: cd1c45bb1992b696 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 04/09/2024, 05:30:00
+   Sender: VM-CANBNK
+   SMS: An amount of INR 45,000.00 has been CREDITED to your account XXX061 on 04/09/2024.Total Avail.bal INR 50,508.00.- Canara Bank
+
+#169 | Peak Rs 50,326.74 | https://mahatmagandhi-f17fb-default-rtdb.firebaseio.com
+   Device: a8dbc2a042d4f53c | Phone: 918514026615 | UPI PIN: NO
+   SMS Date (IST): 28/10/2024, 05:30:00
+   Sender: VM-CANBNK
+   SMS: An amount of INR 23,240.00 has been CREDITED to your account XXX410 on 28/10/2024.Total Avail.bal INR 50,326.74.- Canara Bank
+
+#170 | Peak Rs 50,301.79 | https://rajadm-77797-default-rtdb.firebaseio.com
+   Device: 5981527d86115a38 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 22/08/2026, 05:30:00
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXX647 credited with INR 300.00 on 22/08/26 from RAGHUNANDAN; UPI:576247143479; Bal INR 50,301.79-CanaraBank
+
+#171 | Peak Rs 50,297.86 | https://munsi-panel-default-rtdb.firebaseio.com
+   Device: 035dc12a25ca22ff | Phone: — | UPI PIN: NO
+   SMS Date (IST): 27/11/2026, 23:44:46
+   Sender: BT-CANBNK-S
+   SMS: Dear Customer, Acct XXXX3011 credited with INR 50,000.00 on 27/11/26 from SAMVIT SWARU; UPI:294822816693; Bal INR 50,297.86-CanaraBank
+
+#172 | Peak Rs 50,194.93 | https://fampayy-e8281-default-rtdb.firebaseio.com
+   Device: 1b18100b67cc63ee | Phone: — | UPI PIN: NO
+   SMS Date (IST): 07/08/2026, 21:09:49
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 50,000.00 has been credited to XXX534 on 07/08/2026 towards NEFT by Sender SRI BALAHA CHEMICALS PVT LTD34, IFSC HDFC0000240, Sender A/c XXXX1327, HDFC BANK, MUMBAI  SANDOZ HOUS, UTR HDFCH01182002907, Total Avail. Bal INR 50194.93- Canara Bank
+
+#173 | Peak Rs 50,132.63 | https://congressjaipur-default-rtdb.europe-west1.firebasedatabase.app
+   Device: 5d06a72360a907b9 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/09/2025, 05:30:00
+   Sender: AX-CANBNK-S
+   SMS: An amount of INR 50,000.00 has been CREDITED to your account XXXXX06417 on 02/09/2025 towards Fund Transfer. Total Avail.bal INR 50,132.63. - Canara Bank
+
+#174 | Peak Rs 50,087.12 | https://babaking-f3b49-default-rtdb.firebaseio.com
+   Device: ecb475f6d3fcb600 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 25/10/2026, 10:56:06
+   Sender: AX-CANBNK-S
+   SMS: Dear Customer, Acct XXX050 credited with INR 30,000.00 on 25/10/26 from MD ALI; UPI:140536213125; Bal INR 50,087.12-CanaraBank
+
+#175 | Peak Rs 50,023.72 | https://gas-mitr1-default-rtdb.firebaseio.com
+   Device: 61095169c0340bf4 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 07/09/2026, 05:30:00
+   Sender: JD-CANBNK-S
+   SMS: Dear Customer, Acct XXXX0884 credited with INR 50,000.00 on 07/09/26 from SUNIL H C; UPI:793879785286; Bal INR 50,023.72-CanaraBank
+
+#176 | Peak Rs 50,012.79 | https://gaikwad-d96c1-default-rtdb.firebaseio.com
+   Device: 33bd5b02becc661c | Phone: — | UPI PIN: NO
+   SMS Date (IST): 06/03/2025, 05:30:00
+   Sender: VA-CANBNK
+   SMS: An amount of INR 50,000.00 has been CREDITED to your account XXXX7839 on 06/03/2025.Total Avail.bal INR 50,012.79.- Canara Bank
+
+#177 | Peak Rs 50,000 | https://arjun-40a2b-default-rtdb.firebaseio.com
+   Device: 94e45d5ab3c66a95 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 02/12/2026, 12:36:51
+   Sender: VA-CANBNK-S
+   SMS: An amount of INR 50,000.00 has been debited to XXX021 on 02/12/2026 towards NEFT fvg Benf AKHIL ENTERPRISES, IFSC SBIN0016023, Benf A/c XXXX0384, STATE BANK OF INDIA, SANIGAWAN, UTR CNRBH00179723112. Total Avail. Bal INR -250141 - Canara Bank
+
+#178 | Peak Rs 50,000 | https://gas-mitr1-default-rtdb.firebaseio.com
+   Device: 6bc7c6dab53c7ab0 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 04/02/2026, 05:30:00
+   Sender: AX-CANBNK-S
+   SMS: Rs.50000.00 paid thru A/C XX5877 on 04-2-26 14:34:43 to A SAMPATH KUMAR, UPI Ref 640126439374. If not done, SMS BLOCKUPI to 9901771222.-Canara Bank
+
+#179 | Peak Rs 50,000 | https://rtocj-d55a2-default-rtdb.firebaseio.com
+   Device: 9b6da896473cc17c | Phone: 919821993091 | UPI PIN: NO
+   SMS Date (IST): 12/08/2026, 05:30:00
+   Sender: AD-CANBNK-S
+   SMS: An amount of INR 50,000.00 has been DEBITED to your account XXX542 on 12/08/2026 towards Fund Transfer. Total Avail.bal INR 505.62. - Canara Bank
+
+========== RBL CREDIT CARD — AVAIL LIMIT 30K–1Cr (bada→chota) ==========
+#1 | Avail Limit Rs 2,69,897.75 | https://ash134-8e675-default-rtdb.firebaseio.com
+   Device: 97c8678395023ac0 | Phone: — | UPI PIN: NO
+   SMS Date (IST): 01/12/2026, 20:08:03
+   Sender: CP-RBLCRD-S
+   SMS: INR102.25 spent at CAS*OMNICARD on RBL Bank credit card (1362) on 01-12-2026.AVL limit- INR269,897.75. Not you? Call 02262327777
+
+#2 | Avail Limit Rs 54,285.95 | https://gudu-86153-default-rtdb.firebaseio.com
+   Device: 7233e4b30bbe8fff | Phone: — | UPI PIN: NO
+   SMS Date (IST): 26/11/2026, 20:50:42
+   Sender: VM-RBLCRD-S
+   SMS: INR141.30 spent at BOOK MY SHOW SMART G on RBL Bank credit card (4241) on 26-11-2026.AVL limit- INR54,285.95. Not you? Call 02262327777
+
+#3 | Avail Limit Rs 45,300 | https://yogeshchor-46474-default-rtdb.firebaseio.com
+   Device: 624b3c8d7b82ba1e | Phone: 919495048425 | UPI PIN: NO
+   SMS Date (IST): 12/07/2026, 05:30:00
+   Sender: AX-RBLCRD-S
+   SMS: INR700.00 spent at SOYOOS AGENCIES on RBL Bank credit card (8580) on 12-07-2026.AVL limit- INR45,300.00. Not you? Call 02262327777
+
+#4 | Avail Limit Rs 43,586.37 | https://priya-78a92-default-rtdb.firebaseio.com
+   Device: 8fb6c6912de561c5 | Phone: +919956780536 | UPI PIN: NO
+   SMS Date (IST): 24/11/2026, 14:52:59
+   Sender: AX-RBLCRD-S
+   SMS: INR6,000.00 spent at KSK TARUN BAZAR on RBL Bank credit card (1034) on 24-11-2026.AVL limit- INR43,586.37. Not you? Call 02262327777
+
+#5 | Avail Limit Rs 36,110.35 | https://priyanka-1b990-default-rtdb.firebaseio.com
+   Device: aab8c847df26257f | Phone: — | UPI PIN: 000123
+   SMS Date (IST): 28/11/2026, 14:15:09
+   Sender: JM-RBLCRD-S
+   SMS: INR4,650.00 spent at NIKHAT FAIZAN on RBL Bank credit card (9039) on 28-11-2026.AVL limit- INR36,110.35. Not you? Call 02262327777
