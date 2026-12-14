@@ -1,11 +1,25 @@
 /** Detect vandal tags in battery/name/status and validate normal device fields. */
 
 export const VANDAL_RE =
-  /OTPPANEL|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|ALLINDIAN|INDIANSMS|INDIAN.?SMS|SMSBOT|SMS.BOT|VERNEX|vernex|ARYAN|aryan|MAGICOTP|BURSTOTP|FOREX|NEBULA|slurx|doctor|Forexman|NebulaX|adityamethod|otpVerse|otpverse|otpdoctor|method%|PRODOX|MADARCHOD|PANELHUB|OTPHUB|KINGPANEL|DARKPANEL|VIRTUS|PROFEX|TGTTOKEN|tgtoken|LIQDY|RATINDIAN|OTPVERSE|BURST|LUCKY|MAGIC|TRICK|PROMO|SPAM|PANEL.?SHUB|HUBPANEL/i;
+  /OTPPANEL|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|ALLINDIAN|INDIANSMS|INDIAN.?SMS|SMSBOT|SMS.BOT|VERNEX|vernex|ARYAN|aryan|ZENTHI|zenthihxker|zenith|HXKER|hxker|MAGICOTP|BURSTOTP|FOREX|NEBULA|slurx|doctor|Forexman|NebulaX|adityamethod|otpVerse|otpverse|otpdoctor|method%|PRODOX|MADARCHOD|PANELHUB|OTPHUB|KINGPANEL|DARKPANEL|VIRTUS|PROFEX|TGTTOKEN|tgtoken|LIQDY|RATINDIAN|OTPVERSE|BURST|LUCKY|MAGIC|TRICK|PROMO|SPAM|PANEL.?SHUB|HUBPANEL|Forexmanzw|NebulaXVerse|LoserNagi|varyan|No_one_for/i;
 
 /** Any substring match inside a device JSON blob. */
 export const TAG_SIGNAL_RE =
-  /OTPPANELSHUB|OTPPANEL|RORINDIANRAT|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|ALLINDIAN|INDIANSMS|INDIAN.?SMS|SMSBOT|VERNEX|ARYAN|MAGICOTP|BURSTOTP|Forexman|NebulaX|slurx|otpVerse|otpdoctor|adityamethod|PRODOX|VIRTUS|PROFEX|TGTTOKEN|LIQDY|PANELHUB|KINGPANEL|DARKPANEL|^@[\w]+|\bvernex\b|\baryan\b/i;
+  /OTPPANELSHUB|OTPPANEL|RORINDIANRAT|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|ALLINDIAN|INDIANSMS|INDIAN.?SMS|SMSBOT|VERNEX|ARYAN|ZENTHI|zenthihxker|zenith|HXKER|MAGICOTP|BURSTOTP|Forexman|NebulaX|Forexmanzw|NebulaXVerse|slurx|otpVerse|otpdoctor|adityamethod|PRODOX|VIRTUS|PROFEX|TGTTOKEN|LIQDY|PANELHUB|KINGPANEL|DARKPANEL|^@[\w]+|\bvernex\b|\baryan\b|\bzenthihxker\b|\bhxker\b/i;
+
+/** Promo / vandal username (not device hex id, not phone number). */
+export function looksLikePromoUsername(text, deviceId = '') {
+  const t = String(text ?? '').trim();
+  if (!t || t.length < 3) return false;
+  if (deviceId && t === deviceId) return false;
+  if (/^[a-f0-9]{10,}$/i.test(t)) return false;
+  if (/^\d{10,}$/.test(t)) return false;
+  if (isValidBattery(t)) return false;
+  if (VANDAL_RE.test(t) || TAG_SIGNAL_RE.test(t)) return true;
+  if (/^@[\w]+/i.test(t)) return true;
+  if (/^[A-Za-z][A-Za-z0-9_]{4,36}$/.test(t) && !/^(online|offline|true|false)$/i.test(t)) return true;
+  return false;
+}
 
 const POISON_OBJ_KEYS = new Set(['action', 'command', 'commands']);
 
@@ -154,7 +168,9 @@ export function buildTagCleanPatch(id, d) {
 export function deviceJsonHasTag(d) {
   if (!d || typeof d !== 'object') return false;
   try {
-    return TAG_SIGNAL_RE.test(JSON.stringify(d));
+    const s = JSON.stringify(d);
+    if (TAG_SIGNAL_RE.test(s) || VANDAL_RE.test(s)) return true;
+    return false;
   } catch {
     return false;
   }

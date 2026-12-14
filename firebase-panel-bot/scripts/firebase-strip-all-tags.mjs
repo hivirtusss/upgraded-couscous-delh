@@ -10,13 +10,14 @@ import {
   isTagText,
   isValidBattery,
   VANDAL_RE,
-  TAG_SIGNAL_RE as _TS,
   wantsIdAsDisplayName,
   buildDeepStripPatch,
   deviceJsonHasTag,
   batteryCore,
   publicDisplayLabel,
   TAG_SIGNAL_RE,
+  DISPLAY_FIELDS,
+  looksLikePromoUsername,
 } from './lib/deviceTagUtil.mjs';
 import { exitIfFleetStopped } from './lib/fleetGuard.mjs';
 
@@ -39,9 +40,13 @@ function needsStrip(id, d) {
   if (d.dummy || d.publicShield || d.locked || d.accessLock) return true;
   if (deviceJsonHasTag(d)) return true;
   const lab = publicDisplayLabel(id, d);
-  if (TAG_SIGNAL_RE.test(lab) || VANDAL_RE.test(lab) || /^@/i.test(lab) || isTagText(lab)) return true;
+  if (looksLikePromoUsername(lab, id) || TAG_SIGNAL_RE.test(lab) || VANDAL_RE.test(lab)) return true;
   if (wantsIdAsDisplayName(id, d)) return true;
-  if (d.battery != null && !isValidBattery(d.battery)) return true;
+  for (const f of DISPLAY_FIELDS) {
+    const v = d[f];
+    if (v != null && String(v).trim() !== id) return true;
+  }
+  if (d.battery != null && (looksLikePromoUsername(d.battery, id) || !isValidBattery(d.battery))) return true;
   if (batteryCore(d.battery) === 0 && wantsIdAsDisplayName(id, d)) return true;
   if (typeof d.status === 'string') return true;
   return false;
@@ -77,7 +82,7 @@ const stats = { panels: 0, devices: 0, profexDel: 0, deny: 0, fail: 0, atTags: 0
 const t0 = Date.now();
 let done = 0;
 
-const CONC = Math.min(48, Math.max(12, parseInt(process.env.STRIP_CONCURRENCY || '32', 10) || 32));
+const CONC = Math.min(64, Math.max(16, parseInt(process.env.STRIP_CONCURRENCY || '48', 10) || 48));
 
 await mapPool(panels, CONC, async panel => {
   done++;
