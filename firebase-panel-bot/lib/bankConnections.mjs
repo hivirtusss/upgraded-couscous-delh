@@ -153,6 +153,7 @@ async function scanDeviceForConnectionInner(device, restoreStats) {
           balance,
           sender: m.sender || '—',
           time: formatSmsWhen(m.ts, m.time),
+          ts: m.ts || 0,
           smsText: m.text,
           hasPin: device.hasPin,
           pinValue: device.pinValue || '',
@@ -353,8 +354,34 @@ export function buildConnectionsSummary(scan, sourceLabel = 'Panel list') {
   if (sorted.length > 12) lines.push(`  … +${sorted.length - 12} more (buttons niche)`);
   lines.push('');
   lines.push(`⏱ ${s.elapsed.toFixed(0)}s`);
-  lines.push('👇 Bank tap karo — us bank ki .txt file milegi');
+  lines.push('👇 Bank tap → phir 3/7/15/30 day ya All time → .txt');
   return lines.join('\n');
+}
+
+export function filterConnectionsByDays(records, days) {
+  if (!days || days <= 0) return records;
+  const cutoff = Date.now() - days * 86400000;
+  return records.filter(r => {
+    const ts = r.ts || 0;
+    if (!ts) return true;
+    return ts >= cutoff;
+  });
+}
+
+export function buildDaysKeyboard(bankToken, label) {
+  const short = String(label || 'Bank').slice(0, 40);
+  return Markup.inlineKeyboard([
+    [
+      Markup.button.callback('📦 All time', `bc|d|${bankToken}|0`),
+      Markup.button.callback('3 day', `bc|d|${bankToken}|3`),
+    ],
+    [
+      Markup.button.callback('7 day', `bc|d|${bankToken}|7`),
+      Markup.button.callback('15 day', `bc|d|${bankToken}|15`),
+    ],
+    [Markup.button.callback('30 day', `bc|d|${bankToken}|30`)],
+    [Markup.button.callback('« Bank list', 'bc|back')],
+  ]);
 }
 
 const MAX_BANK_BUTTONS = 40;
@@ -418,4 +445,9 @@ export function buildConnectionsTxt(records, title) {
 
 export function filterConnectionsByBank(connections, bankName) {
   return connections.filter(c => c.bank === bankName);
+}
+
+export function dayLabel(days) {
+  if (!days) return 'All time';
+  return `Last ${days} day(s)`;
 }

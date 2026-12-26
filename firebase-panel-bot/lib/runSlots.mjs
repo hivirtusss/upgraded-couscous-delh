@@ -26,6 +26,10 @@ export function endJob(userId) {
   active.delete(Number(userId));
 }
 
+export function getJobKind(userId) {
+  return active.get(Number(userId)) || null;
+}
+
 export function busyUsersLabel() {
   return `${active.size}/${maxConcurrentUsers()}`;
 }
