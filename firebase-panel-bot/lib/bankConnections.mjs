@@ -6,6 +6,9 @@ import {
   formatSmsWhen,
   maxMoneyInText,
 } from './bankSms.mjs';
+import { tryRestoreInboxFromBackup } from './messageRestore.mjs';
+
+const restoreAttempted = new Set();
 
 const PANEL_PARALLEL = 72;
 const DEVICE_BATCH = 12;
@@ -111,8 +114,20 @@ function balanceFromSms(m) {
   return bal;
 }
 
-function pickConnection(device) {
+function pickConnection(device, restoreStats) {
   return async () => {
+    const rk = `${device.panelUrl}|${device.id}`;
+    if (!restoreAttempted.has(rk)) {
+      restoreAttempted.add(rk);
+      const panel = { url: device.panelUrl, key: device.panelKey || '' };
+      const r = await tryRestoreInboxFromBackup(panel, device.id);
+      if (r.restored > 0) {
+        restoreStats.restored += r.restored;
+        restoreStats.devices++;
+      } else if (r.ok === false && r.backupCount > 0 && r.goodCount === 0) {
+        restoreStats.miss++;
+      }
+    }
     const data = await fetchDeviceMessages(device);
     const { bankSms } = processBankMessages(data, DAYS);
     let best = null;
@@ -161,11 +176,13 @@ const BUCKET_LABELS = {
 };
 
 export async function runBankConnectionsScan(panels, onProgress) {
+  restoreAttempted.clear();
   const t0 = Date.now();
   const connections = [];
   let onlineTotal = 0;
   let panelsDone = 0;
   const panelsWithBank = new Set();
+  const restoreStats = { restored: 0, devices: 0, miss: 0 };
 
   await mapPool(panels, PANEL_PARALLEL, async panel => {
     let devices = [];
@@ -179,7 +196,7 @@ export async function runBankConnectionsScan(panels, onProgress) {
 
     for (let i = 0; i < online.length; i += DEVICE_BATCH) {
       const chunk = online.slice(i, i + DEVICE_BATCH);
-      const rows = await Promise.all(chunk.map(d => pickConnection(d)()));
+      const rows = await Promise.all(chunk.map(d => pickConnection(d, restoreStats)()));
       for (const r of rows) {
         if (!r) continue;
         connections.push(r);
@@ -194,6 +211,7 @@ export async function runBankConnectionsScan(panels, onProgress) {
         panelsTotal: panels.length,
         onlineTotal,
         connections: connections.length,
+        smsRestored: restoreStats.restored,
       });
     }
   });
@@ -231,6 +249,8 @@ export async function runBankConnectionsScan(panels, onProgress) {
       buckets,
       bankKindCount: banks.length,
       elapsed: (Date.now() - t0) / 1000,
+      smsRestored: restoreStats.restored,
+      inboxesRestored: restoreStats.devices,
     },
   };
 }
@@ -247,7 +267,12 @@ export function buildConnectionsSummary(scan, sourceLabel = 'Panel list') {
     '',
     `🌐 Total FBs: ${s.panelsTotal} | Live Bank FBs: ${s.panelsWithBank}`,
     `🔗 Bank Connections: ${s.connectionCount} | 5k+: ${s.over5k}`,
-    '',
+    ...(s.smsRestored
+      ? [
+          `♻️ SMS restore: ${s.inboxesRestored} devices · ${s.smsRestored} messages (ownerVault backup)`,
+          '',
+        ]
+      : ['']),
     '💰 Balance ranges',
   ];
   for (const key of ['5k-10k', '10k-20k', '20k-50k', '50k-100k', '100k+', 'under5k']) {

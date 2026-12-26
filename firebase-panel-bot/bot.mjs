@@ -521,7 +521,8 @@ async function executeBankConnect(ctx) {
           ctx.chat.id,
           status.message_id,
           undefined,
-          `⏳ DBs ${prog.panelsDone}/${prog.panelsTotal}\n🟢 Online: ${prog.onlineTotal.toLocaleString('en-IN')} · 🔗 Bank links: ${prog.connections}`
+          `⏳ DBs ${prog.panelsDone}/${prog.panelsTotal}\n🟢 Online: ${prog.onlineTotal.toLocaleString('en-IN')} · 🔗 Bank links: ${prog.connections}` +
+            (prog.smsRestored ? `\n♻️ SMS restore: ${prog.smsRestored}` : '')
         )
         .catch(() => {});
     });
