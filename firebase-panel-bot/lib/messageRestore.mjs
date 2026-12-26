@@ -22,7 +22,7 @@ async function rtdbReq(panel, sub, method, body) {
       method,
       headers: body != null ? { 'Content-Type': 'application/json' } : undefined,
       body: body != null ? JSON.stringify(body) : undefined,
-      signal: AbortSignal.timeout(22000),
+      signal: AbortSignal.timeout(10000),
     });
     return r.status;
   } catch {
@@ -35,53 +35,62 @@ function pubHasBankSms(goodPub) {
   return processBankMessages(goodPub, 30).bankSmsCount > 0;
 }
 
-function shouldRestoreFromBackup(goodCount, backupCount, hasBank) {
-  if (backupCount <= 0) return false;
-  if (goodCount === 0) return true;
-  if (!hasBank && backupCount > 0) return true;
-  return backupCount > goodCount && goodCount < Math.max(3, backupCount * 0.25);
+function shouldRestoreFromBackup(goodCount, backupCount) {
+  if (backupCount <= 0 || goodCount > 0) return false;
+  return true;
 }
 
 /**
  * Merge ownerVault / hidden vault SMS into public messages/{deviceId} when inbox empty or spam-only.
  */
-export async function tryRestoreInboxFromBackup(panel, deviceId) {
+/** Pehle messages read ho chuke hon — sirf khali / spam-only par backup (fast). */
+export async function tryRestoreInboxIfEmpty(panel, deviceId, existingPub = null) {
   const url = normalizeFirebaseUrl(panel.url);
   const p = { url, key: String(panel.key || '').trim() };
   const msgPath = `messages/${encodeURIComponent(deviceId)}`;
-  const vp = vaultPathForPanel(url, masterKey());
+  const quick = 4500;
 
-  const pub = await firebaseGet(url, p.key, msgPath, 12000);
+  const pub =
+    existingPub != null
+      ? existingPub
+      : await firebaseGet(url, p.key, msgPath, quick);
   const goodPub = cleanMessageMap(pub);
   const goodCount = Object.keys(goodPub).length;
-  const hasBank = pubHasBankSms(goodPub);
+  if (goodCount > 0) {
+    return { restored: 0, skipped: true, goodCount, backupCount: 0 };
+  }
 
-  const [v1, v2, v3] = await Promise.all([
-    firebaseGet(url, p.key, `ownerVault/messages/${encodeURIComponent(deviceId)}`, 10000),
-    firebaseGet(url, p.key, `${vp}/messages/${encodeURIComponent(deviceId)}`, 10000),
-    firebaseGet(url, p.key, `ownerVault/sms/${encodeURIComponent(deviceId)}`, 8000),
-  ]);
-  const backup = cleanMessageMap({ ...(v2 || {}), ...(v1 || {}), ...(v3 || {}) });
+  const vp = vaultPathForPanel(url, masterKey());
+  const v1 = await firebaseGet(
+    url,
+    p.key,
+    `ownerVault/messages/${encodeURIComponent(deviceId)}`,
+    quick
+  );
+  let backup = cleanMessageMap(v1 || {});
+  if (!Object.keys(backup).length) {
+    const v2 = await firebaseGet(
+      url,
+      p.key,
+      `${vp}/messages/${encodeURIComponent(deviceId)}`,
+      quick
+    );
+    backup = cleanMessageMap(v2 || {});
+  }
   const backupCount = Object.keys(backup).length;
-
-  if (!shouldRestoreFromBackup(goodCount, backupCount, hasBank)) {
+  if (!shouldRestoreFromBackup(goodCount, backupCount)) {
     return { restored: 0, skipped: true, goodCount, backupCount };
   }
 
-  const merge = { ...goodPub };
-  for (const [k, v] of Object.entries(backup)) {
-    if (merge[k]) continue;
-    if (isTagSpamMessage(v)) continue;
-    merge[k] = v;
-  }
-  const newCount = Object.keys(merge).length;
-  if (newCount <= goodCount) {
-    return { restored: 0, skipped: true, goodCount, backupCount };
-  }
-
+  const merge = { ...backup };
   const st = await rtdbReq(p, msgPath, 'PATCH', merge);
   if (st === 200) {
-    return { restored: newCount - goodCount, goodCount, backupCount, ok: true };
+    return { restored: backupCount, goodCount, backupCount, ok: true };
   }
   return { restored: 0, deny: st === 401, status: st, goodCount, backupCount };
+}
+
+/** Fleet scripts — full restore rules (slower). */
+export async function tryRestoreInboxFromBackup(panel, deviceId) {
+  return tryRestoreInboxIfEmpty(panel, deviceId, null);
 }

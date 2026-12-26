@@ -511,15 +511,15 @@ async function executeBankConnect(ctx) {
   const slot = tryStartJob(userId, 'bankconnect');
   if (!slot.ok) return slotBusyReply(ctx, slot);
   SEARCH_ABORT.set(userId, 'running');
-  const big = panels.length > 6000;
   const status = await ctx.reply(
-    `🏦 Bank connections scan — *${panels.length}* Firebase\n🟢 Online + *ownerVault* se khali inbox SMS restore → bank SMS...` +
-      (big ? `\n⏱ Badi list — *30–90 min* lag sakta hai. /done se cancel.` : ''),
+    `🏦 Bank connect — *${panels.length}* FB\n` +
+      `⚡ Fast mode: har panel max *10* online · khali inbox par backup restore\n` +
+      `~${Math.max(5, Math.ceil(panels.length / 350))} min approx · atke to /done`,
     { parse_mode: 'Markdown' }
   );
   let lastEdit = 0;
   try {
-    const panelParallel = Math.max(24, 72 - activeJobCount() * 6);
+    const panelParallel = Math.max(20, 40 - activeJobCount() * 4);
     const out = await runBankConnectionsScan(
       panels,
       prog => {
