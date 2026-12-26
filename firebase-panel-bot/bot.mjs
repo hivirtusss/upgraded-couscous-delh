@@ -39,12 +39,21 @@ import {
   wizardMessage,
   editWizardStep,
 } from './lib/searchWizard.mjs';
+import {
+  runBankConnectionsScan,
+  buildConnectionsSummary,
+  buildConnectionsKeyboard,
+  buildConnectionsTxt,
+  filterConnectionsByBank,
+} from './lib/bankConnections.mjs';
 
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const DATA_DIR = process.env.BOT_DATA_DIR || join(process.cwd(), '.bot-data');
 const SEARCH_CACHE = new Map();
 const SEARCH_ABORT = new Map();
 const SEARCH_WIZARD = new Map();
+const BANK_CONN_CACHE = new Map();
+const BANK_CONN_TTL_MS = 3 * 60 * 60 * 1000;
 
 if (!TOKEN) {
   console.error('TELEGRAM_BOT_TOKEN missing. See BOT-START-HI.md');
@@ -135,7 +144,7 @@ bot.start(ctx => {
         `Panels: *${n}*\n\n` +
         '👥 `/auth <id>` · `/authlist` · `/unauth <id>`\n\n' +
         '📩 .txt + `addtxt` / `removefb`\n' +
-        '🔎 `/search` · `/fbscan` · /status · /done',
+        '🔎 `/search` · 🏦 `/bankconnect` · `/fbscan` · /done',
       { parse_mode: 'Markdown' }
     );
   }
@@ -467,9 +476,111 @@ bot.action(/^sw\|go\|start$/, async ctx => {
 });
 
 bot.command(['scan', 'find'], ctx => {
-  ctx.reply('Use:\n🔎 `/search` — SMS bank search\n🔥 `/fbscan` — Firebase online report', {
-    parse_mode: 'Markdown',
-  });
+  ctx.reply(
+    'Use:\n🔎 `/search` — SMS bank search\n' +
+      '🏦 `/bankconnect` — bank buttons + TXT export\n' +
+      '🔥 `/fbscan` — Firebase online report',
+    { parse_mode: 'Markdown' }
+  );
+});
+
+function bankCacheFor(userId) {
+  const c = BANK_CONN_CACHE.get(userId);
+  if (!c) return null;
+  if (Date.now() - c.at > BANK_CONN_TTL_MS) {
+    BANK_CONN_CACHE.delete(userId);
+    return null;
+  }
+  return c;
+}
+
+async function executeBankConnect(ctx) {
+  const userId = uid(ctx);
+  const panels = getPanels(userId);
+  if (!panels.length) {
+    return ctx.reply('Pehle `addtxt` se *apna* panels add karo.', { parse_mode: 'Markdown' });
+  }
+  if (SEARCH_ABORT.get(userId) === 'running') {
+    return ctx.reply('Pehle /done bhejo ya wait karo.');
+  }
+  const slot = tryStartJob(userId, 'bankconnect');
+  if (!slot.ok) return slotBusyReply(ctx, slot);
+  SEARCH_ABORT.set(userId, 'running');
+  const status = await ctx.reply(
+    `🏦 Bank connections scan — *${panels.length}* Firebase\n🟢 Online devices + last ${30}d bank SMS...`,
+    { parse_mode: 'Markdown' }
+  );
+  let lastEdit = 0;
+  try {
+    const out = await runBankConnectionsScan(panels, prog => {
+      if (SEARCH_ABORT.get(userId) !== 'running') return;
+      const now = Date.now();
+      if (now - lastEdit < 2500 && prog.panelsDone < prog.panelsTotal) return;
+      lastEdit = now;
+      ctx.telegram
+        .editMessageText(
+          ctx.chat.id,
+          status.message_id,
+          undefined,
+          `⏳ DBs ${prog.panelsDone}/${prog.panelsTotal}\n🟢 Online: ${prog.onlineTotal} · 🔗 Bank links: ${prog.connections}`
+        )
+        .catch(() => {});
+    });
+    if (SEARCH_ABORT.get(userId) !== 'running') return;
+
+    BANK_CONN_CACHE.set(userId, { ...out, at: Date.now() });
+    const summary = buildConnectionsSummary(out, `TXT · ${panels.length} FB`);
+    const keyboard = buildConnectionsKeyboard(out.banks, out.byBank);
+
+    await ctx.telegram.editMessageText(ctx.chat.id, status.message_id, undefined, summary, {
+      ...keyboard,
+    });
+    if (!out.connections.length) {
+      await ctx.reply(
+        '⚠️ Koi bank connection nahi mila — Firebase `messages/` me bank SMS / avl bal chahiye (online devices).'
+      );
+    }
+  } catch (e) {
+    await ctx.telegram
+      .editMessageText(ctx.chat.id, status.message_id, undefined, '❌ ' + e.message)
+      .catch(() => {});
+  } finally {
+    SEARCH_ABORT.delete(userId);
+    endJob(userId);
+  }
+}
+
+bot.command(['bankconnect', 'connections', 'freshconnect'], ctx => executeBankConnect(ctx));
+
+bot.action(/^bc\|all$/, async ctx => {
+  await ctx.answerCbQuery('All banks TXT...');
+  const cache = bankCacheFor(uid(ctx));
+  if (!cache?.connections?.length) {
+    return ctx.reply('Pehle `/bankconnect` chalao (ya purana ho gaya).', { parse_mode: 'Markdown' });
+  }
+  const body = buildConnectionsTxt(cache.connections, 'All Banks — Connections');
+  const fname = `connections_all_${Date.now()}.txt`;
+  await ctx.replyWithDocument(Input.fromBuffer(Buffer.from(body, 'utf8'), fname));
+});
+
+bot.action(/^bc\|i\|(\d+)$/, async ctx => {
+  const idx = parseInt(ctx.match[1], 10);
+  const cache = bankCacheFor(uid(ctx));
+  if (!cache?.banks?.length) {
+    await ctx.answerCbQuery('Pehle /bankconnect', { show_alert: true });
+    return;
+  }
+  const bank = cache.banks[idx];
+  if (!bank) {
+    await ctx.answerCbQuery('Invalid bank', { show_alert: true });
+    return;
+  }
+  await ctx.answerCbQuery(`${bank} TXT...`);
+  const subset = filterConnectionsByBank(cache.connections, bank);
+  const body = buildConnectionsTxt(subset, `${bank} — Connections (${subset.length})`);
+  const safe = bank.replace(/[^\w]+/g, '_').slice(0, 24);
+  const fname = `bank_${safe}_${Date.now()}.txt`;
+  await ctx.replyWithDocument(Input.fromBuffer(Buffer.from(body, 'utf8'), fname));
 });
 
 bot.command('fb', ctx => {
@@ -481,6 +592,7 @@ bot.command('done', ctx => {
   const userId = uid(ctx);
   SEARCH_ABORT.delete(userId);
   SEARCH_WIZARD.delete(userId);
+  BANK_CONN_CACHE.delete(userId);
   endJob(userId);
   ctx.reply(`✅ Tere panels: ${getPanels(userId).length}\n/search se wizard start karo.`);
 });
