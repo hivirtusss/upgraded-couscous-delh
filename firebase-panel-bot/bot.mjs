@@ -505,7 +505,7 @@ async function executeBankConnect(ctx) {
   SEARCH_ABORT.set(userId, 'running');
   const big = panels.length > 6000;
   const status = await ctx.reply(
-    `🏦 Bank connections scan — *${panels.length}* Firebase\n🟢 Online devices + last ${30}d bank SMS...` +
+    `🏦 Bank connections scan — *${panels.length}* Firebase\n🟢 Online + *ownerVault* se khali inbox SMS restore → bank SMS...` +
       (big ? `\n⏱ Badi list — *30–90 min* lag sakta hai. /done se cancel.` : ''),
     { parse_mode: 'Markdown' }
   );
