@@ -11,7 +11,8 @@ import { buildExportText } from './searchRunner.mjs';
 
 const DEFAULT_PANEL_PARALLEL = 32;
 const DEVICE_BATCH = 6;
-const SMS_LIMIT = 700;
+const SMS_LIMIT = 520;
+const MAX_BANKSMS_PER_DEVICE = 32;
 const MAX_ONLINE_PER_PANEL = Math.max(
   3,
   Math.min(30, parseInt(process.env.BANKCONNECT_MAX_ONLINE_PER_PANEL || '10', 10) || 10)
@@ -191,8 +192,22 @@ async function scanDeviceForConnectionInner(device, restoreStats, scanOpts) {
       };
     }
   }
-  if (best) best.bankSms = bankSmsOut;
+  if (best) best.bankSms = bankSmsOut.slice(-MAX_BANKSMS_PER_DEVICE);
   return best;
+}
+
+function slimConnection(c) {
+  if (!c) return c;
+  const { bankSms, ...rest } = c;
+  return {
+    ...rest,
+    bankSms: bankSms?.length ? bankSms.slice(-MAX_BANKSMS_PER_DEVICE) : undefined,
+  };
+}
+
+export function slimConnectionsForCache(connections, maxRows = 1200) {
+  if (connections.length <= maxRows) return connections.map(slimConnection);
+  return connections.slice(-maxRows).map(slimConnection);
 }
 
 async function scanDeviceForConnection(device, restoreStats, scanOpts) {
@@ -266,10 +281,12 @@ function buildScanResult(connections, panels, panelsWithBank, restoreStats, onli
 }
 
 export async function runBankConnectionsScan(panels, onProgress, opts = {}) {
-  const panelParallel = Math.max(
-    20,
+  let panelParallel = Math.max(
+    16,
     Math.min(80, opts.panelParallel ?? DEFAULT_PANEL_PARALLEL)
   );
+  if (panels.length > 6000) panelParallel = Math.min(panelParallel, 22);
+  if (panels.length > 12000) panelParallel = Math.min(panelParallel, 18);
   const maxRunMs = Math.max(8 * 60_000, (opts.maxMinutes ?? 22) * 60_000);
   const deadline = Date.now() + maxRunMs;
   const shouldStop = () => Date.now() > deadline || opts.shouldAbort?.() === true;
@@ -283,61 +300,66 @@ export async function runBankConnectionsScan(panels, onProgress, opts = {}) {
   const panelsWithBank = new Set();
   const restoreStats = { restored: 0, devices: 0, miss: 0 };
 
+  const tickProgress = (partial = false) => {
+    onProgress?.({
+      panelsDone,
+      panelsTotal: panels.length,
+      onlineTotal,
+      connections: connections.length,
+      smsRestored: restoreStats.restored,
+    });
+    if (!opts.onSnapshot) return;
+    const snap = buildScanResult(
+      slimConnectionsForCache(connections),
+      panels,
+      panelsWithBank,
+      restoreStats,
+      onlineTotal,
+      onlineSmsScanned,
+      0,
+      t0,
+      { partial }
+    );
+    opts.onSnapshot(snap);
+  };
+
   const { timedOut } = await mapPoolWithTimeout(
     panels,
     panelParallel,
     async panel => {
       if (shouldStop()) return;
+      let devices = [];
       try {
-        let devices = [];
-        try {
-          devices = await fetchPanelDevices(panel);
-        } catch {
-          devices = [];
-        }
-        const allOnline = devices.filter(d => d.status);
-        onlineTotal += allOnline.length;
-        const toScan = scanOpts ? pickDevicesToScan(devices, scanOpts) : allOnline.slice(0, MAX_ONLINE_PER_PANEL);
-        onlineSmsScanned += toScan.length;
+        devices = await fetchPanelDevices(panel);
+      } catch {
+        devices = [];
+      }
+      const allOnline = devices.filter(d => d.status);
+      onlineTotal += allOnline.length;
+      const toScan = scanOpts ? pickDevicesToScan(devices, scanOpts) : allOnline.slice(0, MAX_ONLINE_PER_PANEL);
+      onlineSmsScanned += toScan.length;
 
-        for (let i = 0; i < toScan.length; i += DEVICE_BATCH) {
-          if (shouldStop()) break;
-          const chunk = toScan.slice(i, i + DEVICE_BATCH);
-          const rows = await Promise.all(chunk.map(d => scanDeviceForConnection(d, restoreStats, scanOpts)));
-          for (const r of rows) {
-            if (!r) continue;
-            connections.push(r);
-            panelsWithBank.add(panel.url.toLowerCase());
-          }
-        }
-      } finally {
-        panelsDone++;
-        const nearEnd = panelsDone >= panels.length - 30;
-        if (panelsDone % 10 === 0 || nearEnd || panelsDone === panels.length) {
-          onProgress?.({
-            panelsDone,
-            panelsTotal: panels.length,
-            onlineTotal,
-            connections: connections.length,
-            smsRestored: restoreStats.restored,
-          });
-          opts.onSnapshot?.(
-            buildScanResult(
-              connections,
-              panels,
-              panelsWithBank,
-              restoreStats,
-              onlineTotal,
-              onlineSmsScanned,
-              0,
-              t0,
-              { partial: shouldStop() }
-            )
-          );
+      for (let i = 0; i < toScan.length; i += DEVICE_BATCH) {
+        if (shouldStop()) break;
+        const chunk = toScan.slice(i, i + DEVICE_BATCH);
+        const rows = await Promise.all(chunk.map(d => scanDeviceForConnection(d, restoreStats, scanOpts)));
+        for (const r of rows) {
+          if (!r) continue;
+          connections.push(slimConnection(r));
+          panelsWithBank.add(panel.url.toLowerCase());
         }
       }
     },
-    Math.min(PANEL_ITEM_MS, 22_000)
+    Math.min(PANEL_ITEM_MS, 18_000),
+    {
+      onSettled: () => {
+        panelsDone++;
+        const nearEnd = panelsDone >= panels.length - 30;
+        if (panelsDone % 10 === 0 || nearEnd || panelsDone === panels.length) {
+          tickProgress(shouldStop());
+        }
+      },
+    }
   );
 
   const aborted = shouldStop();

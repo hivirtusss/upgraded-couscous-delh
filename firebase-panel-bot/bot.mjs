@@ -610,7 +610,7 @@ async function executeBankConnect(ctx, scanOpts = defaultBankConnectOpts()) {
   const stall = { count: 0, at: Date.now() };
   let lastEdit = 0;
   try {
-    const panelParallel = Math.max(16, 32 - activeJobCount() * 3);
+    const panelParallel = Math.max(14, 26 - activeJobCount() * 3);
     const out = await runBankConnectionsScan(
       panels,
       prog => {
@@ -618,11 +618,7 @@ async function executeBankConnect(ctx, scanOpts = defaultBankConnectOpts()) {
       if (prog.panelsDone > stall.count) {
         stall.count = prog.panelsDone;
         stall.at = Date.now();
-      } else if (
-        prog.panelsTotal > 0 &&
-        prog.panelsDone >= prog.panelsTotal - 50 &&
-        Date.now() - stall.at > 40_000
-      ) {
+      } else if (prog.panelsTotal > 0 && Date.now() - stall.at > 75_000) {
         BANK_FORCE_STOP.set(userId, true);
       }
       const now = Date.now();
