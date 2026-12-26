@@ -154,7 +154,7 @@ bot.start(ctx => {
       `ID: \`${u}\`\n` +
       `Panels: *${n}*\n\n` +
       '📩 .txt + `addtxt` / `removefb`\n' +
-      '🔎 `/search` · `/fbscan` · /status · /done',
+      '🔎 `/search` · 🏦 `/bankconnect` · `/fbscan` · /done',
     { parse_mode: 'Markdown' }
   );
 });
