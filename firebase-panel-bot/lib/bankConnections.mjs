@@ -15,7 +15,7 @@ const MAX_ONLINE_PER_PANEL = Math.max(
   3,
   Math.min(30, parseInt(process.env.BANKCONNECT_MAX_ONLINE_PER_PANEL || '10', 10) || 10)
 );
-const PANEL_ITEM_MS = Math.max(15_000, parseInt(process.env.BANKCONNECT_PANEL_MS || '35000', 10) || 35_000);
+const PANEL_ITEM_MS = Math.max(12_000, parseInt(process.env.BANKCONNECT_PANEL_MS || '22000', 10) || 22_000);
 const RESTORE_EMPTY_INBOX = process.env.BANKCONNECT_RESTORE !== '0';
 const DAYS = 30;
 
@@ -118,7 +118,7 @@ function balanceFromSms(m) {
   return bal;
 }
 
-const DEVICE_WORK_MS = 12_000;
+const DEVICE_WORK_MS = 8_000;
 
 async function scanDeviceForConnectionInner(device, restoreStats) {
   let data = await fetchDeviceMessages(device);

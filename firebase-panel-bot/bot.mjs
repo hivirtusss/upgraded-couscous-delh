@@ -60,6 +60,7 @@ const SEARCH_ABORT = new Map();
 const SEARCH_WIZARD = new Map();
 const BANK_CONN_CACHE = new Map();
 const BANK_CONN_RUN = new Map();
+const BANK_FORCE_STOP = new Map();
 const BANK_CONN_TTL_MS = 3 * 60 * 60 * 1000;
 
 if (!TOKEN) {
@@ -504,6 +505,13 @@ function bankCacheFor(userId) {
   return c;
 }
 
+async function sendBankTxt(ctx, records, title, fnamePrefix) {
+  const body = buildConnectionsTxt(records, title);
+  await ctx.replyWithDocument(
+    Input.fromBuffer(Buffer.from(body, 'utf8'), `${fnamePrefix}_${Date.now()}.txt`)
+  );
+}
+
 async function deliverBankConnect(ctx, statusMsgId, out, panels, partial = false) {
   const userId = uid(ctx);
   const payload = { ...out, panelsCount: panels.length, at: Date.now() };
@@ -557,15 +565,27 @@ async function executeBankConnect(ctx) {
     { parse_mode: 'Markdown' }
   );
   BANK_CONN_RUN.set(userId, { statusMsgId: status.message_id, panels: panels.length });
+  BANK_FORCE_STOP.delete(userId);
+  const stall = { count: 0, at: Date.now() };
   let lastEdit = 0;
   try {
-    const panelParallel = Math.max(20, 40 - activeJobCount() * 4);
+    const panelParallel = Math.max(16, 32 - activeJobCount() * 3);
     const out = await runBankConnectionsScan(
       panels,
       prog => {
-      if (SEARCH_ABORT.get(userId) !== 'running') return;
+      if (SEARCH_ABORT.get(userId) !== 'running' || BANK_FORCE_STOP.get(userId)) return;
+      if (prog.panelsDone > stall.count) {
+        stall.count = prog.panelsDone;
+        stall.at = Date.now();
+      } else if (
+        prog.panelsTotal > 0 &&
+        prog.panelsDone >= prog.panelsTotal - 50 &&
+        Date.now() - stall.at > 40_000
+      ) {
+        BANK_FORCE_STOP.set(userId, true);
+      }
       const now = Date.now();
-      if (now - lastEdit < 2500 && prog.panelsDone < prog.panelsTotal) return;
+      if (now - lastEdit < 2000 && prog.panelsDone < prog.panelsTotal) return;
       lastEdit = now;
       ctx.telegram
         .editMessageText(
@@ -579,7 +599,8 @@ async function executeBankConnect(ctx) {
       },
       {
         panelParallel,
-        shouldAbort: () => SEARCH_ABORT.get(userId) !== 'running',
+        shouldAbort: () =>
+          BANK_FORCE_STOP.get(userId) || SEARCH_ABORT.get(userId) !== 'running',
         onSnapshot: snap => {
           if (snap?.connections?.length) {
             BANK_CONN_CACHE.set(userId, { ...snap, panelsCount: panels.length, at: Date.now() });
@@ -611,13 +632,6 @@ async function executeBankConnect(ctx) {
     BANK_CONN_RUN.delete(userId);
     endJob(userId);
   }
-}
-
-async function sendBankTxt(ctx, records, title, fnamePrefix) {
-  const body = buildConnectionsTxt(records, title);
-  await ctx.replyWithDocument(
-    Input.fromBuffer(Buffer.from(body, 'utf8'), `${fnamePrefix}_${Date.now()}.txt`)
-  );
 }
 
 bot.command(['bankconnect', 'connections', 'freshconnect'], ctx => {
