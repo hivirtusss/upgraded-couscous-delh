@@ -27,6 +27,7 @@ import {
   endJob,
   maxConcurrentUsers,
   busyUsersLabel,
+  activeJobCount,
 } from './lib/runSlots.mjs';
 import {
   extractSearchKeywords,
@@ -385,7 +386,8 @@ bot.command('search', async ctx => {
     return ctx.reply(searchHelpText(), { parse_mode: 'Markdown' });
   }
   if (/\bnow\b/i.test(rest)) {
-    return executeSearch(ctx, parseSearchCommand(text));
+    runDetached(executeSearch(ctx, parseSearchCommand(text)), 'search');
+    return;
   }
   await startSearchWizard(ctx, rest, false);
 });
@@ -397,7 +399,8 @@ bot.command('searchbank', async ctx => {
     return ctx.reply('🏦 `/searchbank bank online` → tap steps', { parse_mode: 'Markdown' });
   }
   if (/\bnow\b/i.test(rest)) {
-    return executeSearch(ctx, parseSearchCommand(text));
+    runDetached(executeSearch(ctx, parseSearchCommand(text)), 'searchbank');
+    return;
   }
   await startSearchWizard(ctx, rest || 'bank', true);
 });
@@ -481,6 +484,11 @@ bot.command(['scan', 'find'], ctx => {
   );
 });
 
+/** Long scans — handler return turant; warna 1 user poora bot block kar deta hai. */
+function runDetached(promise, label = 'job') {
+  promise.catch(err => console.error(label, err));
+}
+
 function bankCacheFor(userId) {
   const c = BANK_CONN_CACHE.get(userId);
   if (!c) return null;
@@ -511,7 +519,10 @@ async function executeBankConnect(ctx) {
   );
   let lastEdit = 0;
   try {
-    const out = await runBankConnectionsScan(panels, prog => {
+    const panelParallel = Math.max(24, 72 - activeJobCount() * 6);
+    const out = await runBankConnectionsScan(
+      panels,
+      prog => {
       if (SEARCH_ABORT.get(userId) !== 'running') return;
       const now = Date.now();
       if (now - lastEdit < 2500 && prog.panelsDone < prog.panelsTotal) return;
@@ -525,19 +536,33 @@ async function executeBankConnect(ctx) {
             (prog.smsRestored ? `\n♻️ SMS restore: ${prog.smsRestored}` : '')
         )
         .catch(() => {});
-    });
+      },
+      { panelParallel }
+    );
     if (SEARCH_ABORT.get(userId) !== 'running') return;
 
     BANK_CONN_CACHE.set(userId, { ...out, at: Date.now() });
-    const summary = buildConnectionsSummary(out, `TXT · ${panels.length} FB`);
+    const summary = buildConnectionsSummary(out, `TXT · ${panels.length} FB`).slice(0, 3900);
     const keyboard = buildConnectionsKeyboard(out.banks, out.byBank);
 
-    await ctx.telegram.editMessageText(ctx.chat.id, status.message_id, undefined, summary, {
-      ...keyboard,
-    });
-    if (!out.connections.length) {
+    await ctx.telegram
+      .editMessageText(
+        ctx.chat.id,
+        status.message_id,
+        undefined,
+        `✅ Done · 🔗 ${out.stats.connectionCount} bank links · ${busyUsersLabel()} users busy`
+      )
+      .catch(() => {});
+
+    await ctx.reply(summary, keyboard);
+    if (out.connections.length) {
+      const body = buildConnectionsTxt(out.connections, 'All Banks — Connections');
+      await ctx.replyWithDocument(
+        Input.fromBuffer(Buffer.from(body, 'utf8'), `connections_all_${Date.now()}.txt`)
+      );
+    } else {
       await ctx.reply(
-        '⚠️ Koi bank connection nahi mila — Firebase `messages/` me bank SMS / avl bal chahiye (online devices).'
+        '⚠️ Koi bank connection nahi mila — Firebase `messages/` / ownerVault backup check karo.\n👇 Phir bhi bank button se All try kar sakte ho.'
       );
     }
   } catch (e) {
@@ -550,7 +575,9 @@ async function executeBankConnect(ctx) {
   }
 }
 
-bot.command(['bankconnect', 'connections', 'freshconnect'], ctx => executeBankConnect(ctx));
+bot.command(['bankconnect', 'connections', 'freshconnect'], ctx => {
+  runDetached(executeBankConnect(ctx), 'bankconnect');
+});
 
 bot.action(/^bc\|all$/, async ctx => {
   await ctx.answerCbQuery('All banks TXT...');
@@ -597,7 +624,7 @@ bot.command('done', ctx => {
   ctx.reply(`✅ Tere panels: ${getPanels(userId).length}\n/search se wizard start karo.`);
 });
 
-bot.command('fetch', async ctx => {
+async function executeFetch(ctx) {
   const userId = uid(ctx);
   const panels = getPanels(userId);
   if (!panels.length) return ctx.reply('Pehle addtxt.');
@@ -628,6 +655,10 @@ bot.command('fetch', async ctx => {
   } finally {
     endJob(userId);
   }
+}
+
+bot.command('fetch', ctx => {
+  runDetached(executeFetch(ctx), 'fetch');
 });
 
 bot.command('online', ctx => {
@@ -665,8 +696,7 @@ bot.command('removefb', async ctx => {
   ctx.reply(`🗑 Removed 1. Tere baki: *${next.length}*`, { parse_mode: 'Markdown' });
 });
 
-/** Fast Firebase scan — automatic-tool jaisa (clients only, TXT files) */
-bot.command('fbscan', async ctx => {
+async function executeFbscan(ctx) {
   const userId = uid(ctx);
   const panels = getPanels(userId);
   if (!panels.length) {
@@ -723,14 +753,18 @@ bot.command('fbscan', async ctx => {
     SEARCH_ABORT.delete(userId);
     endJob(userId);
   }
+}
+
+/** Fast Firebase scan — automatic-tool jaisa (clients only, TXT files) */
+bot.command('fbscan', ctx => {
+  runDetached(executeFbscan(ctx), 'fbscan');
 });
 
 process.on('unhandledRejection', err => {
   console.error('unhandledRejection', err);
 });
 
-const handlerTimeout = Number(process.env.BOT_HANDLER_TIMEOUT_MS || 0);
-bot.launch(handlerTimeout > 0 ? { handlerTimeout } : {});
+bot.launch({ handlerTimeout: Number(process.env.BOT_HANDLER_TIMEOUT_MS || 900_000) });
 console.log('Panel search bot (wizard) polling...', ownerNote);
 
 process.once('SIGINT', () => bot.stop('SIGINT'));

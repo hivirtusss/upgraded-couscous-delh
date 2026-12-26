@@ -10,7 +10,7 @@ import { tryRestoreInboxFromBackup } from './messageRestore.mjs';
 
 const restoreAttempted = new Set();
 
-const PANEL_PARALLEL = 72;
+const DEFAULT_PANEL_PARALLEL = 64;
 const DEVICE_BATCH = 12;
 const SMS_LIMIT = 2000;
 const DAYS = 30;
@@ -175,7 +175,11 @@ const BUCKET_LABELS = {
   under5k: 'Under 5k',
 };
 
-export async function runBankConnectionsScan(panels, onProgress) {
+export async function runBankConnectionsScan(panels, onProgress, opts = {}) {
+  const panelParallel = Math.max(
+    20,
+    Math.min(80, opts.panelParallel ?? DEFAULT_PANEL_PARALLEL)
+  );
   restoreAttempted.clear();
   const t0 = Date.now();
   const connections = [];
@@ -184,7 +188,7 @@ export async function runBankConnectionsScan(panels, onProgress) {
   const panelsWithBank = new Set();
   const restoreStats = { restored: 0, devices: 0, miss: 0 };
 
-  await mapPool(panels, PANEL_PARALLEL, async panel => {
+  await mapPool(panels, panelParallel, async panel => {
     let devices = [];
     try {
       devices = await fetchPanelDevices(panel);
@@ -291,10 +295,13 @@ export function buildConnectionsSummary(scan, sourceLabel = 'Panel list') {
   return lines.join('\n');
 }
 
+const MAX_BANK_BUTTONS = 40;
+
 export function buildConnectionsKeyboard(bankNames, byBank) {
   const rows = [];
   const pair = [];
-  bankNames.forEach((name, i) => {
+  const list = bankNames.slice(0, MAX_BANK_BUTTONS);
+  list.forEach((name, i) => {
     const n = byBank?.get(name) ?? 0;
     let label = `${name} (${n})`;
     if (label.length > 28) label = `${name.slice(0, 14)}… (${n})`;
@@ -305,6 +312,11 @@ export function buildConnectionsKeyboard(bankNames, byBank) {
     }
   });
   if (pair.length) rows.push(pair);
+  if (bankNames.length > MAX_BANK_BUTTONS) {
+    rows.push([
+      Markup.button.callback(`📋 +${bankNames.length - MAX_BANK_BUTTONS} bank (All TXT use karo)`, 'bc|all'),
+    ]);
+  }
   rows.push([Markup.button.callback('📦 All (sare bank)', 'bc|all')]);
   return Markup.inlineKeyboard(rows);
 }
