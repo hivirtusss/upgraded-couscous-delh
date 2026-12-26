@@ -354,7 +354,7 @@ export function buildConnectionsSummary(scan, sourceLabel = 'Panel list') {
   if (sorted.length > 12) lines.push(`  … +${sorted.length - 12} more (buttons niche)`);
   lines.push('');
   lines.push(`⏱ ${s.elapsed.toFixed(0)}s`);
-  lines.push('👇 Bank tap → phir 3/7/15/30 day ya All time → .txt');
+  lines.push('👇 Bank button tap — us bank ki .txt (kitni bar tap = utni file)');
   return lines.join('\n');
 }
 

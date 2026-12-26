@@ -524,9 +524,11 @@ async function deliverBankConnect(ctx, statusMsgId, out, panels, partial = false
   }
 
   if (out.connections.length) {
-    const body = buildConnectionsTxt(out.connections, `All Banks — ${dayLabel(30)} (tap se filter)`);
-    await ctx.replyWithDocument(
-      Input.fromBuffer(Buffer.from(body, 'utf8'), `connections_all_${Date.now()}.txt`)
+    await sendBankTxt(
+      ctx,
+      out.connections,
+      `All Banks — Total ${out.connections.length} links`,
+      'connections_all'
     );
   }
   await ctx.reply(summary, keyboard);
@@ -623,30 +625,31 @@ bot.command(['bankconnect', 'connections', 'freshconnect'], ctx => {
 });
 
 bot.action(/^bc\|all$/, async ctx => {
-  await ctx.answerCbQuery();
   const cache = bankCacheFor(uid(ctx));
   if (!cache?.connections?.length) {
-    return ctx.reply('Pehle `/bankconnect` ya `/done` se result lo.', { parse_mode: 'Markdown' });
+    await ctx.answerCbQuery('Pehle /bankconnect', { show_alert: true });
+    return;
   }
-  await ctx.reply('📅 *All banks* — kitne din purane SMS?', {
-    parse_mode: 'Markdown',
-    ...buildDaysKeyboard('all', 'All banks'),
-  });
+  await ctx.answerCbQuery('All banks TXT');
+  await sendBankTxt(ctx, cache.connections, `All Banks (${cache.connections.length})`, 'connections_all');
 });
 
 bot.action(/^bc\|i\|(\d+)$/, async ctx => {
   const idx = parseInt(ctx.match[1], 10);
-  await ctx.answerCbQuery();
   const cache = bankCacheFor(uid(ctx));
   if (!cache?.banks?.length) {
-    return ctx.answerCbQuery('Pehle /bankconnect', { show_alert: true });
+    await ctx.answerCbQuery('Pehle /bankconnect', { show_alert: true });
+    return;
   }
   const bank = cache.banks[idx];
-  if (!bank) return ctx.answerCbQuery('Invalid', { show_alert: true });
-  await ctx.reply(`📅 *${bank}* — SMS period choose:`, {
-    parse_mode: 'Markdown',
-    ...buildDaysKeyboard(`i,${idx}`, bank),
-  });
+  if (!bank) {
+    await ctx.answerCbQuery('Invalid', { show_alert: true });
+    return;
+  }
+  const subset = filterConnectionsByBank(cache.connections, bank);
+  await ctx.answerCbQuery(`${bank} · ${subset.length}`);
+  const safe = bank.replace(/[^\w]+/g, '_').slice(0, 24);
+  await sendBankTxt(ctx, subset, `${bank} (${subset.length})`, `bank_${safe}`);
 });
 
 bot.action(/^bc\|d\|(all|i,\d+)\|(\d+)$/, async ctx => {
