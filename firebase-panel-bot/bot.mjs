@@ -350,15 +350,23 @@ async function executeSearch(ctx, opts) {
     const fname = `sms_avlbal_bank_${Date.now()}.txt`;
     await ctx.replyWithDocument(Input.fromBuffer(Buffer.from(out.text, 'utf8'), fname));
 
-    await ctx.telegram.editMessageText(
-      ctx.chat.id,
-      status.message_id,
-      undefined,
+    let doneMsg =
       `✅ Done! ${kw} | ${onlineLbl} | ${pinLbl} | ${sortLbl} | ${dayLbl}\n` +
-        `📊 SMS: ${out.stats.sms} · TXT devices: ${out.stats.devices}\n` +
-        `🔎 DBs: ${out.stats.panelsDone}/${out.stats.panelsTotal} · SMS devices: ${out.stats.scanned} · TXT: ${out.stats.devices}\n` +
-        `⏱ ${(out.elapsed / 1000).toFixed(0)}s · 📄 File upar ☝️`
-    );
+      `📊 SMS: ${out.stats.sms} · TXT devices: ${out.stats.devices}\n` +
+      `🔎 DBs: ${out.stats.panelsDone}/${out.stats.panelsTotal} · SMS devices: ${out.stats.scanned} · TXT: ${out.stats.devices}\n` +
+      `⏱ ${(out.elapsed / 1000).toFixed(0)}s · 📄 File upar ☝️`;
+    if (out.stats.sms === 0 && out.stats.scanned >= 20) {
+      const inbox = out.stats.withInbox ?? 0;
+      const noBank = out.stats.inboxNoBank ?? 0;
+      if (inbox > 0 && noBank >= inbox * 0.8) {
+        doneMsg +=
+          '\n\n⚠️ Bot OK — Firebase `messages/` me bank/credit SMS nahi mila (zyada tar tag spam / khali inbox). Naya OTP/SMS aayega to yahi search dikhega.';
+      } else if (inbox === 0) {
+        doneMsg +=
+          '\n\n⚠️ Bot OK — devices online hain par `messages/{deviceId}` khali / read nahi. Panel pe SMS aane do ya auth key check karo.';
+      }
+    }
+    await ctx.telegram.editMessageText(ctx.chat.id, status.message_id, undefined, doneMsg);
 
     SEARCH_CACHE.set(userId, { devices: out.results, at: Date.now(), search: opts });
     SEARCH_WIZARD.delete(userId);
