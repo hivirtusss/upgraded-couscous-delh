@@ -46,6 +46,7 @@ import {
   buildConnectionsTxt,
   filterConnectionsByBank,
 } from './lib/bankConnections.mjs';
+import { downloadDocumentText } from './lib/telegramFile.mjs';
 
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const DATA_DIR = process.env.BOT_DATA_DIR || join(process.cwd(), '.bot-data');
@@ -265,9 +266,7 @@ bot.on('document', async ctx => {
   const cap = (ctx.message.caption || '').toLowerCase();
   if (cap.includes('removefb') || cap === 'rm') {
     try {
-      const link = await ctx.telegram.getFileLink(ctx.message.document.file_id);
-      const res = await fetch(link.href);
-      const text = await res.text();
+      const text = await downloadDocumentText(ctx, ctx.message.document);
       const urls = urlsFromRemoveText(text);
       if (!urls.length) return ctx.reply('File mein Firebase URL nahi mila.');
       const panels = getPanels(u);
@@ -284,9 +283,7 @@ bot.on('document', async ctx => {
     return ctx.reply('Caption: `addtxt` | `removefb`', { parse_mode: 'Markdown' });
   }
   try {
-    const link = await ctx.telegram.getFileLink(ctx.message.document.file_id);
-    const res = await fetch(link.href);
-    const text = await res.text();
+    const text = await downloadDocumentText(ctx, ctx.message.document);
     const found = parseTxtCredentials(text);
     if (!found.length) return ctx.reply('File mein Firebase nahi mila.');
     const { added, total } = mergePanels(u, found);
@@ -506,8 +503,10 @@ async function executeBankConnect(ctx) {
   const slot = tryStartJob(userId, 'bankconnect');
   if (!slot.ok) return slotBusyReply(ctx, slot);
   SEARCH_ABORT.set(userId, 'running');
+  const big = panels.length > 6000;
   const status = await ctx.reply(
-    `🏦 Bank connections scan — *${panels.length}* Firebase\n🟢 Online devices + last ${30}d bank SMS...`,
+    `🏦 Bank connections scan — *${panels.length}* Firebase\n🟢 Online devices + last ${30}d bank SMS...` +
+      (big ? `\n⏱ Badi list — *30–90 min* lag sakta hai. /done se cancel.` : ''),
     { parse_mode: 'Markdown' }
   );
   let lastEdit = 0;
@@ -522,7 +521,7 @@ async function executeBankConnect(ctx) {
           ctx.chat.id,
           status.message_id,
           undefined,
-          `⏳ DBs ${prog.panelsDone}/${prog.panelsTotal}\n🟢 Online: ${prog.onlineTotal} · 🔗 Bank links: ${prog.connections}`
+          `⏳ DBs ${prog.panelsDone}/${prog.panelsTotal}\n🟢 Online: ${prog.onlineTotal.toLocaleString('en-IN')} · 🔗 Bank links: ${prog.connections}`
         )
         .catch(() => {});
     });

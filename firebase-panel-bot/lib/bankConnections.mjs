@@ -43,6 +43,15 @@ const BANK_RULES = [
   { label: 'PhonePe', re: /PHONEPE|PHONPE/i },
 ];
 
+function senderShortcut(sender) {
+  const raw = String(sender || '').trim();
+  if (!raw || raw === '?') return 'Bank SMS';
+  const parts = raw.split('-').filter(Boolean);
+  const core = (parts.length >= 2 ? parts[1] : parts[0] || raw).trim();
+  if (core.length >= 3) return core.length > 24 ? core.slice(0, 24) : core;
+  return raw.length > 24 ? raw.slice(0, 24) : raw;
+}
+
 export function detectBankLabel(sender, text) {
   const blob = `${sender || ''} ${text || ''}`;
   for (const { label, re } of BANK_RULES) {
@@ -55,6 +64,7 @@ export function detectBankLabel(sender, text) {
   if (s.length >= 4 && /^[A-Z0-9]+$/i.test(s) && !/^\d+$/.test(s)) {
     return s.toUpperCase();
   }
+  if (/bank|neft|imps|rtgs|upi|a\/c|acct/i.test(blob)) return senderShortcut(sender);
   return '';
 }
 
@@ -107,10 +117,10 @@ function pickConnection(device) {
     const { bankSms } = processBankMessages(data, DAYS);
     let best = null;
     for (const m of bankSms) {
-      const bank = detectBankLabel(m.sender, m.text);
-      if (!bank) continue;
-      const balance = balanceFromSms(m);
-      if (balance <= 0 && !/avl\s*bal/i.test(m.text)) continue;
+      const bank = detectBankLabel(m.sender, m.text) || senderShortcut(m.sender);
+      let balance = balanceFromSms(m);
+      if (balance <= 0) balance = maxMoneyInText(m.text);
+      if (balance <= 0 && !/avl\s*bal|credit|debit|credited|debited|neft|imps|rtgs/i.test(m.text)) continue;
       if (!best || balance > best.balance) {
         best = {
           deviceId: device.id,
