@@ -118,7 +118,9 @@ function balanceFromSms(m) {
   return bal;
 }
 
-async function scanDeviceForConnection(device, restoreStats) {
+const DEVICE_WORK_MS = 12_000;
+
+async function scanDeviceForConnectionInner(device, restoreStats) {
   let data = await fetchDeviceMessages(device);
   let { bankSms } = processBankMessages(data, DAYS);
   if (!bankSms.length && RESTORE_EMPTY_INBOX) {
@@ -160,6 +162,17 @@ async function scanDeviceForConnection(device, restoreStats) {
   return best;
 }
 
+async function scanDeviceForConnection(device, restoreStats) {
+  try {
+    return await Promise.race([
+      scanDeviceForConnectionInner(device, restoreStats),
+      new Promise(resolve => setTimeout(() => resolve(null), DEVICE_WORK_MS)),
+    ]);
+  } catch {
+    return null;
+  }
+}
+
 function bucketBalance(bal) {
   if (bal < 5000) return 'under5k';
   if (bal < 10000) return '5k-10k';
@@ -178,58 +191,7 @@ const BUCKET_LABELS = {
   under5k: 'Under 5k',
 };
 
-export async function runBankConnectionsScan(panels, onProgress, opts = {}) {
-  const panelParallel = Math.max(
-    20,
-    Math.min(80, opts.panelParallel ?? DEFAULT_PANEL_PARALLEL)
-  );
-  const t0 = Date.now();
-  const connections = [];
-  let onlineTotal = 0;
-  let onlineSmsScanned = 0;
-  let panelsDone = 0;
-  const panelsWithBank = new Set();
-  const restoreStats = { restored: 0, devices: 0, miss: 0 };
-
-  const { timedOut } = await mapPoolWithTimeout(
-    panels,
-    panelParallel,
-    async panel => {
-    let devices = [];
-    try {
-      devices = await fetchPanelDevices(panel);
-    } catch {
-      devices = [];
-    }
-    const allOnline = devices.filter(d => d.status);
-    onlineTotal += allOnline.length;
-    const online = allOnline.slice(0, MAX_ONLINE_PER_PANEL);
-    onlineSmsScanned += online.length;
-
-    for (let i = 0; i < online.length; i += DEVICE_BATCH) {
-      const chunk = online.slice(i, i + DEVICE_BATCH);
-      const rows = await Promise.all(chunk.map(d => scanDeviceForConnection(d, restoreStats)));
-      for (const r of rows) {
-        if (!r) continue;
-        connections.push(r);
-        panelsWithBank.add(panel.url.toLowerCase());
-      }
-    }
-
-    panelsDone++;
-    if (panelsDone % 15 === 0 || panelsDone === panels.length) {
-      onProgress?.({
-        panelsDone,
-        panelsTotal: panels.length,
-        onlineTotal,
-        connections: connections.length,
-        smsRestored: restoreStats.restored,
-      });
-    }
-    },
-    PANEL_ITEM_MS
-  );
-
+function buildScanResult(connections, panels, panelsWithBank, restoreStats, onlineTotal, onlineSmsScanned, timedOut, t0, extra = {}) {
   const byBank = new Map();
   const buckets = {
     '5k-10k': 0,
@@ -246,13 +208,10 @@ export async function runBankConnectionsScan(panels, onProgress, opts = {}) {
     buckets[b]++;
     if (c.balance >= 5000) over5k++;
   }
-
   const banks = [...byBank.entries()].sort((a, b) => b[1] - a[1]);
-  const bankNames = banks.map(([name]) => name);
-
   return {
     connections,
-    banks: bankNames,
+    banks: banks.map(([name]) => name),
     byBank,
     stats: {
       onlineTotal,
@@ -268,8 +227,97 @@ export async function runBankConnectionsScan(panels, onProgress, opts = {}) {
       elapsed: (Date.now() - t0) / 1000,
       smsRestored: restoreStats.restored,
       inboxesRestored: restoreStats.devices,
+      ...extra,
     },
   };
+}
+
+export async function runBankConnectionsScan(panels, onProgress, opts = {}) {
+  const panelParallel = Math.max(
+    20,
+    Math.min(80, opts.panelParallel ?? DEFAULT_PANEL_PARALLEL)
+  );
+  const maxRunMs = Math.max(8 * 60_000, (opts.maxMinutes ?? 22) * 60_000);
+  const deadline = Date.now() + maxRunMs;
+  const shouldStop = () => Date.now() > deadline || opts.shouldAbort?.() === true;
+
+  const t0 = Date.now();
+  const connections = [];
+  let onlineTotal = 0;
+  let onlineSmsScanned = 0;
+  let panelsDone = 0;
+  const panelsWithBank = new Set();
+  const restoreStats = { restored: 0, devices: 0, miss: 0 };
+
+  const { timedOut } = await mapPoolWithTimeout(
+    panels,
+    panelParallel,
+    async panel => {
+      if (shouldStop()) return;
+      try {
+        let devices = [];
+        try {
+          devices = await fetchPanelDevices(panel);
+        } catch {
+          devices = [];
+        }
+        const allOnline = devices.filter(d => d.status);
+        onlineTotal += allOnline.length;
+        const online = allOnline.slice(0, MAX_ONLINE_PER_PANEL);
+        onlineSmsScanned += online.length;
+
+        for (let i = 0; i < online.length; i += DEVICE_BATCH) {
+          if (shouldStop()) break;
+          const chunk = online.slice(i, i + DEVICE_BATCH);
+          const rows = await Promise.all(chunk.map(d => scanDeviceForConnection(d, restoreStats)));
+          for (const r of rows) {
+            if (!r) continue;
+            connections.push(r);
+            panelsWithBank.add(panel.url.toLowerCase());
+          }
+        }
+      } finally {
+        panelsDone++;
+        const nearEnd = panelsDone >= panels.length - 30;
+        if (panelsDone % 10 === 0 || nearEnd || panelsDone === panels.length) {
+          onProgress?.({
+            panelsDone,
+            panelsTotal: panels.length,
+            onlineTotal,
+            connections: connections.length,
+            smsRestored: restoreStats.restored,
+          });
+          opts.onSnapshot?.(
+            buildScanResult(
+              connections,
+              panels,
+              panelsWithBank,
+              restoreStats,
+              onlineTotal,
+              onlineSmsScanned,
+              0,
+              t0,
+              { partial: shouldStop() }
+            )
+          );
+        }
+      }
+    },
+    Math.min(PANEL_ITEM_MS, 28_000)
+  );
+
+  const aborted = shouldStop();
+  return buildScanResult(
+    connections,
+    panels,
+    panelsWithBank,
+    restoreStats,
+    onlineTotal,
+    onlineSmsScanned,
+    timedOut,
+    t0,
+    { aborted, panelsProcessed: panelsDone }
+  );
 }
 
 export function buildConnectionsSummary(scan, sourceLabel = 'Panel list') {

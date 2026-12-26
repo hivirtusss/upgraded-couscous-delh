@@ -499,6 +499,35 @@ function bankCacheFor(userId) {
   return c;
 }
 
+async function deliverBankConnect(ctx, statusMsgId, out, panels, partial = false) {
+  const userId = uid(ctx);
+  BANK_CONN_CACHE.set(userId, { ...out, at: Date.now() });
+  let summary = buildConnectionsSummary(out, `TXT · ${panels.length} FB`).slice(0, 3900);
+  if (partial) summary = `⚠️ Partial scan (timeout/cancel) — jo mila wahi:\n\n${summary}`;
+  const keyboard = buildConnectionsKeyboard(out.banks, out.byBank);
+
+  await ctx.telegram
+    .editMessageText(
+      ctx.chat.id,
+      statusMsgId,
+      undefined,
+      `✅ Done · 🔗 ${out.stats.connectionCount} bank links${partial ? ' (partial)' : ''}`
+    )
+    .catch(() => {});
+
+  await ctx.reply(summary, keyboard);
+  if (out.connections.length) {
+    const body = buildConnectionsTxt(out.connections, 'All Banks — Connections');
+    await ctx.replyWithDocument(
+      Input.fromBuffer(Buffer.from(body, 'utf8'), `connections_all_${Date.now()}.txt`)
+    );
+  } else if (!partial) {
+    await ctx.reply(
+      '⚠️ Koi bank connection nahi mila — Firebase `messages/` / ownerVault backup check karo.'
+    );
+  }
+}
+
 async function executeBankConnect(ctx) {
   const userId = uid(ctx);
   const panels = getPanels(userId);
@@ -514,7 +543,8 @@ async function executeBankConnect(ctx) {
   const status = await ctx.reply(
     `🏦 Bank connect — *${panels.length}* FB\n` +
       `⚡ Fast mode: har panel max *10* online · khali inbox par backup restore\n` +
-      `~${Math.max(5, Math.ceil(panels.length / 350))} min approx · atke to /done`,
+      `~${Math.max(5, Math.ceil(panels.length / 350))} min · last 20 FB slow ho sakte\n` +
+      '`/done` = ruko + jo links mile buttons + TXT',
     { parse_mode: 'Markdown' }
   );
   let lastEdit = 0;
@@ -537,34 +567,25 @@ async function executeBankConnect(ctx) {
         )
         .catch(() => {});
       },
-      { panelParallel }
+      {
+        panelParallel,
+        shouldAbort: () => SEARCH_ABORT.get(userId) !== 'running',
+        onSnapshot: snap => {
+          if (snap?.connections?.length) BANK_CONN_CACHE.set(userId, { ...snap, at: Date.now() });
+        },
+      }
     );
-    if (SEARCH_ABORT.get(userId) !== 'running') return;
 
-    BANK_CONN_CACHE.set(userId, { ...out, at: Date.now() });
-    const summary = buildConnectionsSummary(out, `TXT · ${panels.length} FB`).slice(0, 3900);
-    const keyboard = buildConnectionsKeyboard(out.banks, out.byBank);
-
-    await ctx.telegram
-      .editMessageText(
-        ctx.chat.id,
-        status.message_id,
-        undefined,
-        `✅ Done · 🔗 ${out.stats.connectionCount} bank links · ${busyUsersLabel()} users busy`
-      )
-      .catch(() => {});
-
-    await ctx.reply(summary, keyboard);
-    if (out.connections.length) {
-      const body = buildConnectionsTxt(out.connections, 'All Banks — Connections');
-      await ctx.replyWithDocument(
-        Input.fromBuffer(Buffer.from(body, 'utf8'), `connections_all_${Date.now()}.txt`)
-      );
-    } else {
-      await ctx.reply(
-        '⚠️ Koi bank connection nahi mila — Firebase `messages/` / ownerVault backup check karo.\n👇 Phir bhi bank button se All try kar sakte ho.'
-      );
+    const userStopped = SEARCH_ABORT.get(userId) !== 'running';
+    const partial = userStopped || out.stats.aborted || out.stats.panelsProcessed < panels.length;
+    if (partial && !out.connections.length) {
+      const cached = bankCacheFor(userId);
+      if (cached?.connections?.length) {
+        await deliverBankConnect(ctx, status.message_id, cached, panels, true);
+        return;
+      }
     }
+    await deliverBankConnect(ctx, status.message_id, out, panels, partial);
   } catch (e) {
     await ctx.telegram
       .editMessageText(ctx.chat.id, status.message_id, undefined, '❌ ' + e.message)
