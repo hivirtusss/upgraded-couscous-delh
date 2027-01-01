@@ -1,0 +1,868 @@
+FILTERED: WITH PIN ONLY | Peak Rs.50,000 – Rs.1,00,00,000 (1 Crore)
+Matched devices: 9
+Source: bank connections export
+
+----------------+#[1]-----------------
+Firebase: https://mynew-3f2d7-default-rtdb.firebaseio.com
+Device ID: 1d7d407597e7550b
+Phone: —
+UPI PIN: YES | PIN: true
+Peak Amount: Rs.6,25,647.3
+Status: Online | SMS Count: 32
+Panel: mynew-3f2d7
+
+---------------------------------------------------
+[JD-IDBIBK-S] | UPI | 01/01/2027, 10:21:46
+Dear Customer, Acct XX228 is credited with Rs 3060.00 on 01-Jan-27 from BALESHWAR YADAV. UPI:373430546052 Avl Bal Rs 605187.30-IDBI Bank
+---------------------------------------------------
+[VA-IDBIBK-S] | UPI | 31/12/2026, 17:53:23
+Dear Customer, Acct XX228 is credited with Rs 6780.00 on 31-Dec-26 from SURAJ SAW. UPI:079163535900 Avl Bal Rs 600827.30-IDBI Bank
+---------------------------------------------------
+[VM-IDBIBK-S] | UPI | 31/12/2026, 17:38:40
+IDBI Bank A/c NN08228 credited for INR 2480.00 thru UPI. Bal INR 594408.94 (incl. of chq in clg) as of 31 DEC 17:37hr. If not used by you, call 18002094324
+---------------------------------------------------
+[JX-IDBIBK-S] | UPI | 31/12/2026, 17:37:55
+Dear Customer, Acct XX228 is credited with Rs 2480.00 on 31-Dec-26 from RAVI PANDIT. UPI:322791578804 Avl Bal Rs 594047.30-IDBI Bank
+---------------------------------------------------
+[VM-IDBIBK-S] | UPI | 31/12/2026, 16:25:36
+IDBI Bank A/c NN08228 credited for INR 8580.00 thru UPI. Bal INR 591928.94 (incl. of chq in clg) as of 31 DEC 16:25hr. If not used by you, call 18002094324
+---------------------------------------------------
+[VM-IDBIBK-S] | UPI | 31/12/2026, 15:39:31
+Dear Customer, Acct XX228 is credited with Rs 9500.00 on 31-Dec-26 from RAJU JAIN. UPI:684730428451 Avl Bal Rs 582987.30-IDBI Bank
+---------------------------------------------------
+[JD-IDBIBK-S] | UPI | 31/12/2026, 15:12:49
+IDBI Bank A/c NN08228 credited for INR 280.00 thru UPI. Bal INR 573848.94 (incl. of chq in clg) as of 31 DEC 15:12hr. If not used by you, call 18002094324
+---------------------------------------------------
+[AX-IDBIBK-S] | UPI | 31/12/2026, 14:28:23
+IDBI Bank A/c NN08228 credited for INR 1330.00 thru UPI. Bal INR 570968.94 (incl. of chq in clg) as of 31 DEC 14:28hr. If not used by you, call 18002094324
+---------------------------------------------------
+[CP-IDBIBK-S] | UPI | 31/12/2026, 14:28:21
+Dear Customer, Acct XX228 is credited with Rs 1330.00 on 31-Dec-26 from SATYAJIT BERA. UPI:009100772918 Avl Bal Rs 570607.30-IDBI Bank
+---------------------------------------------------
+[BV-INDBNK-S] | CREDIT | 31/12/2026, 13:38:51
+Your A/c XXX4908018  is credited by Rs. 1,00,000 Total Bal : Rs. 4,26,171.93 CR  Clr Bal : Rs. 4,26,171.93 CR as on:31/12/2026 13:38 -IndianBank
+---------------------------------------------------
+[BV-INDBNK-S] | IMPS | 31/12/2026, 13:38:48
+Your a/c. XXXX8018 is credited by Rs. 100000.00 on 31-12-26 by a/c linked to mobile 9XXXXXX73407 (IMPS Ref no. 636513137522). -IndianBank
+---------------------------------------------------
+[VM-IDBIBK-S] | UPI | 31/12/2026, 13:31:21
+IDBI Bank A/c NN08228 credited for INR 4125.00 thru UPI. Bal INR 548668.94 (incl. of chq in clg) as of 31 DEC 13:31hr. If not used by you, call 18002094324
+---------------------------------------------------
+[VM-IDBIBK-S] | UPI | 31/12/2026, 12:26:46
+Dear Customer, Acct XX228 is credited with Rs 15000.00 on 31-Dec-26 from RAHUL KUMAR KAN. UPI:134859575596 Avl Bal Rs 523282.30-IDBI Bank
+---------------------------------------------------
+[AX-INDBNK-S] | UPI | 18/12/2026, 11:46:56
+Your VPA 6484908018@indianbk linked to a/c no. *8018 is credited with Rs. 20000.00 by 785901486@axl (UPI Ref no 444545511962).-Indian Bank
+---------------------------------------------------
+[VM-IDBIBK-S] | UPI | 18/12/2026, 10:28:48
+IDBI Bank A/c NN08228 credited for INR 8660.00 thru UPI. Bal INR 220273.94 (incl. of chq in clg) as of 18 DEC 10:28hr. If not used by you, call 18002094324
+---------------------------------------------------
+[AD-IDBIBK-S] | UPI | 18/12/2026, 10:28:34
+Dear Customer, Acct XX228 is credited with Rs 8660.00 on 18-Dec-26 from SURAJ SAW. UPI:421312235496 Avl Bal Rs 219912.30-IDBI Bank
+---------------------------------------------------
+[AX-IDBIBK-S] | UPI | 17/12/2026, 16:28:02
+Dear Customer, Acct XX228 is credited with Rs 1000.00 on 17-Dec-26 from AJAY KUMAR. UPI:008607685568 Avl Bal Rs 211122.30-IDBI Bank
+---------------------------------------------------
+[VA-IDBIBK-S] | UPI | 17/12/2026, 15:41:40
+Dear Customer, Acct XX228 is credited with Rs 310.00 on 17-Dec-26 from Niranjan Singh. UPI:907375007320 Avl Bal Rs 208292.30-IDBI Bank
+---------------------------------------------------
+[CP-IDBIBK-S] | UPI | 17/12/2026, 12:57:01
+Dear Customer, Acct XX228 is credited with Rs 4000.00 on 17-Dec-26 from Ashok Prasad Ba. UPI:635135686961 Avl Bal Rs 207982.30-IDBI Bank
+---------------------------------------------------
+[VA-IDBIBK-S] | UPI | 17/12/2026, 12:13:11
+Dear Customer, Acct XX228 is credited with Rs 40000.00 on 17-Dec-26 from MANOJ SAW SO DU. UPI:734026433803 Avl Bal Rs 196982.30-IDBI Bank
+---------------------------------------------------
+[JM-IDBIBK-S] | UPI | 17/12/2026, 11:37:27
+Dear Customer, Acct XX228 is credited with Rs 22841.00 on 17-Dec-26 from AHAAR SUPERMART. UPI:335519908592 Avl Bal Rs 156982.30-IDBI Bank
+---------------------------------------------------
+[VA-IDBIBK-S] | UPI | 17/12/2026, 11:34:22
+IDBI Bank A/c NN08228 credited for INR 2390.00 thru UPI. Bal INR 134502.94 (incl. of chq in clg) as of 17 DEC 11:34hr. If not used by you, call 18002094324
+---------------------------------------------------
+[AX-IDBIBK-S] | UPI | 17/12/2026, 10:14:51
+IDBI Bank A/c NN08228 credited for INR 4400.00 thru UPI. Bal INR 132112.94 (incl. of chq in clg) as of 17 DEC 10:14hr. If not used by you, call 18002094324
+---------------------------------------------------
+[VA-IDBIBK-S] | UPI | 17/12/2026, 10:13:25
+Dear Customer, Acct XX228 is credited with Rs 450.00 on 17-Dec-26 from PAWAN KUMAR. UPI:866897198962 Avl Bal Rs 127351.30-IDBI Bank
+---------------------------------------------------
+[AX-IDBIBK-S] | UPI | 17/12/2026, 09:51:06
+IDBI Bank A/c NN08228 credited for INR 10000.00 thru UPI. Bal INR 127262.94 (incl. of chq in clg) as of 17 DEC 09:50hr. If not used by you, call 18002094324
+---------------------------------------------------
+[AD-IDBIBK-S] | UPI | 17/12/2026, 09:51:05
+Dear Customer, Acct XX228 is credited with Rs 10000.00 on 17-Dec-26 from PAWAN KUMAR. UPI:452498523230 Avl Bal Rs 126901.30-IDBI Bank
+---------------------------------------------------
+[VM-IDBIBK-S] | UPI | 17/12/2026, 09:49:02
+Dear Customer, Acct XX228 is credited with Rs 3000.00 on 17-Dec-26 from Bablukumar Vish. UPI:635184181292 Avl Bal Rs 116901.30-IDBI Bank
+---------------------------------------------------
+[VM-IDBIBK-S] | UPI | 17/12/2026, 09:06:57
+IDBI Bank A/c NN08228 credited for INR 7000.00 thru UPI. Bal INR 114262.94 (incl. of chq in clg) as of 17 DEC 09:06hr. If not used by you, call 18002094324
+---------------------------------------------------
+[VA-IDBIBK-S] | UPI | 17/12/2026, 09:06:45
+Dear Customer, Acct XX228 is credited with Rs 7000.00 on 17-Dec-26 from LAKESHWAR MAHTO. UPI:221869374206 Avl Bal Rs 113901.30-IDBI Bank
+---------------------------------------------------
+[AX-IDBIBK-S] | UPI | 16/12/2026, 21:52:56
+IDBI Bank A/c NN08228 credited for INR 1.00 thru UPI. Bal INR 107262.94 (incl. of chq in clg) as of 16 DEC 21:35hr. If not used by you, call 18002094324
+---------------------------------------------------
+[CP-IDBIBK-S] | UPI | 16/12/2026, 21:52:56
+Dear Customer, Acct XX228 is credited with Rs 1.00 on 16-Dec-26 from KULDEEP KUMAR V. UPI:635091292709 Avl Bal Rs 106901.30-IDBI Bank
+---------------------------------------------------
+[CP-IDBIBK-S] | UPI | 16/12/2026, 18:58:58
+Dear Customer, Acct XX228 is credited with Rs 960.00 on 16-Dec-26 from Ruksana Khatoon. UPI:192964008995 Avl Bal Rs 80200.30-IDBI Bank
+
+----------------+#[2]-----------------
+Firebase: https://teaserrousome-default-rtdb.firebaseio.com
+Device ID: 15d1256bf9c020d2
+Phone: —
+UPI PIN: YES | PIN: 5866, 5866
+Peak Amount: Rs.3,60,000
+Status: Online | SMS Count: 32
+Panel: teaserrousome
+
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 10/04/2026, 01:38:00
+ICICI Bank Acct XX760 debited for Rs 150.00 on 09-Apr-26; HOSHIYAR credited. UPI:646515816532. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AD-ICICIT-S] | UPI | 10/04/2026, 01:35:00
+ICICI Bank Acct XX760 debited for Rs 150.00 on 09-Apr-26; Basantiya credited. UPI:646576315439. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AD-ICICIT-S] | UPI | 09/04/2026, 13:11:00
+ICICI Bank Acct XX760 debited for Rs 5.00 on 09-Apr-26; RAJIV KUMAR credited. UPI:609990444404. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 09/04/2026, 00:01:00
+ICICI Bank Acct XX760 debited for Rs 335.00 on 08-Apr-26; amazon pay groc credited. UPI:609834510323. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 08/04/2026, 01:02:00
+ICICI Bank Acct XX760 debited for Rs 90.00 on 07-Apr-26; LALIT KUMAR credited. UPI:646328937415. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 08/04/2026, 01:00:00
+ICICI Bank Acct XX760 debited for Rs 50.00 on 07-Apr-26; KAMLAJEET KAUR credited. UPI:646370749837. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 08/04/2026, 00:51:00
+ICICI Bank Acct XX760 debited for Rs 1500.00 on 07-Apr-26; SHREE OM GARMEN credited. UPI:646348263936. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 07/04/2026, 23:19:00
+ICICI Bank Acct XX760 debited for Rs 1500.00 on 07-Apr-26; Mr Chhotelal Pa credited. UPI:646315848689. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 07/04/2026, 22:00:00
+ICICI Bank Acct XX760 debited for Rs 3550.00 on 07-Apr-26; JAI SINGH credited. UPI:646328920369. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 07/04/2026, 00:08:00
+ICICI Bank Acct XX760 debited for Rs 165.00 on 06-Apr-26; Vijay Singh credited. UPI:609692374369. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 06/04/2026, 15:17:00
+ICICI Bank Acct XX760 debited for Rs 1560.00 on 06-Apr-26; OM PRAKASH S O  credited. UPI:609622638217. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 05/04/2026, 18:49:00
+ICICI Bank Acct XX760 debited for Rs 289.00 on 05-Apr-26; Blinkit credited. UPI:646159684413. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[VA-CBSSBI-S] | DEBIT | 05/04/2026, 15:13:00
+Your A/C XXXXX427701 Debited INR 7,400.00 on 05/04/26 -Transferred to Mr. RANDHIRSHARMA. Avl Balance INR 2,104.97-SBI
+---------------------------------------------------
+[AX-ICICIT-S] | CREDIT | 05/04/2026, 14:45:00
+Dear Customer, thank you for your payment of INR 5,397.85 towards ICICI Bank Credit Card Account XX7487 through Auto Debit from Account XX1760 on 05-Apr-26
+---------------------------------------------------
+[VA-ICICIT-S] | DEBIT | 05/04/2026, 14:01:00
+ICICI Bank Acc XX760 debited Rs. 5,397.85 on 05-Apr-26 InfoATD*Auto Debi.Avl Bal Rs. 48,770.94.To dispute call 18002662 or SMS BLOCK 760 to 9215676766
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 05/04/2026, 00:48:00
+ICICI Bank Acct XX760 debited for Rs 130.00 on 04-Apr-26; SHIV BARTAN BHA credited. UPI:646062846176. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 05/04/2026, 00:47:00
+ICICI Bank Acct XX760 debited for Rs 1600.00 on 04-Apr-26; SHIV BARTAN BHA credited. UPI:646040337668. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 05/04/2026, 00:21:00
+ICICI Bank Acct XX760 debited for Rs 120.00 on 04-Apr-26; HOSHIYAR credited. UPI:646095047870. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 05/04/2026, 00:19:00
+ICICI Bank Acct XX760 debited for Rs 255.00 on 04-Apr-26; Basantiya credited. UPI:646068225158. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 04/04/2026, 19:02:00
+ICICI Bank Acct XXX760 debited with INR 8000.00 on 04-Apr-26. Acct XXX701 credited.UPI:646087304116.Call 18002662 for dispute or SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 04/04/2026, 19:01:00
+ICICI Bank Acct XXX760 debited with INR 9000.00 on 04-Apr-26. Acct XXX056 credited.UPI:609444096339.Call 18002662 for dispute or SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-INDBNK-S] | UPI | 04/04/2026, 19:00:00
+Rs.9000.00 credited to a/c *8056 on 04/04/2026 by a/c linked to VPA randhirsharma18¡okicici (UPI Ref no 609444096339).Indian Bank
+---------------------------------------------------
+[JK-INDBNK-S] | DEBIT | 04/04/2026, 15:01:00
+Loan A/c *8403,Instalment Rs.6006 due on 10-04-26. Pl pay before due date to avoid overdue & penal charges.Ignore if paid-IndianBank
+---------------------------------------------------
+[JD-VISHMM-P] | CREDIT | 03/04/2026, 16:53:00
+Weekend Special@Vishal Mega Mart
+
+400 BonusPoints=Rs200 credited to your Loyalty account
+
+Valid from 3rd to 5th Apr2026
+
+Redeemable on min. shopping Rs2000
+
+T&C
+---------------------------------------------------
+[AX-ICICIT-S] | CREDIT | 02/04/2026, 15:38:00
+Total Amount of INR 5,397.85 is due on ICICI Bank Credit Card XX1006. Amount will be debited from Savings Account XX760 on 05-Apr-26. Please ignore if paid.
+---------------------------------------------------
+[AD-PTNNPS-S] | CREDIT | 02/04/2026, 03:14:00
+PRAN XX6410: Units for (MAR-2026) contribution of Rs.8,905.00 credited with NAV of 31/03/26 -Protean
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 02/04/2026, 00:06:00
+ICICI Bank Acct XX760 debited for Rs 3935.00 on 01-Apr-26; AGGARWAL FASHIO credited. UPI:609194792872. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 01/04/2026, 22:31:00
+ICICI Bank Acct XX760 debited for Rs 75.00 on 01-Apr-26; UNIQUE IDENTIFI credited. UPI:609105295323. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AD-ICICIT-S] | UPI | 01/04/2026, 16:07:00
+ICICI Bank Acct XX760 debited for Rs 610.00 on 01-Apr-26; Amar Stationery credited. UPI:609159960771. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AD-ICICIT-S] | UPI | 01/04/2026, 01:23:00
+ICICI Bank Acct XX760 debited for Rs 168.00 on 31-Mar-26; KAUSHIK KARYANA credited. UPI:609045117319. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AD-ICICIT-S] | UPI | 31/03/2026, 21:46:00
+ICICI Bank Acct XX760 debited for Rs 20.00 on 31-Mar-26; DINESH KUMAR credited. UPI:609078101403. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+---------------------------------------------------
+[AD-ICICIT-S] | UPI | 31/03/2026, 20:53:00
+ICICI Bank Acct XX760 debited for Rs 300.00 on 31-Mar-26; PARMAR FILLING  credited. UPI:609066815836. Call 18002662 for dispute. SMS BLOCK 760 to 9215676766.
+
+----------------+#[3]-----------------
+Firebase: https://ankit-f4886-default-rtdb.firebaseio.com
+Device ID: 3d649abd7ceb09f4
+Phone: 919638281238
+UPI PIN: YES | PIN: 1774
+Peak Amount: Rs.2,76,826.02
+Status: Online | SMS Count: 32
+Panel: ankit-f4886
+
+---------------------------------------------------
+[JK-BOBSMS-S] | BANK | 21/08/2025, 05:30:00
+Rs.600.00 Dr. from A/C XXXXXX3822 and Cr. to paytmqrbz8qxn57fy@paytm. Ref:559933000675. AvlBal:Rs161755.94(2025:08:21 09:28:06). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[JK-BOBSMS-S] | BANK | 20/08/2025, 05:30:00
+Rs.260.00 Dr. from A/C XXXXXX3822 and Cr. to q689974787@ybl. Ref:523201758040. AvlBal:Rs135355.94(2025:08:20 06:56:59). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[JK-BOBSMS-S] | UPI | 20/08/2025, 05:30:00
+Dear BOB UPI User: Your account is credited with INR 17000.00 on 2025-08-20 09:50:01 PM by UPI Ref No 413171788763; AvlBal: Rs162355.94 - BOB
+---------------------------------------------------
+[JK-BOBTXN-S] | BANK | 19/08/2025, 05:30:00
+Rs.140 transferred from A/c ...3822 to:ACHDR/PMSYM/2530. Total Bal:Rs.143615.94CR. Avlbl Amt:Rs.143615.94(19-08-2025 08:23:30) - Bank of Baroda
+---------------------------------------------------
+[VM-BOBSMS-S] | BANK | 14/08/2025, 05:30:00
+Rs.799.00 Dr. from A/C XXXXXX3822 and Cr. to ideanova@kotakpay. Ref:559200980113. AvlBal:Rs144024.94(2025:08:14 10:27:27). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[AX-CBSSBI-S] | CREDIT | 02/08/2025, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 2,000.00 credited to your Acc No. XXXXX818423 on 02/08/25-SBI
+---------------------------------------------------
+[TM-BOBSMS-S] | BANK | 01/08/2025, 05:30:00
+Rs.270.00 Dr. from A/C XXXXXX3822 and Cr. to 6353647985@pthdfc. Ref:521362389402. AvlBal:Rs185703.84(2025:08:01 08:33:54). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[VK-BOBSMS-S] | UPI | 01/08/2025, 05:30:00
+Dear BOB UPI User: Your account is credited with INR 6.00 on 2025-08-01 01:35:07 PM by UPI Ref No 743908832135; AvlBal: Rs185709.84 - BOB
+---------------------------------------------------
+[VM-BOBSMS-S] | UPI | 01/08/2025, 05:30:00
+Dear BOB UPI User: Your account is credited with INR 6.00 on 2025-08-01 01:35:34 PM by UPI Ref No 743988992135; AvlBal: Rs185715.84 - BOB
+---------------------------------------------------
+[JX-BOBSMS-S] | BANK | 01/08/2025, 05:30:00
+Rs.900.90 Dr. from A/C XXXXXX3822 and Cr. to gpayrecharge@okpayaxis. Ref:557914312044. AvlBal:Rs184814.94(2025:08:01 01:51:02). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[VM-BOBSMS-S] | BANK | 01/08/2025, 05:30:00
+Rs.149.00 Dr. from A/C XXXXXX3822 and Cr. to dreaertelog338519@ypbiz. Ref:885412437004. AvlBal:Rs184665.94(2025:08:01 10:37:59). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[TM-BOBSMS-S] | BANK | 31/07/2025, 05:30:00
+Rs.990.00 Dr. from A/C XXXXXX3822 and Cr. to ferrucciotechnologies.payu@mairtel. Ref:521265070033. AvlBal:Rs185973.84(2025:07:31 10:05:49). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[VK-BOBSMS-S] | BANK | 30/07/2025, 05:30:00
+Rs.1.00 Dr. from A/C XXXXXX3822 and Cr. to niravlathiya4@okaxis. Ref:557710589895. AvlBal:Rs237112.84(2025:07:30 08:32:19). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[VK-BOBSMS-S] | BANK | 30/07/2025, 05:30:00
+Rs.50000.00 Dr. from A/C XXXXXX3822 and Cr. to niravlathiya4@okaxis. Ref:557796987593. AvlBal:Rs187112.84(2025:07:30 08:33:47). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[TM-BOBSMS-S] | BANK | 29/07/2025, 05:30:00
+Rs.299.00 Dr. from A/C XXXXXX3822 and Cr. to HOTSTARONLINE@ybl. Ref:521028270904. AvlBal:Rs237204.84(2025:07:29 08:31:51). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[BP-BOBTXN-S] | BANK | 25/07/2025, 05:30:00
+Rs.1.18 transferred from A/c ...3822 to:SMS Charges for . Total Bal:Rs.187503.84CR. Avlbl Amt:Rs.187503.84(25-07-2025 09:43:27) - Bank of Baroda
+---------------------------------------------------
+[JK-BOBSMS-S] | BANK | 24/07/2025, 05:30:00
+Rs.800.00 Dr. from A/C XXXXXX3822 and Cr. to kanjivegad3308-1@okicici. Ref:520531391012. AvlBal:Rs189505.02(2025:07:24 04:53:34). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[VM-BOBTXN-S] | BANK | 21/07/2025, 05:30:00
+Rs.140 transferred from A/c ...3822 to:ACHDR/PMSYM/1020. Total Bal:Rs.240805.02CR. Avlbl Amt:Rs.240805.02(21-07-2025 08:12:02) - Bank of Baroda
+---------------------------------------------------
+[BP-BOBTXN-S] | DEBIT | 21/07/2025, 05:30:00
+Rs.50000 withdrawn from A/c ...3822. Total Bal:Rs.190805.02CR. Avlbl Amt:Rs.190805.02(21-07-2025 13:26:14). If discrepancies contact Branch/Call 18005700 - Bank of Baroda
+---------------------------------------------------
+[JX-BOBSMS-S] | BANK | 21/07/2025, 05:30:00
+Rs.500.00 Dr. from A/C XXXXXX3822 and Cr. to motilalkhihuri154@okhdfcbank. Ref:520270870405. AvlBal:Rs190305.02(2025:07:21 07:05:32). Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[JK-BOBTXN-S] | DEBIT | 20/07/2025, 05:30:00
+Rs.2000 withdrawn from A/c ...3822 at ATM TID 6NDBKAMR01 Ref.000000009043 Avlbl Amt:Rs.240945.02(20-07-2025 21:23:07). In case your a/c is debited but cash is not dispensed from the ATM, the transaction will be automatically reversed within 48 hours. TC apply. If not used by you, call 18005700-BOB
+---------------------------------------------------
+[VM-BOBTXN-S] | DEBIT | 19/07/2025, 05:30:00
+Rs.2000 withdrawn from A/c ...3822 at ATM TID 6NDBKAMR01 Ref.000000008655 Avlbl Amt:Rs.243745.02(19-07-2025 08:40:15). In case your a/c is debited but cash is not dispensed from the ATM, the transaction will be automatically reversed within 48 hours. TC apply. If not used by you, call 18005700-BOB
+---------------------------------------------------
+[JK-BOBSMS-S] | DEBIT | 16/07/2025, 05:30:00
+Rs.2000.00 withdrawn from A/c ...3822 at ATM TID 6NDBKAMR01 Ref.7969 Avlbal Amt:Rs.247745.02(16-07-2025 09:18:38).In case your a/c is debited but cash is not dispensed from the ATM, the transaction will be automatically reversed within 48 hours. TC apply. If not used by you, call 18005700-BOB
+---------------------------------------------------
+[TM-BOBTXN-S] | DEBIT | 16/07/2025, 05:30:00
+Rs.2000 withdrawn from A/c ...3822 at ATM TID 6NDBKAMR01 Ref.000000007969 Avlbl Amt:Rs.247745.02(16-07-2025 09:18:38). In case your a/c is debited but cash is not dispensed from the ATM, the transaction will be automatically reversed within 48 hours. TC apply. If not used by you, call 18005700-BOB
+---------------------------------------------------
+[JX-BOBSMS-S] | DEBIT | 16/07/2025, 05:30:00
+Rs.2000.00 debited from A/C XXXXXX3822 and trf to 9116597744@axl. Ref:519759236183. Avl Bal:Rs 245745.02. Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[JK-BOBSMS-S] | DEBIT | 15/07/2025, 05:30:00
+PIN is incorrect for debit card txn of Rs 2000.00. If Forgot, create PIN via green PIN option avbl in ATM/ bob World app/Baroda Connect/IVR - Bank of Baroda
+---------------------------------------------------
+[TM-BOBSMS-S] | DEBIT | 15/07/2025, 05:30:00
+Rs.595.00 debited from A/C XXXXXX3822 and trf to paytmqr65r3p4@ptys. Ref:556247744131. Avl Bal:Rs 249745.02. Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[JX-BOBSMS-S] | DEBIT | 13/07/2025, 05:30:00
+Rs.3000.00 debited from A/C XXXXXX3822 and trf to 9714043193@pthdfc. Ref:556003055363. Avl Bal:Rs 250340.02. Not you? Call 18005700/5000-BOB
+---------------------------------------------------
+[BP-BOBTXN-S] | CREDIT | 12/07/2025, 05:30:00
+Rs.100 Credited to A/c ...3822 from:CRA/288896561806. Total Bal:Rs.253340.02CR. Avlbl Amt:Rs.253340.02(12-07-2025 11:12:59) - Bank of Baroda
+---------------------------------------------------
+[JK-BOBSMS-S] | UPI | 05/07/2025, 05:30:00
+Dear BOB UPI User: Your account is credited with 30000.00 on 2025-07-05 12:58:06 PM by UPI Ref No 518690598171 AvlBal:Rs 276826.02 - BOB
+---------------------------------------------------
+[JX-BOBSMS-S] | UPI | 03/07/2025, 05:30:00
+Dear BOB UPI User: Your account is credited with 6.00 on 2025-07-03 12:32:38 AM by UPI Ref No 780516581845 AvlBal:Rs 246920.02 - BOB
+---------------------------------------------------
+[AX-SBIBNK-S] | DEBIT | 29/06/2025, 05:30:00
+Dear Customer, Your AEPS Cash Withdrawal from A/C XX8423 is successful. Rs. 500.0 debited on 29/06/2025 08:23:10 PM. RRN 518020236996 -SBI
+
+----------------+#[4]-----------------
+Firebase: https://yuiop-bbee1-default-rtdb.firebaseio.com
+Device ID: c0af2534ea4becd8
+Phone: 9279351741
+UPI PIN: YES | PIN: 9279
+Peak Amount: Rs.1,00,000
+Status: Online | SMS Count: 32
+Panel: yuiop-bbee1
+
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 13/06/2026, 05:30:00
+Rs. 10.00 debited from Airtel Payments Bank a/c Txn ID 616489908151 Bal:49.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 12/06/2026, 05:30:00
+Rs. 125.00 debited from Airtel Payments Bank a/c Txn ID 002777784847 Bal:353.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 12/06/2026, 05:30:00
+Rs. 50.00 debited from Airtel Payments Bank a/c Txn ID 002777889267 Bal:303.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 12/06/2026, 05:30:00
+Rs. 20.00 debited from Airtel Payments Bank a/c Txn ID 616370476260 Bal:283.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 12/06/2026, 05:30:00
+Rs. 200.00 debited from Airtel Payments Bank a/c Txn ID 616371593097 Bal:93.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | CREDIT | 12/06/2026, 05:30:00
+Airtel Payments Bank a/c is credited with Rs.800.00. Txn ID: 616357857007. Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 09/06/2026, 05:30:00
+Rs. 39.00 debited from Airtel Payments Bank a/c Txn ID 593587357578 Bal:454.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | CREDIT | 09/06/2026, 05:30:00
+Airtel Payments Bank a/c is credited with Rs.100.00. Txn ID: 772285719775. Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 09/06/2026, 05:30:00
+Rs. 50.00 debited from Airtel Payments Bank a/c Txn ID 616042676363 Bal:504.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 09/06/2026, 05:30:00
+Rs. 30.00 debited from Airtel Payments Bank a/c Txn ID 002733975635 Bal:478.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 08/06/2026, 05:30:00
+Rs. 19.00 debited from Airtel Payments Bank a/c Txn ID 609014548700 Bal:572.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 08/06/2026, 05:30:00
+Rs. 50.00 debited from Airtel Payments Bank a/c Txn ID 630249651605 Bal:522.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 08/06/2026, 05:30:00
+Rs. 10.00 debited from Airtel Payments Bank a/c Txn ID 765282708774 Bal:512.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 08/06/2026, 05:30:00
+Rs. 19.00 debited from Airtel Payments Bank a/c Txn ID 632092583235 Bal:493.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 07/06/2026, 05:30:00
+Rs. 80.00 debited from Airtel Payments Bank a/c Txn ID 738603470194 Bal:721.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 07/06/2026, 05:30:00
+Rs. 11.00 debited from Airtel Payments Bank a/c Txn ID 083113714193 Bal:710.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 07/06/2026, 05:30:00
+Rs. 19.00 debited from Airtel Payments Bank a/c Txn ID 515004283472 Bal:691.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 07/06/2026, 05:30:00
+Rs. 100.00 debited from Airtel Payments Bank a/c Txn ID 149614618593 Bal:591.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 06/06/2026, 05:30:00
+Rs. 202.00 debited from Airtel Payments Bank a/c Txn ID 261907525664 Bal:801.16 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | CREDIT | 05/06/2026, 05:30:00
+Airtel Payments Bank a/c is credited with Rs.1600.00. Txn ID: 504059318309. Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 05/06/2026, 05:30:00
+Rs. 99.00 debited from Airtel Payments Bank a/c Txn ID 615614575356 Bal:1510.42 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 05/06/2026, 05:30:00
+Rs. 300.00 debited from Airtel Payments Bank a/c Txn ID 640627090447 Bal:1210.42 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 05/06/2026, 05:30:00
+Rs. 10.00 debited from Airtel Payments Bank a/c Txn ID 123367634731 Bal:1200.42 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 05/06/2026, 05:30:00
+Rs. 50.00 debited from Airtel Payments Bank a/c Txn ID 303631728544 Bal:1150.42 Call 180023400 for help
+---------------------------------------------------
+[AX-ICICIT-S] | UPI | 05/06/2026, 05:30:00
+Per day cooling period limit for UPI transactions is Rs 5000 via WA for 72 hours after new user registration-ICICI Bank
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 05/06/2026, 05:30:00
+Rs. 120.00 debited from Airtel Payments Bank a/c Txn ID 012009883176 Bal:1030.42 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 04/06/2026, 05:30:00
+Rs. 10.00 debited from Airtel Payments Bank a/c Txn ID 585315806077 Bal:84.42 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 04/06/2026, 05:30:00
+Rs. 10.00 debited from Airtel Payments Bank a/c Txn ID 720421966628 Bal:74.42 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 04/06/2026, 05:30:00
+Rs. 15.00 debited from Airtel Payments Bank a/c Txn ID 122889451363 Bal:59.42 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | UPI | 04/06/2026, 05:30:00
+UPI AutoPay af1754e6cef2449f9db8a688b5b36059@okaxis for JioSaavn
+Debited Rs.99.00
+scheduled on 05/06/2026
+Airtel Payments Bank
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 04/06/2026, 05:30:00
+Rs. 20.00 debited from Airtel Payments Bank a/c Txn ID 499400699742 Bal:39.42 Call 180023400 for help
+---------------------------------------------------
+[AX-AIRBNK-S] | DEBIT | 04/06/2026, 05:30:00
+Rs. 30.00 debited from Airtel Payments Bank a/c Txn ID 515751251375 Bal:9.42 Call 180023400 for help
+
+----------------+#[5]-----------------
+Firebase: https://ankit-f4886-default-rtdb.firebaseio.com
+Device ID: 65865380e685450d
+Phone: 919777809461
+UPI PIN: YES | PIN: 456564
+Peak Amount: Rs.84,279.32
+Status: Online | SMS Count: 32
+Panel: ankit-f4886
+
+---------------------------------------------------
+[AD-CBSSBI] | CREDIT | 12/10/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 1,524.00 credited to your Acc No. XXXXX512583 on 12/10/24-SBI
+---------------------------------------------------
+[BX-CBSSBI] | CREDIT | 12/10/2024, 05:30:00
+Dear Customer, LPG Subsidy of Rs.310.62 has been credited to your A/c No.XXXXX512583 on 12/10/24.-SBI
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 09/10/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 5,000.00 credited to your Acc No. XXXXX512583 on 09/10/24 for SUBHADRA Scheme-SBI
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 09/10/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 5,000.00 credited to your Acc No. XXXXX878480 on 09/10/24 for SUBHADRA Scheme-SBI
+---------------------------------------------------
+[BX-CBSSBI] | CREDIT | 08/10/2024, 05:30:00
+Dear Customer, Payment of Rs. 588.00 credited to your Acc No. XXXXX512775 on 08/10/24-SBI
+---------------------------------------------------
+[AD-CBSSBI] | CREDIT | 08/10/2024, 05:30:00
+Dear Customer, Payment of Rs. 588.00 credited to your Acc No. XXXXX512583 on 08/10/24-SBI
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 07/10/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 1,270.00 credited to your Acc No. XXXXX512583 on 07/10/24-SBI
+---------------------------------------------------
+[AD-CBSSBI] | CREDIT | 07/10/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 1,524.00 credited to your Acc No. XXXXX512775 on 07/10/24-SBI
+---------------------------------------------------
+[BX-CBSSBI] | CREDIT | 06/10/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 2,000.00 credited to your Acc No. XXXXX512775 on 05/10/24-SBI
+---------------------------------------------------
+[CP-UTKLGB] | CREDIT | 05/10/2024, 05:30:00
+Rs. 8090.00 credited to your Account XXXXX80134 on 05/10/2024 at 15:39:49. Current Balance: Rs. 47465.40 : UTKLGB 00081
+---------------------------------------------------
+[AD-CBSSBI] | CREDIT | 03/10/2024, 05:30:00
+Dear Customer, Payment of Rs. 588.00 credited to your Acc No. XXXXX512775 on 03/10/24-SBI
+---------------------------------------------------
+[AD-CBSSBI] | CREDIT | 03/10/2024, 05:30:00
+Dear Customer, Payment of Rs. 490.00 credited to your Acc No. XXXXX512583 on 03/10/24-SBI
+---------------------------------------------------
+[VM-SSFBNK] | UPI | 25/09/2024, 05:30:00
+ପ୍ରିୟ ଗ୍ରାହକ, ଆପଣଙ୍କର JLG ₹ 1800 ରଣ EMI Wednesday, October 16, 2024 ରେ ଅଛି | ବିଳମ୍ବ ଚାର୍ଜକୁ ଏଡାଇବା ଏବଂ
+ଭଲ କ୍ରେଡିଟ୍ ସ୍କୋର ରଖିବା ପାଇଁ, UPI ID 836M33C00042@suryoday ମାଧ୍ୟମରେ ଦେୟ ଦିଅନ୍ତୁ କିମ୍ବା ଆମର ଶାଖା ପରିଦର୍ଶନ କରନ୍ତୁ | -Suryoday SFB
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 24/09/2024, 05:30:00
+Your A/C XXXXX512583 Credited INR 11,000.00 on 24/09/24 -Deposit by transfer from ORGANISATION FOR DEV. Avl Bal INR 12,122.42-SBI
+---------------------------------------------------
+[BZ-CBSSBI] | CREDIT | 19/09/2024, 05:30:00
+Dear Customer, LPG Subsidy of Rs.310.62 has been credited to your A/c No.XXXXX512583 on 19/09/24.-SBI
+---------------------------------------------------
+[CP-UTKLGB] | CREDIT | 18/09/2024, 05:30:00
+Rs. 13082.00 credited to your Account XXXXX80134 on 18/09/2024 at 11:30:57. Current Balance: Rs. 39282.00 : UTKLGB 00081
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 18/09/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 1,524.00 credited to your Acc No. XXXXX512775 on 18/09/24-SBI
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 17/09/2024, 05:30:00
+Your A/C XXXXX512775 Credited INR 3,200.00 on 17/09/24 -Deposit by transfer from ORGANISATION FOR DEV. Avl Bal INR 5,448.31-SBI
+---------------------------------------------------
+[AD-CBSSBI] | CREDIT | 13/09/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 1,270.00 credited to your Acc No. XXXXX512775 on 13/09/24-SBI
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 11/09/2024, 05:30:00
+Dear Customer, Payment of Rs. 588.00 credited to your Acc No. XXXXX512775 on 11/09/24-SBI
+---------------------------------------------------
+[AD-CBSSBI] | CREDIT | 09/09/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 2,000.00 credited to your Acc No. XXXXX512775 on 09/09/24-SBI
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 06/09/2024, 05:30:00
+Dear Customer, Payment of Rs. 490.00 credited to your Acc No. XXXXX512775 on 06/09/24-SBI
+---------------------------------------------------
+[VM-SSFBNK] | UPI | 04/09/2024, 05:30:00
+ପ୍ରିୟ ଗ୍ରାହକ,
+
+ଆପଣଙ୍କର JLG ₹ 1800 ର an ଣ EMI 9/18/2024 ରେ ଅଛି | ବିଳମ୍ବ ଚାର୍ଜକୁ ଏଡାଇବା ଏବଂ ଭଲ କ୍ରେଡିଟ୍ ସ୍କୋର ରଖିବା ପାଇଁ, UPI ID 836M33C00042@suryoday ମାଧ୍ୟମରେ ଦେୟ ଦିଅନ୍ତୁ କିମ୍ବା ଆମର ଶାଖା ପରିଦର୍ଶନ କରନ୍ତୁ |
+
+- Suryoday SFB
+---------------------------------------------------
+[BX-CBSSBI] | CREDIT | 21/08/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 1,270.00 credited to your Acc No. XXXXX512775 on 21/08/24-SBI
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 14/08/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 1,524.00 credited to your Acc No. XXXXX512775 on 14/08/24-SBI
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 10/08/2024, 05:30:00
+Dear Customer, LPG Subsidy of Rs.310.62 has been credited to your A/c No.XXXXX512583 on 10/08/24.-SBI
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 09/08/2024, 05:30:00
+Dear Customer, Payment of Rs. 490.00 credited to your Acc No. XXXXX512775 on 09/08/24-SBI
+---------------------------------------------------
+[AD-CBSSBI] | CREDIT | 06/08/2024, 05:30:00
+Dear Customer, Payment of Rs. 588.00 credited to your Acc No. XXXXX512775 on 06/08/24-SBI
+---------------------------------------------------
+[CP-UTKLGB] | CREDIT | 05/08/2024, 05:30:00
+Rs. 25200.00 credited to your Account XXXXX80134 on 05/08/2024 at 15:51:16. Current Balance: Rs. 26200.00 : UTKLGB 00081
+---------------------------------------------------
+[CP-UTKLGB] | CREDIT | 03/08/2024, 05:30:00
+Rs. 1000.00 credited to your Account XXXXX80134 on 03/08/2024 at 16:44:22. Current Balance: Rs. 1000.00 : UTKLGB 00081
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 28/06/2024, 05:30:00
+Dear Customer, LPG Subsidy of Rs.310.62 has been credited to your A/c No.XXXXX512583 on 28/06/24.-SBI
+---------------------------------------------------
+[AX-CBSSBI] | CREDIT | 18/06/2024, 05:30:00
+Dear Customer, DBT/Govt. payment of Rs. 2,000.00 credited to your Acc No. XXXXX512775 on 18/06/24-SBI
+
+----------------+#[6]-----------------
+Firebase: https://check-e27d0-default-rtdb.firebaseio.com
+Device ID: 2f88b9b7a9264e07
+Phone: —
+UPI PIN: YES | PIN: 1504, 1506
+Peak Amount: Rs.78,166.92
+Status: Online | SMS Count: 32
+Panel: check-e27d0
+
+---------------------------------------------------
+[JD-RBLCRD-S] | CREDIT | 11/03/2026, 18:36:00
+INR1,220.00 spent at MOHAN N P ENTERPRISES on RBL Bank credit card (0055) on 11-03-2026.AVL limit- INR26,522.68. Not you? Call 02262327777
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 11/03/2026, 18:29:00
+Your a/c XX9258 debited for Rs.30.00 on 11-03-26 trf to Mr VENNILA. UPI:425643704845.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[BG-KBLBNK-S] | UPI | 11/03/2026, 14:39:00
+Your a/c XX9258 debited for Rs.55.00 on 11-03-26 trf to SANDHYA SHEKAR. UPI:962486638457.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 10/03/2026, 23:11:00
+Your a/c XX9258 debited for Rs.40.00 on 10-03-26 trf to SUDHEER B N. UPI:950379750118.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 10/03/2026, 19:33:00
+Your a/c XX9258 debited for Rs.55.00 on 10-03-26 trf to Mamatha R. UPI:075601513662.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[JD-RBLCRD-S] | CREDIT | 10/03/2026, 15:25:00
+INR3,435.14 spent at R P ENTERPRISES on RBL Bank credit card (0055) on 10-03-2026.AVL limit- INR27,742.68. Not you? Call 02262327777
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 10/03/2026, 14:35:00
+Your a/c XX9258 debited for Rs.30.00 on 10-03-26 trf to Mr Krishna B M. UPI:076493232935.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[BG-KBLBNK-S] | UPI | 10/03/2026, 03:50:00
+Your a/c XX9258 debited for Rs.5.00 on 09-03-26 trf to Nandini N. UPI:060674722097.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[BT-KBLBNK-S] | UPI | 10/03/2026, 02:29:00
+Your a/c XX9258 debited for Rs.12.00 on 09-03-26 trf to PRADEEP SHETTY. UPI:609330197777.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 09/03/2026, 20:20:00
+Your a/c XX9258 debited for Rs.6000.00 on 09-03-26 trf to SYED  THOUSIF. UPI:468930290325.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[JX-KBLBNK-S] | UPI | 09/03/2026, 20:00:00
+Your a/c XX9258 debited for Rs.610.00 on 09-03-26 trf to APPU B N. UPI:744614279939.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AX-KBLBNK-S] | UPI | 09/03/2026, 19:37:00
+Your a/c XX9258 debited for Rs.10500.00 on 09-03-26 trf to MANU KUMAR A N. UPI:113409471585.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 09/03/2026, 14:38:00
+Your a/c XX9258 debited for Rs.30.00 on 09-03-26 trf to Mr Krishna B M. UPI:002132640527.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 09/03/2026, 14:37:00
+Your a/c XX9258 debited for Rs.55.00 on 09-03-26 trf to SANDHYA SHEKAR. UPI:312681881720.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 09/03/2026, 03:06:00
+Your a/c XX9258 debited for Rs.22000.00 on 08-03-26 trf to VEERESH M. UPI:129167462515.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AX-KBLBNK-S] | UPI | 09/03/2026, 02:29:00
+Your a/c XX9258 debited for Rs.767.00 on 08-03-26 trf to CNG Site 130. UPI:612098350738.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 09/03/2026, 00:44:00
+Your a/c XX9258 debited for Rs.80.00 on 08-03-26 trf to Mahesh Flower Stall . UPI:538455393852.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 09/03/2026, 00:43:00
+Your a/c XX9258 debited for Rs.80.00 on 08-03-26 trf to NAGENDRA M S. UPI:985140200054.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 09/03/2026, 00:42:00
+Your a/c XX9258 debited for Rs.430.00 on 08-03-26 trf to Mahesh Flower Stall . UPI:965024109654.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[BG-KBLBNK-S] | UPI | 08/03/2026, 19:27:00
+Your a/c XX9258 debited for Rs.115.00 on 08-03-26 trf to MR NAGANARASIMHA. UPI:749865731780.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[VA-KBLBNK-S] | UPI | 08/03/2026, 18:59:00
+Your a/c XX9258 debited for Rs.200.00 on 08-03-26 trf to MR NAGANARASIMHA. UPI:952009040821.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[JD-KBLBNK-S] | UPI | 08/03/2026, 17:22:00
+Your a/c XX9258 debited for Rs.210.00 on 08-03-26 trf to SURESHA. UPI:540785120165.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[VA-KBLBNK-S] | UPI | 08/03/2026, 03:16:00
+Your a/c XX9258 debited for Rs.1000.00 on 07-03-26 trf to MANOJ V. UPI:233292812400.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[VM-KBLBNK-S] | UPI | 08/03/2026, 02:27:00
+Your a/c XX9258 debited for Rs.300.00 on 07-03-26 trf to SRA BAKERY AND SWEET. UPI:179544126478.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AD-KBLBNK-S] | UPI | 08/03/2026, 01:40:00
+Your a/c XX9258 debited for Rs.120.00 on 07-03-26 trf to SRI MAHADESHWARA FU. UPI:336599368039.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[AX-KBLBNK-S] | UPI | 07/03/2026, 15:19:00
+Your a/c XX9258 debited for Rs.304.53 on 07-03-26 trf to MARUTHI STATION HPCL. UPI:137566802338.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[VA-IDFCFB-S] | CREDIT | 06/03/2026, 22:03:00
+Dear Abhishek N, due to non-payment of overdue amount of Rs. 7677.56 on your IDFC FIRST Bank Credit Card No ending with 4773. Your account has been assigned to our authorized collection agent Vishakha Singh from CREDITAS SOLUTION PVT LTD to assist you further.
+---------------------------------------------------
+[AX-KBLBNK-S] | NEFT | 06/03/2026, 21:53:00
+Your Account x039258x has been CREDITED for Rs.36179/- NEFT-EMPLOYEE PROVIDENT FUND/SBIN/SBIN42606578407. Balance is Rs.78166.92. 06-03-2026 16:22:58 -Karnataka Bank
+---------------------------------------------------
+[AX-EPFOHO-S] | CREDIT | 06/03/2026, 15:19:00
+Your Online Claim Form-19 ( DLCPM260250277351 ) is Settled for Rs. 36179/- on 05-03-26 and will be credited within 3 working days in bank A/c ending with 5801.
+---------------------------------------------------
+[AD-KBLBNK-S] | DEBIT | 05/03/2026, 15:01:00
+Your Account x039258x has been DEBITED for Rs.17300/- ACHInwDr-KOTAKMAHPRIMELTKKBK/05-03-2026. Balance is Rs.42187.92. 05-03-2026 09:31:32 -Karnataka Bank
+---------------------------------------------------
+[VA-KBLBNK-S] | UPI | 05/03/2026, 04:06:00
+Your a/c XX9258 debited for Rs.1500.00 on 04-03-26 trf to VASUDEV M S. UPI:950671067558.For dispute SMS BLOCK 9258 to 9152916275 -KarnatakaBank
+---------------------------------------------------
+[JD-RBLCRD-S] | CREDIT | 05/03/2026, 01:58:00
+INR663.23 spent at RANGASWAMY HEMALATHA on RBL Bank credit card (0055) on 04-03-2026.AVL limit- INR31,186.77. Not you? Call 02262327777
+
+----------------+#[7]-----------------
+Firebase: https://jadu-25df6-default-rtdb.asia-southeast1.firebasedatabase.app
+Device ID: 55ab094d7479ce69
+Phone: 919977157296
+UPI PIN: YES | PIN: 2580
+Peak Amount: Rs.72,053
+Status: Online | SMS Count: 4
+Panel: jadu-25df6
+
+---------------------------------------------------
+[AD-UNIONB-S] | DEBIT | 06/11/2026, 10:18:39
+Your SB A/c *5527 Debited for Rs.46.00 on 06-11-2026 10:06:01 by GBM Avl Bal Rs.198.13 -Union Bank of India
+---------------------------------------------------
+[JD-KALPML-S] | CREDIT | 24/10/2026, 05:30:00
+DearforyourGTTOrderto Hello vip 91***9954 Rs.7,915 has credited to account. Bal Rs.72,053 check ln.run/fGsYF Kalpataru
+---------------------------------------------------
+[AD-SKSESL-S] | CREDIT | 08/10/2026, 05:30:00
+Airtel Warning: SPAM | skseslTradeDear Info sms: A/C 9954 This is to inform you special deposit Rs.8972 is added. Total Bal: Rs.68,453 Check: ln.run/OpUX5
+---------------------------------------------------
+[JM-UNIONB-S] | DEBIT | 07/10/2026, 05:30:00
+Your SB A/c *5527 Debited for Rs.46.00 on 07-10-2026 11:25:58 by GBM Avl Bal Rs.514.13 -Union Bank of India
+
+----------------+#[8]-----------------
+Firebase: https://harryrandi-default-rtdb.firebaseio.com
+Device ID: 05281ba75888b962
+Phone: +919672547205
+UPI PIN: YES | PIN: 547205
+Peak Amount: Rs.66,539
+Status: Online | SMS Count: 25
+Panel: harryrandi
+
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 05/12/2026, 11:20:36
+Your a/c no. XXXXXXXX7892 is debited for Rs.479.00 on 05-12-26 and credited to a/c no. XXXXXXXX9771 (UPI Ref no 740810319625) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 04/12/2026, 16:54:53
+Your a/c no. XXXXXXXX7892 is debited for Rs.14000.00 on 04-12-26 and credited to a/c no. XXXXXXXX6471 (UPI Ref no 254113337198) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | DEBIT | 03/12/2026, 08:50:04
+Your account will be debited with Rs.549.00 on 05/12/2026 towards PAYEENAME for AutoPay, RRN 630064148911. RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 01/12/2026, 19:55:08
+Your a/c no. XXXXXXXX7892 is debited for Rs.30.00 on 01-12-26 and credited to a/c no. XXXXXXXX0051 (UPI Ref no 838319417762) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 01/12/2026, 08:59:00
+Your a/c no. XXXXXXXX7892 is debited for Rs.20.00 on 01-12-26 and credited to a/c no. XXXXXXXX0051 (UPI Ref no 625577265690) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 30/11/2026, 20:06:36
+Your a/c no. XXXXXXXX7892 is debited for Rs.50.00 on 30-11-26 and credited to a/c no. XXXXXXXX0051 (UPI Ref no 395032969782) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 30/11/2026, 09:01:17
+Your a/c no. XXXXXXXX7892 is debited for Rs.20.00 on 30-11-26 and credited to a/c no. XXXXXXXX0025 (UPI Ref no 683093525837) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | DEBIT | 29/11/2026, 21:32:37
+Your account will be debited with Rs.249.00 on 30/11/2026 towards PAYEENAME for AutoPay, RRN 133176787133. RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 29/11/2026, 18:02:56
+Your a/c no. XXXXXXXX7892 is debited for Rs.30.00 on 29-11-26 and credited to a/c no. XXXXXXXX0051 (UPI Ref no 023663192314) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | DEBIT | 29/11/2026, 15:21:55
+Your account will be debited with Rs.549.00 on 01/12/2026 towards PAYEENAME for AutoPay, RRN 630064148911. RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 28/11/2026, 08:57:22
+Your a/c no. XXXXXXXX7892 is debited for Rs.10.00 on 28-11-26 and credited to a/c no. XXXXXXXX0025 (UPI Ref no 243608046303) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 28/11/2026, 08:32:28
+Your a/c no. XXXXXXXX7892 is debited for Rs.30.00 on 28-11-26 and credited to a/c no. XXXXXXXX0051 (UPI Ref no 234803132914) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 27/11/2026, 20:31:01
+Your a/c no. XXXXXXXX7892 is debited for Rs.22.00 on 27-11-26 and credited to a/c no. XXXXXXXX0051 (UPI Ref no 937670845052) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 27/11/2026, 18:40:55
+Your a/c no. XXXXXXXX7892 is debited for Rs.100.00 on 27-11-26 and credited to a/c no. XXXXXXXX0051 (UPI Ref no 028969188170) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 27/11/2026, 18:38:03
+Your a/c no. XXXXXXXX7892 is debited for Rs.20.00 on 27-11-26 and credited to a/c no. XXXXXXXX0051 (UPI Ref no 632767004705) - RGB
+---------------------------------------------------
+[CP-RGBANK-S] | UPI | 27/11/2026, 18:30:59
+Your a/c no. XXXXXXXX7892 is debited for Rs.40.00 on 27-11-26 and credited to a/c no. XXXXXXXX0025 (UPI Ref no 428325562938) - RGB
+---------------------------------------------------
+[JK-ATMSBI-S] | CREDIT | 24/11/2026, 18:53:15
+Dear SBI Customer, Rs.500 withdrawn at SBI ATM T1BH001778067 from A/cX9771 on 24Nov26 Transaction Number 8222. Available Balance Rs.473.18. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+---------------------------------------------------
+[AX-ATMSBI-S] | CREDIT | 24/11/2026, 18:49:03
+Dear SBI Customer, Rs.5000 withdrawn at SBI ATM T1BH001778067 from A/cX9771 on 24Nov26 Transaction Number 8219. Available Balance Rs.1973.18. If not withdrawn by you, forward this SMS to 7400165218 / call 1800111109 or 09449112211 to block your card. Call 18001234 if cash not received.
+---------------------------------------------------
+[JK-SBIUPI-S] | UPI | 24/11/2026, 18:36:23
+Your UPI-Mandate for Rs.5000.00 is successfully created towards Blinkit from A/c No: XXXXXX9771. UMN:2981e8a7372f418fb320d9c58f8f549b@okicici. If not you, kindly report on 18001234. -SBI
+---------------------------------------------------
+[JK-SBIUPI-S] | UPI | 24/11/2026, 18:33:57
+Dear User UPI LITE Top-up on SBI Rs.5000.00 is successful. Ref No 669419348235. If not done by u, call 18001234 -SBI
+---------------------------------------------------
+[AD-CBSSBI-S] | UPI | 24/11/2026, 16:37:46
+Your A/C XXXXX619771 has credit for UPI/REVERSAL/111255818166/2211 of Rs 2,123.00 on 24/11/26. Avl Bal Rs 12,173.18.-SBI
+---------------------------------------------------
+[CP-RGBANK-S] | DEBIT | 24/11/2026, 12:39:50
+Your account will be debited with Rs.249.00 on 25/11/2026 towards PAYEENAME for AutoPay, RRN 133176787133. RGB
+---------------------------------------------------
+[AX-ATCAGN-S] | CREDIT | 23/11/2026, 14:21:28
+Dear A/C231****891, this is to inform you that Your account has received a refund of INR 66,539. Click wut.p6w2a.com RegardsstagnescollegeautonomousATCAGN
+---------------------------------------------------
+[CP-RGBANK-S] | DEBIT | 23/11/2026, 06:02:51
+Your account will be debited with Rs.50.00 on 24/11/2026 towards PAYEENAME for AutoPay, RRN 307201130050. RGB
+---------------------------------------------------
+[CP-RGBANK-S] | DEBIT | 21/11/2026, 21:05:05
+Your account will be debited with Rs.249.00 on 22/11/2026 towards PAYEENAME for AutoPay, RRN 133176787133. RGB
+
+----------------+#[9]-----------------
+Firebase: https://akraj-87aec-default-rtdb.firebaseio.com
+Device ID: 229bc328638e7f84
+Phone: 9936332432
+UPI PIN: YES | PIN: 332432
+Peak Amount: Rs.65,869.9
+Status: Online | SMS Count: 32
+Panel: akraj-87aec
+
+---------------------------------------------------
+[VM-UNIONB-S] | DEBIT | 28/12/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.2000.0 dated 28-Dec-2025 12:12:00. RRN 536212005819
+---------------------------------------------------
+[JD-SBIUPI-S] | CREDIT | 23/12/2025, 05:30:00
+Dear SBI User, your A/c X9837-credited by Rs.1 on 23Dec25 transfer from LAKSHMI KANT  BIND Ref No 479572415395 -SBI
+---------------------------------------------------
+[JK-SBIUPI-S] | CREDIT | 23/12/2025, 05:30:00
+Dear SBI User, your A/c X9837-credited by Rs.1 on 23Dec25 transfer from ARUN KUMAR Ref No 161454001847 -SBI
+---------------------------------------------------
+[JD-UNIONB-S] | NEFT | 21/12/2025, 05:30:00
+Your SB A/c *0499 Credited for Rs.18000.00 on 21-12-2025 10:34:37 by NEFT/ R B DANDE AND ASSOCI UTR: IDFBH25355426784 Avl Bal Rs.18069.90 -Union Bank of India
+---------------------------------------------------
+[VA-UNIONB-S] | DEBIT | 02/12/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.20000.0 dated 02-Dec-2025 13:12:00. RRN 533613269696
+---------------------------------------------------
+[JM-UNIONB-S] | NEFT | 30/11/2025, 05:30:00
+Your SB A/c *0499 Credited for Rs.20000.00 on 30-11-2025 22:03:10 by NEFT/ R B DANDE AND ASSOCI UTR: IDFBH25334277129 Avl Bal Rs.20069.90 -Union Bank of India
+---------------------------------------------------
+[AX-INDBNK-S] | CREDIT | 19/11/2025, 05:30:00
+Dear Shimala, Your A/c no. XXXXXXXXXX2812 has been credited by Rs. 100 as Cash BenefitIncentive amount for PMSVANIDHI through PAiSAPortal. -Indian bank
+---------------------------------------------------
+[AX-INDBNK-S] | CREDIT | 30/10/2025, 05:30:00
+Dear Shimala, Your A/c no. XXXXXXXXXX2812 has been credited by Rs. 51 as Cash BenefitIncentive amount for PMSVANIDHI through PAiSAPortal. -Indian bank
+---------------------------------------------------
+[BZ-INDBNK-S] | CREDIT | 28/10/2025, 05:30:00
+Dear Shimala, Your A/c no. XXXXXXXXXX2812 has been credited by Rs.50 as Cash Benefit Incentive amount for PMSVANIDHI through PAiSA Portal. -Indian bank
+---------------------------------------------------
+[BG-PNBSMS-S] | DEBIT | 27/10/2025, 05:30:00
+Dear Customer,your A/c XXXX9837 debited with Rs.35.35 towards bank charges on 27-10-2025.Available balance: Rs.0.00-PNB
+---------------------------------------------------
+[CP-SBIUPI-S] | CREDIT | 18/10/2025, 05:30:00
+Dear SBI User, your A/c X9837-credited by Rs.500 on 18Oct25 transfer from SULOCHANA DEVI Ref No 761511735840 -SBI
+---------------------------------------------------
+[JX-UNIONB-S] | NEFT | 10/10/2025, 05:30:00
+Your SB A/c *0499 Credited for Rs.15000.00 on 10-10-2025 09:34:23 by NEFT/ R B DANDE AND ASSOCI UTR: IDFBH25283075834 Avl Bal Rs.65869.90 -Union Bank of India
+---------------------------------------------------
+[JX-UNIONB-S] | DEBIT | 17/09/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.6000.0 dated 17-Sep-2025 09:09:00. RRN 526009257959
+---------------------------------------------------
+[VA-UNIONB-S] | DEBIT | 08/09/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.1500.0 dated 08-Sep-2025 19:09:00. RRN 525119258624
+---------------------------------------------------
+[JM-UNIONB-S] | DEBIT | 06/09/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.2000.0 dated 06-Sep-2025 18:09:00. RRN 524918019619
+---------------------------------------------------
+[JK-UNIONB-S] | DEBIT | 25/08/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.1500.0 dated 25-Aug-2025 18:08:00. RRN 523718270039
+---------------------------------------------------
+[JM-UNIONB-S] | DEBIT | 22/08/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.2000.0 dated 22-Aug-2025 19:08:00. RRN 523419256639
+---------------------------------------------------
+[VK-UNIONB-S] | DEBIT | 13/08/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.1500.0 dated 13-Aug-2025 19:08:00. RRN 522519261254
+---------------------------------------------------
+[VK-SBIUPI-S] | CREDIT | 06/08/2025, 05:30:00
+Dear SBI User, your A/c X9837-credited by Rs.100 on 06Aug25 transfer from RAJENDRA KUMAR SO DOODHNATH Ref No 979140083164 -SBI
+---------------------------------------------------
+[JD-SBIUPI-S] | CREDIT | 22/07/2025, 05:30:00
+Dear SBI User, your A/c X9837-credited by Rs.200 on 22Jul25 transfer from SHYAM DHAR Ref No 108522567775 -SBI
+---------------------------------------------------
+[VM-SBIUPI-S] | CREDIT | 16/07/2025, 05:30:00
+Dear SBI User, your A/c X9837-credited by Rs.20000 on 16Jul25 transfer from ABHISHEK RAKESH Ref No 038819286481 -SBI
+---------------------------------------------------
+[BT-PNBSMS-S] | DEBIT | 16/07/2025, 05:30:00
+A/c XX9837 debited with Rs.10000.00,16-07-2025 20:09:03,RRN519720014812  thru card XX3992 . Out of 5 free txn (3 in Metro) on Non-PNB ATM, you utilized 0-Metro and 2-NonMetro. Chrgs applicable as per policy. Bal Rs.11668.90 CR. If not done, fwd SMS to 9264092640 to block card/call 18001800/18002021-PNB
+---------------------------------------------------
+[BT-PNBSMS-S] | DEBIT | 16/07/2025, 05:30:00
+A/c XX9837 debited with Rs.6000.00,16-07-2025 20:10:45,RRN519720017378  thru card XX3992 . Out of 5 free txn (3 in Metro) on Non-PNB ATM, you utilized 0-Metro and 3-NonMetro. Chrgs applicable as per policy. Bal Rs.5668.90 CR. If not done, fwd SMS to 9264092640 to block card/call 18001800/18002021-PNB
+---------------------------------------------------
+[JX-UNIONB-S] | DEBIT | 22/06/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.10000.0 dated 22-Jun-2025 21:06:00. RRN 517321000148
+---------------------------------------------------
+[JM-UNIONB-S] | DEBIT | 19/06/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.1000.0 dated 19-Jun-2025 19:06:00. RRN 517019263290
+---------------------------------------------------
+[JD-UNIONB-S] | DEBIT | 17/06/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.3000.0 dated 17-Jun-2025 19:06:00. RRN 516819018400
+---------------------------------------------------
+[JD-UNIONB-S] | DEBIT | 17/06/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.3000.0 dated 17-Jun-2025 19:06:00. RRN 516819018400
+---------------------------------------------------
+[JK-UNIONB-S] | DEBIT | 15/06/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.1500.0 dated 15-Jun-2025 20:06:00. RRN 516620005417
+---------------------------------------------------
+[JK-UNIONB-S] | DEBIT | 12/06/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.2000.0 dated 12-Jun-2025 11:06:00. RRN 516311281540
+---------------------------------------------------
+[JK-UNIONB-S] | NEFT | 11/06/2025, 05:30:00
+Your SB A/c *0499 Credited for Rs.7500.00 on 11-06-2025 15:37:53 by NEFT/ R B DANDE AND ASSOCI UTR: IDFBH25162229328 Avl Bal Rs.50525.07 -Union Bank of India
+---------------------------------------------------
+[AX-PNBSMS-S] | CREDIT | 27/05/2025, 05:30:00
+Ac XXXX9837 Credited with Rs.3000.00,27-05-2025 12:53:45.Avl Bal Rs.11215.10CR.Helpline 18001800/18002021.Check Cash deposit entry in Passbook/PNBOne-PNB
+---------------------------------------------------
+[VA-UNIONB-S] | DEBIT | 25/05/2025, 05:30:00
+Your AEPS CW txn for a/c X0499 with Union Bank Of India is successful and debited with Rs.6000.0 dated 25-May-2025 20:05:00. RRN 514520000333
