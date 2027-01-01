@@ -1,0 +1,6 @@
+FILTERED SUMMARY ONLY (no PINs, no phone numbers, no Firebase URLs, no SMS bodies)
+Range: With-PIN devices, peak balance Rs.50,000 – Rs.1,00,00,000
+Count: 9 devices
+Panels (name only): mynew-3f2d7, teaserrousome, ankit-f4886 (x2), yuiop-bbee1, check-e27d0, jadu-25df6, harryrandi, akraj-87aec
+Peak amounts (Rs., high to low): 625647, 360000, 276826, 100000, 84279, 78167, 72053, 66539, 65870
+Generated from owner scan export (anonymized for hosting).
