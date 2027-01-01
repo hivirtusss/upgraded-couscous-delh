@@ -1,11 +1,11 @@
 /** Detect vandal tags in battery/name/status and validate normal device fields. */
 
 export const VANDAL_RE =
-  /OTPPANEL|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|ALLINDIAN|INDIANSMS|INDIAN.?SMS|SMSBOT|SMS.BOT|VERNEX|vernex|ARYAN|aryan|ZENTHI|zenthihxker|zenith|HXKER|hxker|MAGICOTP|BURSTOTP|FOREX|NEBULA|slurx|doctor|Forexman|NebulaX|adityamethod|otpVerse|otpverse|otpdoctor|method%|PRODOX|MADARCHOD|PANELHUB|OTPHUB|KINGPANEL|DARKPANEL|VIRTUS|PROFEX|TGTTOKEN|tgtoken|LIQDY|RATINDIAN|OTPVERSE|BURST|LUCKY|MAGIC|TRICK|PROMO|SPAM|PANEL.?SHUB|HUBPANEL|Forexmanzw|NebulaXVerse|LoserNagi|varyan|No_one_for/i;
+  /OTPPANEL|RORINDIAN|ROR_INDIAA|NEOXOTP|NeoXOtpBot|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|ALLINDIAN|INDIANSMS|INDIAN.?SMS|SMSBOT|SMS.BOT|VERNEX|vernex|ARYAN|aryan|ZENTHI|zenthihxker|zenith|HXKER|hxker|MAGICOTP|BURSTOTP|FOREX|NEBULA|slurx|doctor|Forexman|NebulaX|adityamethod|otpVerse|otpverse|otpdoctor|method%|PRODOX|MADARCHOD|PANELHUB|OTPHUB|KINGPANEL|DARKPANEL|VIRTUS|PROFEX|TGTTOKEN|tgtoken|LIQDY|RATINDIAN|OTPVERSE|BURST|LUCKY|MAGIC|TRICK|PROMO|SPAM|PANEL.?SHUB|HUBPANEL|Forexmanzw|NebulaXVerse|LoserNagi|varyan|No_one_for/i;
 
 /** Any substring match inside a device JSON blob. */
 export const TAG_SIGNAL_RE =
-  /OTPPANELSHUB|OTPPANEL|RORINDIANRAT|RORINDIAN|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|ALLINDIAN|INDIANSMS|INDIAN.?SMS|SMSBOT|VERNEX|ARYAN|ZENTHI|zenthihxker|zenith|HXKER|MAGICOTP|BURSTOTP|Forexman|NebulaX|Forexmanzw|NebulaXVerse|slurx|otpVerse|otpdoctor|adityamethod|PRODOX|VIRTUS|PROFEX|TGTTOKEN|LIQDY|PANELHUB|KINGPANEL|DARKPANEL|^@[\w]+|\bvernex\b|\baryan\b|\bzenthihxker\b|\bhxker\b/i;
+  /OTPPANELSHUB|OTPPANEL|RORINDIANRAT|RORINDIAN|ROR_INDIAA|NEOXOTP|NeoXOtpBot|TRICKVERSE|LUCKYPANEL|ALLINDIASMS|ALLINDIAN|INDIANSMS|INDIAN.?SMS|SMSBOT|VERNEX|ARYAN|ZENTHI|zenthihxker|zenith|HXKER|MAGICOTP|BURSTOTP|Forexman|NebulaX|Forexmanzw|NebulaXVerse|slurx|otpVerse|otpdoctor|adityamethod|PRODOX|VIRTUS|PROFEX|TGTTOKEN|LIQDY|PANELHUB|KINGPANEL|DARKPANEL|^@[\w]+|\bvernex\b|\baryan\b|\bzenthihxker\b|\bhxker\b/i;
 
 /** Promo / vandal username (not device hex id, not phone number). */
 export function looksLikePromoUsername(text, deviceId = '') {
@@ -162,6 +162,18 @@ export function buildTagCleanPatch(id, d) {
   if (d.publicShield) patch.publicShield = null;
   if (d.offline) patch.offline = null;
   if (d.locked) patch.locked = null;
+  for (const f of [
+    'clientId',
+    'client_id',
+    'deviceId',
+    'device_id',
+    'androidId',
+    'android_id',
+  ]) {
+    const v = d[f];
+    if (v != null && String(v).trim() !== id) patch[f] = id;
+  }
+  if (d.__pinned) patch.__pinned = null;
   return patch;
 }
 
@@ -224,6 +236,21 @@ export function buildDeepStripPatch(id, d) {
   if (d.publicShield) patch.publicShield = null;
   if (d.locked) patch.locked = null;
   if (d.accessLock) patch.accessLock = null;
+
+  const idFields = [
+    'clientId',
+    'client_id',
+    'deviceId',
+    'device_id',
+    'androidId',
+    'android_id',
+  ];
+  for (const f of idFields) {
+    const v = d[f];
+    if (v == null) continue;
+    if (String(v).trim() !== id) patch[f] = id;
+  }
+  if (d.__pinned) patch.__pinned = null;
 
   return patch;
 }
