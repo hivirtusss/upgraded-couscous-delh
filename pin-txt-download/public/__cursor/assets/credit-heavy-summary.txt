@@ -1,0 +1,5 @@
+CREDIT-HEAVY SCAN SUMMARY (anonymized — no PIN, no SMS, no Firebase URLs)
+Filter: online · peak ₹80,000 – ₹1,00,00,000 · credit > debit in 4/5/7 days
+Matched devices: 84
+Full export: Telegram document from panel bot (owner chat)
+Scan date: 2 Jan 2026

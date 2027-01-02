@@ -1,0 +1,2 @@
+Panel search bot core (bot.mjs + searchRunner + bankSms + searchWizard + panelCore + panelScan) pinned to git 8942808 (2026-12-03) — restored Dec 10 2026 midday search behavior.
+Tag-clean scripts under scripts/ do not modify /fbscan or /search logic.
